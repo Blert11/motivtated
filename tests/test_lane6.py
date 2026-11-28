@@ -64,7 +64,7 @@ class Lane6Tests(unittest.TestCase):
         plan = json.loads(Path('lane5-schedule.json').read_text(encoding='utf-8'))
         rows = lane5.validate_plan(plan)
         story = [r for r in rows if r.get('release') == lane5.STORY_RELEASE]
-        self.assertTrue(story and all(r['due_at'].endswith('T18:00:00+01:00') for r in story))
+        self.assertTrue(story and all(r['due_at'].endswith(('T18:00:00+01:00', 'T19:00:00+01:00')) for r in story))   # 19:00: Claude Videos #3 Shorts (2026-11-29)
         self.assertNotIn('motivtated:MA0006', [r['key'] for r in story])   # 5-minute video is not a Short
 
     def test_lane5_regular_clip_skips_story_slot(self):
