@@ -149,3 +149,9 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - Packages: `animated-inputs` release (uploaded from branch `claude-bundles-animated`). Ledgers `lane6-motivtated-state.json`, `lane6-imanivated-state.json`. Media release `lane6-media`.
 - Shared Buffer channels: lane 6 counts the live Buffer queue before each create (cap 10) and creates posts at most 36 h ahead. The main lane and lane 4 now keep at most 8 waiting per channel so there is room.
 - Lane 5 rows with `release: animated-inputs` carry a fixed `due_at`; regular clips skip those 18:00 slots.
+
+## 2026-11-29: Claude Videos #3 as YouTube Shorts (Claude, authorized by Blert)
+- Lane 5 only (YouTube, both pages), fixed 19:00 Europe/Budapest, package release `animated-inputs` (uploaded from branch `claude-bundles-animated`).
+- Parts: MA0013-MA0015 "Why Trillions of Dollars Flow Through This Tiny Island" and IA0013-IA0015 "How Islam Spread From Arabia to Spain in 100 Years", Part 1/2/3 on Nov 29, Nov 30, Dec 1.
+- Trailers: MA0016-MA0018 and IA0016-IA0018 on Dec 2, 3, 4.
+- Not on TikTok, Instagram, Facebook or Buffer. The long 16:9 videos are uploaded by Blert.

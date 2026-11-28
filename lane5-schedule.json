@@ -2302,10 +2302,131 @@
    "release": "animated-inputs",
    "due_at": "2026-12-10T18:00:00+01:00",
    "title": "The Man Who Killed 99"
+  },
+  {
+   "key": "motivtated:MA0013",
+   "page": "motivtated",
+   "clip_id": "MA0013",
+   "asset_name": "MA0013.zip",
+   "bundle_sha256": "b82d347d89fbc8653bf4f33b3e9465516b3c9bd11de10f73f2f0e9e6c763af98",
+   "release": "animated-inputs",
+   "due_at": "2026-11-29T19:00:00+01:00",
+   "title": "Why Trillions of Dollars Flow Through This Tiny Island (Part 1)"
+  },
+  {
+   "key": "motivtated:MA0014",
+   "page": "motivtated",
+   "clip_id": "MA0014",
+   "asset_name": "MA0014.zip",
+   "bundle_sha256": "e63daeeae15bde23d683a0c56e3037e1dc1c6d6e882ae8a36b634265ef0ee74f",
+   "release": "animated-inputs",
+   "due_at": "2026-11-30T19:00:00+01:00",
+   "title": "Why Trillions of Dollars Flow Through This Tiny Island (Part 2)"
+  },
+  {
+   "key": "motivtated:MA0015",
+   "page": "motivtated",
+   "clip_id": "MA0015",
+   "asset_name": "MA0015.zip",
+   "bundle_sha256": "f75b3e55508d73cda78521fc145ab3b4159ec4d02b32e0a06cafe593df05c362",
+   "release": "animated-inputs",
+   "due_at": "2026-12-01T19:00:00+01:00",
+   "title": "Why Trillions of Dollars Flow Through This Tiny Island (Part 3)"
+  },
+  {
+   "key": "motivtated:MA0016",
+   "page": "motivtated",
+   "clip_id": "MA0016",
+   "asset_name": "MA0016.zip",
+   "bundle_sha256": "fcfe84a70b40f99a7cdf18b53812a23da976dd62de82595ab8a4cb130399567d",
+   "release": "animated-inputs",
+   "due_at": "2026-12-02T19:00:00+01:00",
+   "title": "This Tiny Island Holds Trillions of Dollars"
+  },
+  {
+   "key": "motivtated:MA0017",
+   "page": "motivtated",
+   "clip_id": "MA0017",
+   "asset_name": "MA0017.zip",
+   "bundle_sha256": "c1375d272eda8e5865f2a0f64c9a8492689663031a6e0ea05a9a3cb95856a594",
+   "release": "animated-inputs",
+   "due_at": "2026-12-03T19:00:00+01:00",
+   "title": "18,857 Companies Live in This ONE Building"
+  },
+  {
+   "key": "motivtated:MA0018",
+   "page": "motivtated",
+   "clip_id": "MA0018",
+   "asset_name": "MA0018.zip",
+   "bundle_sha256": "92bca743546afbc820eb8bad245bd02ecc7723725cf29ae93b3ff779a2cd7b0e",
+   "release": "animated-inputs",
+   "due_at": "2026-12-04T19:00:00+01:00",
+   "title": "The Shipwreck Legend Behind the Island With 0% Tax"
+  },
+  {
+   "key": "imanivated:IA0013",
+   "page": "imanivated",
+   "clip_id": "IA0013",
+   "asset_name": "IA0013.zip",
+   "bundle_sha256": "c41582a6dec2c655243cc5664224fdde93290c9d64c3ba0e4f64b2fed644ded2",
+   "release": "animated-inputs",
+   "due_at": "2026-11-29T19:00:00+01:00",
+   "title": "How Islam Spread From Arabia to Spain in 100 Years (Part 1)"
+  },
+  {
+   "key": "imanivated:IA0014",
+   "page": "imanivated",
+   "clip_id": "IA0014",
+   "asset_name": "IA0014.zip",
+   "bundle_sha256": "bdb564f915c9d9e50e49dd107dd11d3213f9cf1bff5a12620b5ae53463c9bb96",
+   "release": "animated-inputs",
+   "due_at": "2026-11-30T19:00:00+01:00",
+   "title": "How Islam Spread From Arabia to Spain in 100 Years (Part 2)"
+  },
+  {
+   "key": "imanivated:IA0015",
+   "page": "imanivated",
+   "clip_id": "IA0015",
+   "asset_name": "IA0015.zip",
+   "bundle_sha256": "82240760fca350cf3487dfbe8b3466b3ccbe146de7678240cea388850fd0f214",
+   "release": "animated-inputs",
+   "due_at": "2026-12-01T19:00:00+01:00",
+   "title": "How Islam Spread From Arabia to Spain in 100 Years (Part 3)"
+  },
+  {
+   "key": "imanivated:IA0016",
+   "page": "imanivated",
+   "clip_id": "IA0016",
+   "asset_name": "IA0016.zip",
+   "bundle_sha256": "91e12ed344bfe6ec8853748329b64109ed1cd3571eeb6f3ea1dd8cab0709c719",
+   "release": "animated-inputs",
+   "due_at": "2026-12-02T19:00:00+01:00",
+   "title": "From One Cave to Three Continents in 100 Years"
+  },
+  {
+   "key": "imanivated:IA0017",
+   "page": "imanivated",
+   "clip_id": "IA0017",
+   "asset_name": "IA0017.zip",
+   "bundle_sha256": "06bc205cccd4357c942463875b0fcf8ebc2dce25b162b3b1e6df85a7d02bb2c1",
+   "release": "animated-inputs",
+   "due_at": "2026-12-03T19:00:00+01:00",
+   "title": "The Man Who Gave Gibraltar Its Name"
+  },
+  {
+   "key": "imanivated:IA0018",
+   "page": "imanivated",
+   "clip_id": "IA0018",
+   "asset_name": "IA0018.zip",
+   "bundle_sha256": "b81be8bc2646b55c3fdd0339c3643b0e897669636f5b909a2dc54be3317f904f",
+   "release": "animated-inputs",
+   "due_at": "2026-12-04T19:00:00+01:00",
+   "title": "How Umar (RA) Entered Jerusalem"
   }
  ],
  "notes": [
   "2026-11-27: batch 6 Imanivated Shorts I000082-I000110 added (authorized by Blert).",
-  "2026-11-28: animated story Shorts (MA0001-MA0012 except the 5-min MA0006, IA0001-IA0012) at fixed 18:00 times from Nov 29, package release animated-inputs (authorized by Blert). Regular clips skip those 18:00 slots."
+  "2026-11-28: animated story Shorts (MA0001-MA0012 except the 5-min MA0006, IA0001-IA0012) at fixed 18:00 times from Nov 29, package release animated-inputs (authorized by Blert). Regular clips skip those 18:00 slots.",
+  "2026-11-29: Claude Videos #3 as YouTube Shorts (authorized by Blert): Cayman and Islam-to-Spain in 3 parts each (MA0013-MA0015, IA0013-IA0015) at 19:00 Nov 29 - Dec 1, then 3 trailer Shorts each (MA0016-MA0018, IA0016-IA0018) at 19:00 Dec 2-4. YouTube only, package release animated-inputs."
  ]
 }
