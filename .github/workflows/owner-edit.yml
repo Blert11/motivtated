@@ -43,6 +43,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_API_KEY_2: ${{ secrets.BUFFER_API_KEY_2 }}
           BUFFER_API_KEY_3: ${{ secrets.BUFFER_API_KEY_3 }}
+          BUFFER_API_KEY_4: ${{ secrets.BUFFER_API_KEY_4 }}
           INPUT_KEYS: ${{ inputs.free_keys }}
       - run: python -m publisher.owner_edit
         if: inputs.clip_id != 'schema' && inputs.clip_id != 'free' && inputs.clip_id != 'remove'

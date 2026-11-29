@@ -7,6 +7,7 @@ from .buffer import Buffer
 from .common import env, now
 from .github import GitHub, GitHubLedger
 from .scheduler import parse_time
+from .lane6 import ledger_for
 
 
 class Lane2Ledger(GitHubLedger):
@@ -19,13 +20,17 @@ class Lane3Ledger(GitHubLedger):
 
 def lane_of(key):
     parts = key.split(':')
+    if len(parts) == 3 and parts[0] in ('motivtated', 'imanivated') and parts[1][:2] in ('MA', 'IA'):
+        return 'lane6-' + parts[0]      # animated stories (2026-11-28)
     if len(parts) == 2:
         return 'main'
     return {'youtube': 'lane2', 'twitter': 'lane2', 'pinterest': 'lane3'}.get(parts[-1])
 
 
 LEDGERS = {'main': (GitHubLedger, 'BUFFER_API_KEY'), 'lane2': (Lane2Ledger, 'BUFFER_API_KEY_2'),
-           'lane3': (Lane3Ledger, 'BUFFER_API_KEY_3')}
+           'lane3': (Lane3Ledger, 'BUFFER_API_KEY_3'),
+           'lane6-motivtated': (ledger_for('motivtated'), 'BUFFER_API_KEY'),
+           'lane6-imanivated': (ledger_for('imanivated'), 'BUFFER_API_KEY_4')}
 
 
 def main():
