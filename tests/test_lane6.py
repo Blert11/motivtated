@@ -24,7 +24,18 @@ class FakeBuffer:
 
 class Lane6Tests(unittest.TestCase):
     def plan(self):
-        return json.loads(Path('lane6-schedule.json').read_text(encoding='utf-8'))
+        plan = json.loads(Path('lane6-schedule.json').read_text(encoding='utf-8'))
+        plan.pop('stopped_platforms', None)
+        return plan
+
+    def test_motivtated_tiktok_stopped(self):
+        plan = json.loads(Path('lane6-schedule.json').read_text(encoding='utf-8'))
+        first = datetime.fromisoformat(plan['rows'][0]['due_at'])
+        calls = []
+        lane = lane6.Lane6(plan, 'motivtated', FakeLedger(), FakeBuffer({}), None, None, clock=lambda: first - timedelta(hours=20))
+        lane.fill_row = lambda row, todo, counts: calls.append([p for p, _, _ in todo])
+        lane.fill({'motivtated:tiktok': 't', 'motivtated:instagram': 'i', 'motivtated:facebook': 'f'})
+        self.assertEqual(calls, [['instagram', 'facebook']])
 
     def test_plan_validates(self):
         rows = lane6.validate_plan(self.plan())

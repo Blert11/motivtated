@@ -155,3 +155,4 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - Parts: MA0013-MA0015 "Why Trillions of Dollars Flow Through This Tiny Island" and IA0013-IA0015 "How Islam Spread From Arabia to Spain in 100 Years", Part 1/2/3 on Nov 29, Nov 30, Dec 1.
 - Trailers: MA0016-MA0018 and IA0016-IA0018 on Dec 2, 3, 4.
 - Not on TikTok, Instagram, Facebook or Buffer. The long 16:9 videos are uploaded by Blert.
+- 2026-11-29 (authorized by Blert): @motivtated TikTok stopped on every lane (main lane `stopped_platforms`, lane 6 `stopped_platforms.motivtated`). Instagram, Facebook and YouTube keep going.
