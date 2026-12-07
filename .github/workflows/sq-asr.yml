@@ -1,0 +1,26 @@
+name: SQ transcribe
+'on':
+  push:
+    branches: [sq-work]
+    paths: ['in/*.ogg', 'asr.py']
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        s: [akhi, tate]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install faster-whisper
+      - run: python asr.py ${{ matrix.s }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view sq-out >/dev/null 2>&1 || gh release create sq-out --prerelease --title "Video Shqip work files" --notes "Temporary" --target sq-work || true
+          gh release upload sq-out ${{ matrix.s }}.json --clobber
