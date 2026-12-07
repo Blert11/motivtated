@@ -2,7 +2,7 @@ name: SQ transcribe
 'on':
   push:
     branches: [sq-work]
-    paths: ['in/*.ogg', 'asr.py']
+    paths: ['asr.py']
 permissions:
   contents: write
 jobs:
@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
+      fail-fast: false
       matrix:
         s: [akhi, tate]
     steps:
