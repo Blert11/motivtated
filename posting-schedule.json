@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "enabled": true,
+  "enabled": false,
   "timezone": "Europe/Budapest",
   "max_pending_per_channel": 8,
   "cleanup_after_both_sent": true,
@@ -2811,5 +2811,8 @@
   },
   "stopped_platforms": [
     "tiktok"
+  ],
+  "notes": [
+    "2026-12-07: disabled by Blert: stop TikTok, Instagram and Facebook for both pages (YouTube keeps going)."
   ]
 }

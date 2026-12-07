@@ -156,3 +156,4 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - Trailers: MA0016-MA0018 and IA0016-IA0018 on Dec 2, 3, 4.
 - Not on TikTok, Instagram, Facebook or Buffer. The long 16:9 videos are uploaded by Blert.
 - 2026-11-29 (authorized by Blert): @motivtated TikTok stopped on every lane (main lane `stopped_platforms`, lane 6 `stopped_platforms.motivtated`). Instagram, Facebook and YouTube keep going.
+- 2026-12-07 (authorized by Blert): TikTok, Instagram and Facebook stopped for both pages. The main lane, lane 4 and lane 6 are disabled; queued Buffer posts on those channels removed. YouTube (lane 5, Zernio) keeps going.
