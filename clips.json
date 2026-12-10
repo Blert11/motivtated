@@ -5654,8 +5654,7 @@
 2.02
 ]
 ],
-"name": "08. Mund të ishe dikush",
-"skip": true
+"name": "08. Mund të ishe dikush"
 },
 {
 "id": "T06",
@@ -12669,7 +12668,8 @@
 "broll": [],
 "name": "KI2 chapter 1",
 "comp": "KI2",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI2_02",
@@ -12766,7 +12766,8 @@
 "broll": [],
 "name": "KI2 chapter 2",
 "comp": "KI2",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI2_03",
@@ -12857,7 +12858,8 @@
 "broll": [],
 "name": "KI2 chapter 3",
 "comp": "KI2",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI2_04",
@@ -12970,7 +12972,8 @@
 "broll": [],
 "name": "KI2 chapter 4",
 "comp": "KI2",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI2_05",
@@ -13085,7 +13088,8 @@
 "broll": [],
 "name": "KI2 chapter 5",
 "comp": "KI2",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI3_01",
@@ -13188,7 +13192,8 @@
 "broll": [],
 "name": "KI3 chapter 1",
 "comp": "KI3",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI3_02",
@@ -13291,7 +13296,8 @@
 "broll": [],
 "name": "KI3 chapter 2",
 "comp": "KI3",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI3_03",
@@ -13424,7 +13430,8 @@
 "broll": [],
 "name": "KI3 chapter 3",
 "comp": "KI3",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI3_04",
@@ -13539,7 +13546,8 @@
 "broll": [],
 "name": "KI3 chapter 4",
 "comp": "KI3",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI3_05",
@@ -13654,7 +13662,8 @@
 "broll": [],
 "name": "KI3 chapter 5",
 "comp": "KI3",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI4_01",
@@ -13781,7 +13790,8 @@
 "broll": [],
 "name": "KI4 chapter 1",
 "comp": "KI4",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI4_02",
@@ -13884,7 +13894,8 @@
 "broll": [],
 "name": "KI4 chapter 2",
 "comp": "KI4",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI4_03",
@@ -14017,7 +14028,8 @@
 "broll": [],
 "name": "KI4 chapter 3",
 "comp": "KI4",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI4_04",
@@ -14126,7 +14138,8 @@
 "broll": [],
 "name": "KI4 chapter 4",
 "comp": "KI4",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI4_05",
@@ -14247,7 +14260,8 @@
 "broll": [],
 "name": "KI4 chapter 5",
 "comp": "KI4",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KM2_01",
@@ -14531,7 +14545,8 @@
 "name": "KM2 chapter 1",
 "comp": "KM2",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_02",
@@ -14785,7 +14800,8 @@
 "name": "KM2 chapter 2",
 "comp": "KM2",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_03",
@@ -15079,7 +15095,8 @@
 "name": "KM2 chapter 3",
 "comp": "KM2",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_04",
@@ -15327,7 +15344,8 @@
 "name": "KM2 chapter 4",
 "comp": "KM2",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_05",
@@ -15587,7 +15605,8 @@
 "name": "KM2 chapter 5",
 "comp": "KM2",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_01",
@@ -15815,7 +15834,8 @@
 "name": "KM3 chapter 1",
 "comp": "KM3",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_02",
@@ -16027,7 +16047,8 @@
 "name": "KM3 chapter 2",
 "comp": "KM3",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_03",
@@ -16285,7 +16306,8 @@
 "name": "KM3 chapter 3",
 "comp": "KM3",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_04",
@@ -16491,7 +16513,8 @@
 "name": "KM3 chapter 4",
 "comp": "KM3",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_05",
@@ -16781,7 +16804,8 @@
 "name": "KM3 chapter 5",
 "comp": "KM3",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_01",
@@ -17077,7 +17101,8 @@
 "name": "KM4 chapter 1",
 "comp": "KM4",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_02",
@@ -17355,7 +17380,8 @@
 "name": "KM4 chapter 2",
 "comp": "KM4",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_03",
@@ -17603,7 +17629,8 @@
 "name": "KM4 chapter 3",
 "comp": "KM4",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_04",
@@ -17857,7 +17884,8 @@
 "name": "KM4 chapter 4",
 "comp": "KM4",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_05",
@@ -18111,6 +18139,7 @@
 "name": "KM4 chapter 5",
 "comp": "KM4",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 }
 ]
