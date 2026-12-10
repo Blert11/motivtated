@@ -250,7 +250,7 @@ def render(c):
     if c.get('logo'):
         ly = int(H * (0.9 if land else 0.865)); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
         fc = fc.replace('format=yuv420p[v]', 'format=yuv420p[v0]') + f";[2:v]scale=-1:{lh},format=rgba,colorchannelmixer=aa=0.72[lg];[v0][lg]overlay=(W-w)/2:{ly}-h/2:enable='gte(t,0.6)',format=yuv420p[v]"
-    outp = f"{OUT}/{c['name']}.mp4"
+    outp = f"{OUT}/{cid}.mp4"
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-i', f'{OUT}/{cid}.wav'] + (['-i', f"logos/{c['logo']}"] if c.get('logo') else []) + ['-filter_complex', fc, '-map', '[v]', '-map', '1:a',
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '14M', '-bufsize', '28M', '-profile:v', 'high', '-pix_fmt', 'yuv420p',

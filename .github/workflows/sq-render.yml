@@ -1,0 +1,48 @@
+name: SQ render
+'on':
+  push:
+    branches: [sq-work]
+    paths: ['clips.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: clips.json
+      - id: p
+        run: echo "ids=$(python3 -c "import json;print(json.dumps([c['id'] for c in json.load(open('clips.json')) if not c.get('skip')]))")" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /render.py
+            /fetch.py
+            /clips.json
+            /fonts/
+            /haar/
+            /logos/
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+          pip install -q opencv-python-headless numpy
+      - run: python fetch.py ${{ matrix.id }}
+      - run: python render.py ${{ matrix.id }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in out/*.mp4; do gh release upload sq-out "$f" --clobber; done
