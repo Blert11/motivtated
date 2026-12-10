@@ -92,7 +92,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "01. Allahu i lëviz malet për ty"
+"name": "01. Allahu i lëviz malet për ty",
+"skip": true
 },
 {
 "id": "B1",
@@ -194,7 +195,8 @@
 117.9
 ]
 ],
-"name": "02. Truri yt mund të ndryshojë"
+"name": "02. Truri yt mund të ndryshojë",
+"skip": true
 },
 {
 "id": "M1",
@@ -283,7 +285,8 @@
 ],
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
 "broll": [],
-"name": "03. Qajmë që s'kemi këpucë"
+"name": "03. Qajmë që s'kemi këpucë",
+"skip": true
 },
 {
 "id": "A03",
@@ -421,7 +424,8 @@
 52.5
 ]
 ],
-"name": "04. Ishim të mjerë sepse e linim namazin"
+"name": "04. Ishim të mjerë sepse e linim namazin",
+"skip": true
 },
 {
 "id": "B2",
@@ -522,7 +526,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "05. Çdo zakon fillon me një mendim"
+"name": "05. Çdo zakon fillon me një mendim",
+"skip": true
 },
 {
 "id": "M2",
@@ -636,7 +641,8 @@
 1095.3
 ]
 ],
-"name": "06. Tragjedia e kohës moderne"
+"name": "06. Tragjedia e kohës moderne",
+"skip": true
 },
 {
 "id": "A04",
@@ -743,7 +749,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "07. Vdekja e tij është në duart e tua"
+"name": "07. Vdekja e tij është në duart e tua",
+"skip": true
 },
 {
 "id": "B3",
@@ -868,7 +875,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "08. 40 ditë për sabahun në xhami"
+"name": "08. 40 ditë për sabahun në xhami",
+"skip": true
 },
 {
 "id": "M3",
@@ -1012,7 +1020,8 @@
 250.6
 ]
 ],
-"name": "09. Mirënjohja të bën të lumtur"
+"name": "09. Mirënjohja të bën të lumtur",
+"skip": true
 },
 {
 "id": "A05",
@@ -1107,7 +1116,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "10. Kjo dunja të thyen zemrën"
+"name": "10. Kjo dunja të thyen zemrën",
+"skip": true
 },
 {
 "id": "B4",
@@ -1221,7 +1231,8 @@
 1016.7
 ]
 ],
-"name": "11. Mos e diagnostikoni veten"
+"name": "11. Mos e diagnostikoni veten",
+"skip": true
 },
 {
 "id": "M4",
@@ -1338,7 +1349,8 @@
 ],
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
 "broll": [],
-"name": "12. Je multi-trilioner"
+"name": "12. Je multi-trilioner",
+"skip": true
 },
 {
 "id": "A06",
@@ -1464,7 +1476,8 @@
 810.4
 ]
 ],
-"name": "13. Musliman vetëm para njerëzve"
+"name": "13. Musliman vetëm para njerëzve",
+"skip": true
 },
 {
 "id": "B5",
@@ -1595,7 +1608,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "14. Allahu nuk të lë"
+"name": "14. Allahu nuk të lë",
+"skip": true
 },
 {
 "id": "M5",
@@ -1690,7 +1704,8 @@
 ],
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
 "broll": [],
-"name": "15. Bëje këtë çdo mëngjes"
+"name": "15. Bëje këtë çdo mëngjes",
+"skip": true
 },
 {
 "id": "A07",
@@ -1791,7 +1806,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "16. Mos i ndërpre lidhjet me prindërit"
+"name": "16. Mos i ndërpre lidhjet me prindërit",
+"skip": true
 },
 {
 "id": "B6",
@@ -1910,7 +1926,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "17. Mundi ankthin duke bërë të kundërtën"
+"name": "17. Mundi ankthin duke bërë të kundërtën",
+"skip": true
 },
 {
 "id": "M6",
@@ -2030,7 +2047,8 @@
 298.9
 ]
 ],
-"name": "18. Mos prit ta humbasësh"
+"name": "18. Mos prit ta humbasësh",
+"skip": true
 },
 {
 "id": "A08",
@@ -2137,7 +2155,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "19. Droga që të çon në Xhenet"
+"name": "19. Droga që të çon në Xhenet",
+"skip": true
 },
 {
 "id": "B7",
@@ -2263,7 +2282,8 @@
 654.3
 ]
 ],
-"name": "20. 99 për qind e frikërave nuk ndodhin"
+"name": "20. 99 për qind e frikërave nuk ndodhin",
+"skip": true
 },
 {
 "id": "X1",
@@ -2374,7 +2394,8 @@
 ],
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
 "broll": [],
-"name": "21. Kush është burri i vërtetë"
+"name": "21. Kush është burri i vërtetë",
+"skip": true
 },
 {
 "id": "A09",
@@ -2475,7 +2496,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "22. Problemi jam unë"
+"name": "22. Problemi jam unë",
+"skip": true
 },
 {
 "id": "A10",
@@ -2576,7 +2598,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "23. Ankesën ia drejtoj vetëm Allahut"
+"name": "23. Ankesën ia drejtoj vetëm Allahut",
+"skip": true
 },
 {
 "id": "A11",
@@ -2702,7 +2725,8 @@
 295.6
 ]
 ],
-"name": "24. Nëna ime vdiq në Mekë"
+"name": "24. Nëna ime vdiq në Mekë",
+"skip": true
 },
 {
 "id": "A12",
@@ -2810,7 +2834,8 @@
 266.7
 ]
 ],
-"name": "25. Pejgamberi jetoi vetëm 6 vjet me nënën"
+"name": "25. Pejgamberi jetoi vetëm 6 vjet me nënën",
+"skip": true
 },
 {
 "id": "A13",
@@ -2923,7 +2948,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "26. Dija pa ahlak nuk vlen asgjë"
+"name": "26. Dija pa ahlak nuk vlen asgjë",
+"skip": true
 },
 {
 "id": "A14",
@@ -3055,7 +3081,8 @@
 85.3
 ]
 ],
-"name": "27. Lërini të rinjtë në xhami"
+"name": "27. Lërini të rinjtë në xhami",
+"skip": true
 },
 {
 "id": "A15",
@@ -3156,7 +3183,8 @@
 ],
 "logo": "Seated-Prayer-White-Transparent.png",
 "broll": [],
-"name": "28. Ti mund të jesh Selahudini i radhës"
+"name": "28. Ti mund të jesh Selahudini i radhës",
+"skip": true
 },
 {
 "id": "A16",
@@ -3257,7 +3285,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "29. Allahu ta dëgjon lotin"
+"name": "29. Allahu ta dëgjon lotin",
+"skip": true
 },
 {
 "id": "A17",
@@ -3364,7 +3393,8 @@
 ],
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
 "broll": [],
-"name": "30. Tehexhudi është arma ime"
+"name": "30. Tehexhudi është arma ime",
+"skip": true
 },
 {
 "id": "A18",
@@ -3478,7 +3508,8 @@
 355.9
 ]
 ],
-"name": "31. Ata kishin burra si unë"
+"name": "31. Ata kishin burra si unë",
+"skip": true
 },
 {
 "id": "A19",
@@ -3597,7 +3628,8 @@
 ],
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "broll": [],
-"name": "32. Mos ia hap zemrën askujt"
+"name": "32. Mos ia hap zemrën askujt",
+"skip": true
 },
 {
 "id": "T02",
@@ -3848,7 +3880,8 @@
 4.49
 ]
 ],
-"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë"
+"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë",
+"skip": true
 },
 {
 "id": "G1",
@@ -4123,7 +4156,8 @@
 0.23
 ]
 ],
-"name": "02. Nuk flija dot natën pa para"
+"name": "02. Nuk flija dot natën pa para",
+"skip": true
 },
 {
 "id": "T03",
@@ -4380,7 +4414,8 @@
 11.21
 ]
 ],
-"name": "03. A jam skllav i mendimeve të tyre"
+"name": "03. A jam skllav i mendimeve të tyre",
+"skip": true
 },
 {
 "id": "G2",
@@ -4661,7 +4696,8 @@
 1.41
 ]
 ],
-"name": "04. Askujt s'i intereson si ndihesh"
+"name": "04. Askujt s'i intereson si ndihesh",
+"skip": true
 },
 {
 "id": "T04",
@@ -4894,7 +4930,8 @@
 0.6
 ]
 ],
-"name": "05. Fitorja është përgjithmonë"
+"name": "05. Fitorja është përgjithmonë",
+"skip": true
 },
 {
 "id": "G3",
@@ -5181,7 +5218,8 @@
 4.2
 ]
 ],
-"name": "06. Disiplina, jo motivimi"
+"name": "06. Disiplina, jo motivimi",
+"skip": true
 },
 {
 "id": "T05",
@@ -5384,7 +5422,8 @@
 0.28
 ]
 ],
-"name": "07. Paguaji borxhet si burrë"
+"name": "07. Paguaji borxhet si burrë",
+"skip": true
 },
 {
 "id": "G4",
@@ -5615,7 +5654,8 @@
 2.02
 ]
 ],
-"name": "08. Mund të ishe dikush"
+"name": "08. Mund të ishe dikush",
+"skip": true
 },
 {
 "id": "T06",
@@ -5866,7 +5906,8 @@
 0.36
 ]
 ],
-"name": "09. Plani është më i madh se egoja"
+"name": "09. Plani është më i madh se egoja",
+"skip": true
 },
 {
 "id": "H2",
@@ -6119,7 +6160,8 @@
 2.28
 ]
 ],
-"name": "10. Askush s'do ta bëjë për ty"
+"name": "10. Askush s'do ta bëjë për ty",
+"skip": true
 },
 {
 "id": "T08",
@@ -6358,7 +6400,8 @@
 3.76
 ]
 ],
-"name": "11. Gjithçka është faji im"
+"name": "11. Gjithçka është faji im",
+"skip": true
 },
 {
 "id": "H5",
@@ -6603,7 +6646,8 @@
 4.17
 ]
 ],
-"name": "12. Mërzia të paralizon"
+"name": "12. Mërzia të paralizon",
+"skip": true
 },
 {
 "id": "T09",
@@ -6842,7 +6886,8 @@
 2.04
 ]
 ],
-"name": "13. Nuk ndiej mëshirë për veten"
+"name": "13. Nuk ndiej mëshirë për veten",
+"skip": true
 },
 {
 "id": "H6",
@@ -7135,7 +7180,8 @@
 19.4
 ]
 ],
-"name": "14. S'jam bërë për jetë normale"
+"name": "14. S'jam bërë për jetë normale",
+"skip": true
 },
 {
 "id": "T10",
@@ -7428,7 +7474,8 @@
 3.8
 ]
 ],
-"name": "15. Gjithçka është e përkohshme"
+"name": "15. Gjithçka është e përkohshme",
+"skip": true
 },
 {
 "id": "D1",
@@ -7721,7 +7768,8 @@
 8.21
 ]
 ],
-"name": "16. Kurrë s'je i lodhur kur fiton"
+"name": "16. Kurrë s'je i lodhur kur fiton",
+"skip": true
 },
 {
 "id": "T11",
@@ -7924,7 +7972,8 @@
 3.6
 ]
 ],
-"name": "17. Jam droni mbi detin me stuhi"
+"name": "17. Jam droni mbi detin me stuhi",
+"skip": true
 },
 {
 "id": "D2",
@@ -8227,7 +8276,8 @@
 0.89
 ]
 ],
-"name": "18. Beso që mund të arrish gjithçka"
+"name": "18. Beso që mund të arrish gjithçka",
+"skip": true
 },
 {
 "id": "T12",
@@ -8484,7 +8534,8 @@
 7.71
 ]
 ],
-"name": "19. Dhimbja tregon rrugën e duhur"
+"name": "19. Dhimbja tregon rrugën e duhur",
+"skip": true
 },
 {
 "id": "D3",
@@ -8733,7 +8784,8 @@
 4.97
 ]
 ],
-"name": "20. Burri i vërtetë kontrollon emocionet"
+"name": "20. Burri i vërtetë kontrollon emocionet",
+"skip": true
 },
 {
 "id": "T13",
@@ -8996,7 +9048,8 @@
 17.58
 ]
 ],
-"name": "21. Nëse lufta është përgjithmonë, mëso të luftosh"
+"name": "21. Nëse lufta është përgjithmonë, mëso të luftosh",
+"skip": true
 },
 {
 "id": "T14",
@@ -9247,7 +9300,8 @@
 9.03
 ]
 ],
-"name": "22. Mësohu me dhimbjen"
+"name": "22. Mësohu me dhimbjen",
+"skip": true
 },
 {
 "id": "T15",
@@ -9526,7 +9580,8 @@
 0.0
 ]
 ],
-"name": "23. Burrat e mëdhenj janë bërë nga dhimbja"
+"name": "23. Burrat e mëdhenj janë bërë nga dhimbja",
+"skip": true
 },
 {
 "id": "T18",
@@ -9819,7 +9874,8 @@
 3.75
 ]
 ],
-"name": "24. Respekt për atë që të mundi"
+"name": "24. Respekt për atë që të mundi",
+"skip": true
 },
 {
 "id": "KI1_01",
@@ -9922,7 +9978,8 @@
 "broll": [],
 "name": "KI1 chapter 1",
 "comp": "KI1",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI1_02",
@@ -10049,7 +10106,8 @@
 "broll": [],
 "name": "KI1 chapter 2",
 "comp": "KI1",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI1_03",
@@ -10146,7 +10204,8 @@
 "broll": [],
 "name": "KI1 chapter 3",
 "comp": "KI1",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI1_04",
@@ -10249,7 +10308,8 @@
 "broll": [],
 "name": "KI1 chapter 4",
 "comp": "KI1",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI1_05",
@@ -10364,7 +10424,8 @@
 "broll": [],
 "name": "KI1 chapter 5",
 "comp": "KI1",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI1_06",
@@ -10483,7 +10544,8 @@
 "broll": [],
 "name": "KI1 chapter 6",
 "comp": "KI1",
-"chapter": 6
+"chapter": 6,
+"skip": true
 },
 {
 "id": "KI1_07",
@@ -10586,7 +10648,8 @@
 "broll": [],
 "name": "KI1 chapter 7",
 "comp": "KI1",
-"chapter": 7
+"chapter": 7,
+"skip": true
 },
 {
 "id": "KM1_01",
@@ -10876,7 +10939,8 @@
 "name": "KM1 chapter 1",
 "comp": "KM1",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_02",
@@ -11112,7 +11176,8 @@
 "name": "KM1 chapter 2",
 "comp": "KM1",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_03",
@@ -11408,7 +11473,8 @@
 "name": "KM1 chapter 3",
 "comp": "KM1",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_04",
@@ -11664,7 +11730,8 @@
 "name": "KM1 chapter 4",
 "comp": "KM1",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_05",
@@ -11930,7 +11997,8 @@
 "name": "KM1 chapter 5",
 "comp": "KM1",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_06",
@@ -12220,7 +12288,8 @@
 "name": "KM1 chapter 6",
 "comp": "KM1",
 "chapter": 6,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_07",
@@ -12502,6 +12571,5546 @@
 "name": "KM1 chapter 7",
 "comp": "KM1",
 "chapter": 7,
+"stars": false,
+"skip": true
+},
+{
+"id": "KI2_01",
+"srcname": "habits",
+"page": "islam",
+"dur": 65.03,
+"style": "boldital",
+"units": [
+[
+0.0,
+15.26,
+"A keni dëgjuar për termin neuroplasticitet? Vëllezër e motra, trurin që kemi, ne kemi kontroll ta ndryshojmë ashtu siç duam.",
+"neuroplasticitet"
+],
+[
+16.1,
+22.92,
+"Nuk është detyrë e lehtë, por mundemi. Brenda tij ka kanale të vogla. Neuronet lidhen me neurone të tjera.",
+"Neuronet"
+],
+[
+24.44,
+27.64,
+"30 miliardë, 300 miliardë, s'e di, shumë miliarda neurone.",
+"miliardë"
+],
+[
+27.64,
+36.64,
+"Lidhen e krijojnë autostrada e rrugë, rriten si rrënjë të vogla dhe krijojnë ura e lidhje të reja.",
+"autostrada"
+],
+[
+36.64,
+41.8,
+"Kur krijon zakone, këto kanale rriten. Krijon zakone të tjera, rriten kanale të tjera.",
+"krijon"
+],
+[
+41.8,
+44.8,
+"Kur ndalon disa zakone, ato kanale pakësohen e rriten të tjera.",
+"pakësohen"
+],
+[
+44.8,
+48.2,
+"Truri yt rilidhet çdo herë. Është studim i bukur.",
+"rilidhet"
+],
+[
+49.54,
+60.3,
+"Dhe Allahu xh.sh. na e tregon këtë në Kuran. Na tregon se jemi përgjegjës për atë që vendos truri ynë.",
+"përgjegjës"
+],
+[
+60.3,
+64.68,
+"Por përgjegjës jemi për pjesën e përparme të trurit, jo për pjesën tjetër.",
+"përgjegjës"
+]
+],
+"zooms": [
+15.26,
+17.62,
+22.92
+],
+"pieces": [
+[
+0,
+65.03
+]
+],
+"frame": "land",
+"grade": "golden",
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 10,
+"stars": false,
+"src": "src/B1.mp4",
+"crop": [
+0,
+0,
+1090,
+535
+],
+"crop_land": [
+0,
+0,
+1090,
+535
+],
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"broll": [],
+"name": "KI2 chapter 1",
+"comp": "KI2",
+"chapter": 1
+},
+{
+"id": "KI2_02",
+"srcname": "akhi",
+"page": "islam",
+"dur": 62.62,
+"style": "boldital",
+"units": [
+[
+0.15,
+9.59,
+"Ishte një xhenaze e një djali që u vra, dhe disa nga shokët e mi shkuan në xhenaze.",
+"xhenaze"
+],
+[
+9.59,
+18.27,
+"Panë nënën e tij. Nëna filloi t'u lutej: Ju lutem, flisni me djalin tim. Po vuan 34 vjet burg.",
+"filloi"
+],
+[
+18.27,
+25.17,
+"Nuk ka me kë të flasë. Askush s'i shkruan letra, askush s'i dërgon para. Vetëm unë.",
+"shkruan"
+],
+[
+25.17,
+28.31,
+"Ju lutem, flisni me djalin tim. Është i mjerë. Po qan.",
+"flisni"
+],
+[
+30.05,
+38.59,
+"Çfarë i thanë asaj nëne? Anglezët kanë një shprehje të bukur: E shtrove shtratin, tani fli në të.",
+"Anglezët"
+],
+[
+40.21,
+45.51,
+"Vëllai im, ti shkove dhe e kundërshtove Allahun xh.sh., dhe ky është rezultati.",
+"kundërshtove"
+],
+[
+46.77,
+56.57,
+"Ç'ndodhi me vëllazërinë? Ç'ndodhi me shoqërinë? Me lënien e mosmarrëveshjeve mënjanë dhe qëndrimin bashkë? Ky është ummeti.",
+"mosmarrëveshjeve"
+],
+[
+56.57,
+60.41,
+"Gjithçka është maskë. Gjithçka është e rreme në këtë dunja.",
+"Gjithçka"
+],
+[
+60.41,
+62.27,
+"Kjo dunja është krijuar për të ta thyer zemrën.",
+"krijuar"
+]
+],
+"zooms": [
+28.310000000000002,
+38.59000000000003,
+54.889999999999986
+],
+"pieces": [
+[
+334.39,
+397.01
+]
+],
+"frame": "land",
+"grade": "moody",
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 25.03,
+"stars": false,
+"src": "src/A05.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"broll": [],
+"name": "KI2 chapter 2",
+"comp": "KI2",
+"chapter": 2
+},
+{
+"id": "KI2_03",
+"srcname": "hammuda",
+"page": "islam",
+"dur": 64.35,
+"style": "boldital",
+"units": [
+[
+0.15,
+10.47,
+"Ka një fjalë të vjetër që thotë: qajmë që s'kemi këpucë, derisa takojmë dikë që s'ka këmbë.",
+"takojmë"
+],
+[
+10.47,
+18.438,
+"Duket se natyra e njeriut është e tillë që duhet t'i merret gjithçka e",
+"gjithçka"
+],
+[
+18.438,
+25.33,
+"të mbetet pa asgjë, që ta kuptojë vlerën e asaj që është pak.",
+"kuptojë"
+],
+[
+25.33,
+29.87,
+"Shumica e njerëzve e kuptojnë vlerën e shëndetit vetëm kur sëmuren.",
+"shëndetit"
+],
+[
+29.87,
+34.63,
+"Shumica e kuptojnë vlerën e parave, qoftë edhe të një rroge minimale,",
+"kuptojnë"
+],
+[
+34.63,
+45.49,
+"kur mbeten pa asgjë. Shumica e njohin mirësinë me të cilën Allahu xh.sh. i ka mbuluar nga koka te këmbët,",
+"mirësinë"
+],
+[
+45.49,
+50.63,
+"vetëm pasi ajo u merret. Dhe një tjetër e vërtetë thotë:",
+"vërtetë"
+],
+[
+51.51,
+64.37,
+"njeriu s'mund të jetojë kurrë në mirëqenie e lumturi derisa të mësojë të jetë mirënjohës ndaj Allahut xh.sh.",
+"mirënjohës"
+]
+],
+"zooms": [
+10.469999999999999,
+24.929999999999996,
+29.87
+],
+"pieces": [
+[
+11.23,
+75.58
+]
+],
+"frame": "land",
+"grade": "rich",
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 37.65,
+"stars": false,
+"src": "src/M1.mp4",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"broll": [],
+"name": "KI2 chapter 3",
+"comp": "KI2",
+"chapter": 3
+},
+{
+"id": "KI2_04",
+"srcname": "men",
+"page": "islam",
+"dur": 79.05,
+"style": "boldital",
+"units": [
+[
+0.15,
+5.67,
+"Hyn brenda, i sheh duke u mundur dhe i pyet: çfarë po bëni?",
+"brenda"
+],
+[
+5.67,
+12.544,
+"I thanë: o i Dërguari i Allahut, po mundemi për të parë kush",
+"Dërguari"
+],
+[
+12.544,
+23.12,
+"prej nesh është më burrë. Vëlla, a ka ndryshuar diçka në 1400 vjet?",
+"ndryshuar"
+],
+[
+23.12,
+31.02,
+"Por Pejgamberi a.s. ishte i shqetësuar për diçka shumë më të thellë. E çfarë tha?",
+"Pejgamberi"
+],
+[
+32.94,
+39.46,
+"Tha: burri i vërtetë mes jush nuk është ai që mund ta rrëzojë tjetrin fizikisht.",
+"fizikisht"
+],
+[
+39.46,
+42.96,
+"Këtë e bën kushdo me muskuj.",
+"kushdo"
+],
+[
+42.96,
+53.95,
+"Mos bini pre e fitnes së rrugës. Nuk do t'ju bëjë burra, do t'ju bëjë vetëm rrugaçë.",
+"rrugaçë"
+],
+[
+56.03,
+67.03,
+"Tha: burri i vërtetë mes jush është ai që, kur i ndodh një fatkeqësi,",
+"fatkeqësi"
+],
+[
+70.84,
+78.7,
+"e kontrollon zemërimin dhe hidhërimin. E kontrollon, është i durueshëm. Ky është burri.",
+"kontrollon"
+]
+],
+"zooms": [
+31.019999999999982,
+38.95999999999998,
+42.45999999999995
+],
+"pieces": [
+[
+132.18,
+137.7
+],
+[
+180.56,
+198.16
+],
+[
+208.29,
+224.48
+],
+[
+227.24,
+230.74
+],
+[
+262.13,
+298.37
+]
+],
+"frame": "land",
+"grade": "teal",
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 2.0,
+"stars": false,
+"src": "src/X1.mp4",
+"crop": [
+0,
+0,
+1280,
+595
+],
+"crop_land": [
+0,
+0,
+1280,
+595
+],
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"broll": [],
+"name": "KI2 chapter 4",
+"comp": "KI2",
+"chapter": 4
+},
+{
+"id": "KI2_05",
+"srcname": "akhi",
+"page": "islam",
+"dur": 64.66,
+"style": "boldital",
+"units": [
+[
+0.15,
+3.77,
+"Vëlla, prindërit kanë nevojë për ty.",
+"prindërit"
+],
+[
+3.77,
+10.13,
+"Nëna ime u kthye te Allahu, dhe më mungon çdo ditë. Çdo ditë qaj para Allahut xh.sh.",
+"Allahut"
+],
+[
+11.15,
+16.81,
+"Pse nuk bëra më shumë? Pse nuk e desha më shumë? Pse nuk u kujdesa më shumë për të?",
+"kujdesa"
+],
+[
+16.81,
+21.69,
+"Pse nuk bëra gjëra për familjen që ta bëja të lumtur?",
+"familjen"
+],
+[
+21.69,
+25.53,
+"Pse nuk u bëra hafiz i Kuranit? Pse nuk e mora fenë seriozisht?",
+"seriozisht"
+],
+[
+26.25,
+29.39,
+"Të gjitha këto më kalojnë nëpër mend. Nëna ime ka ikur, vëlla.",
+"kalojnë"
+],
+[
+30.33,
+35.63,
+"Sa prej jush i kanë ende nënën dhe babain? Ngrini dorën. Allahu Ekber.",
+"babain"
+],
+[
+36.41,
+43.35,
+"Vëlla, ke një xhevahir. Ke një njeri të vërtetë te i cili mund të kthehesh.",
+"xhevahir"
+],
+[
+43.35,
+45.33,
+"Unë nuk e kam këtë. Unë kthehem vetëm te kujtimet.",
+"kujtimet"
+],
+[
+46.59,
+52.27,
+"Nëna ime shkoi në Umre për herë të parë në jetën e saj. Dhe nuk u kthye më, vëlla.",
+"shkoi"
+],
+[
+52.27,
+58.69,
+"Ndërroi jetë në Mekë. Çfarë nderi, vëlla. Çfarë nderi. U varros në Mekë.",
+"Ndërroi"
+],
+[
+59.57,
+64.31,
+"Miliona njerëz ia falën xhenazen. Herën e parë, në moshën 56 vjeç.",
+"xhenazen"
+]
+],
+"zooms": [
+29.3900000000001,
+52.26999999999998,
+58.690000000000055
+],
+"pieces": [
+[
+1086.75,
+1151.41
+]
+],
+"frame": "land",
+"grade": "emerald",
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 31.05,
+"stars": false,
+"src": "src/A11.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"broll": [],
+"name": "KI2 chapter 5",
+"comp": "KI2",
+"chapter": 5
+},
+{
+"id": "KI3_01",
+"srcname": "hammuda",
+"page": "islam",
+"dur": 87.06,
+"style": "redkey",
+"units": [
+[
+0.15,
+7.27,
+"Një nga tragjeditë e modernitetit është se, edhe pse jetojmë në një kohë",
+"modernitetit"
+],
+[
+7.27,
+14.35,
+"kur askush s'ka pasur kurrë aq sa kemi ne sot, s'ka pasur kohë kur",
+"askush"
+],
+[
+14.35,
+22.21,
+"njerëzit të jenë më mosmirënjohës se sot. Një nga fatkeqësitë e jetës moderne",
+"mosmirënjohës"
+],
+[
+22.21,
+30.43,
+"është që i lë vitet e jetës tënde, ndoshta dekada, të kalojnë si në koma, si robot.",
+"ndoshta"
+],
+[
+30.43,
+45.57,
+"Sapo del nga shtëpia apo shtyp butonin e parë në pajisjen tënde, të mbulojnë shpërqendrimet, dëshirat dhe epshet.",
+"shpërqendrimet"
+],
+[
+45.57,
+50.018,
+"Dikush do të të shesë diçka, dikush do të ta marrë",
+"Dikush"
+],
+[
+50.018,
+56.39,
+"vëmendjen kudo që shikon. Në çdo hap ka dikë që reklamon",
+"vëmendjen"
+],
+[
+56.39,
+70.09,
+"diçka. Moderniteti është ndërtuar të të kujtojë dëshirat e kaluara, madje krijon dëshira që s'e dije se i kishe,",
+"Moderniteti"
+],
+[
+70.09,
+77.41,
+"që të bëhesh konsumator e të blesh. Allahu xh.sh. ka thënë:",
+"konsumator"
+],
+[
+78.37,
+86.71,
+"Pak nga robërit e Mi janë mirënjohës. Dhe nga ata pak ishin pejgamberët e Allahut.",
+"pejgamberët"
+]
+],
+"zooms": [
+7.269999999999996,
+30.429999999999993,
+69.63000000000001
+],
+"pieces": [
+[
+117.39,
+204.45
+]
+],
+"frame": "land",
+"grade": "dusk",
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 10,
+"stars": false,
+"src": "src/M2.mp4",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"broll": [],
+"name": "KI3 chapter 1",
+"comp": "KI3",
+"chapter": 1
+},
+{
+"id": "KI3_02",
+"srcname": "akhi",
+"page": "islam",
+"dur": 61.2,
+"style": "redkey",
+"units": [
+[
+0.15,
+4.67,
+"Pejgamberi Muhamed a.s. ka thënë, dhe dua t'jua bëj të qartë të gjithëve:",
+"Pejgamberi"
+],
+[
+5.53,
+10.65,
+"Ai që i ndërpret lidhjet me prindërit e tij, nuk ka Xhenet për të.",
+"prindërit"
+],
+[
+11.99,
+18.41,
+"Le ta bëj të qartë: nuk ka Xhenet për të. Këto janë fjalët e Pejgamberit Muhamed a.s.",
+"Pejgamberit"
+],
+[
+18.41,
+20.43,
+"Ke problem me këtë, vëlla? Ke problem?",
+"problem"
+],
+[
+21.47,
+29.49,
+"Kur ta shohësh Pejgamberin a.s. në Ditën e Kiametit, ki të njëjtën guxim t'ia thuash atij.",
+"Pejgamberin"
+],
+[
+29.49,
+35.31,
+"Por realiteti është se kjo po i shqetëson bashkësitë tona. I ndërpresim lidhjet me këdo.",
+"bashkësitë"
+],
+[
+35.31,
+43.61,
+"Tani prindërit po ndahen. Nëna na thotë: kjo është situata me babain, kjo është situata me nënën.",
+"prindërit"
+],
+[
+43.61,
+49.59,
+"Ose zgjidh njërin, ose tjetrin. Vetë prindërit tanë na thonë: duhet të zgjedhësh njërin.",
+"prindërit"
+],
+[
+50.53,
+57.43,
+"Dhe çfarë bëjmë ne? I dëgjojmë. Dua ta bëj të qartë, vëlla: mos i ndërpre lidhjet me askënd.",
+"dëgjojmë"
+],
+[
+58.31,
+60.85,
+"Mos i ndërpre lidhjet me familjen. Mos i ndërpre lidhjet me shokët.",
+"familjen"
+]
+],
+"zooms": [
+17.870000000000005,
+20.430000000000064,
+54.47000000000003
+],
+"pieces": [
+[
+571.92,
+633.12
+]
+],
+"frame": "land",
+"grade": "dusk",
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 47.06,
+"stars": false,
+"src": "src/A07.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"broll": [],
+"name": "KI3 chapter 2",
+"comp": "KI3",
+"chapter": 2
+},
+{
+"id": "KI3_03",
+"srcname": "habits",
+"page": "islam",
+"dur": 71.64,
+"style": "redkey",
+"units": [
+[
+0.15,
+5.11,
+"Ajo që të ndodh është se fillon të kesh mendim të ulët për veten.",
+"fillon"
+],
+[
+6.09,
+10.65,
+"Jam dështak. S'jam i denjë. Është e vërtetë ajo që thonë për mua.",
+"dështak"
+],
+[
+10.65,
+14.29,
+"Kështu fillon t'i vësh vetes këto emra dhe këto besime.",
+"Kështu"
+],
+[
+15.49,
+19.67,
+"Disa madje e përdorin fenë për të justifikuar mendimet e tyre të këqija.",
+"justifikuar"
+],
+[
+19.67,
+24.05,
+"Thonë: Zoti më urren. Ky është ndëshkim.",
+"ndëshkim"
+],
+[
+24.05,
+27.65,
+"Bëj dua, Ai s'ma pranon. Kjo do të thotë që Allahu xh.sh. s'është i kënaqur me mua.",
+"s'është"
+],
+[
+27.65,
+32.91,
+"Ndoshta sepse i thashë diçka nënës apo babait. Krijojnë kaq shumë gjëra për të cilat s'dinë vërtet.",
+"Krijojnë"
+],
+[
+32.91,
+39.01,
+"Ndonjëherë thonë: kaderi im. Kaderi i Allahut është që jeta ime të jetë fatkeqësi.",
+"Ndonjëherë"
+],
+[
+39.01,
+44.55,
+"Gjithçka është fatkeqësi. Kështu më ka shkruar Allahu. Jo. Si e di ti që Allahu ta ka shkruar këtë?",
+"fatkeqësi"
+],
+[
+44.55,
+47.95,
+"Kur vdes, mbaron. Por për sa kohë merr ende frymë, do të thotë që ke shpresë.",
+"shpresë"
+],
+[
+47.95,
+50.19,
+"Ka dyer. Allahu xh.sh. nuk të lë.",
+"Allahu"
+],
+[
+50.19,
+57.25,
+"Shiko pas dhe pyete veten: për çfarë jam vërtet i shqetësuar? Pse e kam besuar këtë?",
+"shqetësuar"
+],
+[
+57.25,
+60.93,
+"Sepse njerëzit ma thanë. Jo, nuk do ta besoj.",
+"njerëzit"
+],
+[
+60.93,
+65.15,
+"Përpiqu të bësh diçka në të cilën je i mirë, dhe bëje mirë.",
+"Përpiqu"
+],
+[
+65.15,
+71.29,
+"Nëse ia arrin, do të fillosh t'i thyesh besimet e rreme që kishe për veten.",
+"fillosh"
+]
+],
+"zooms": [
+27.529999999999973,
+41.50999999999999,
+56.64999999999998
+],
+"pieces": [
+[
+598.74,
+670.38
+]
+],
+"frame": "land",
+"grade": "emerald",
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 8.26,
+"stars": false,
+"src": "src/B5.mp4",
+"crop": [
+0,
+0,
+1090,
+535
+],
+"crop_land": [
+0,
+0,
+1090,
+535
+],
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"broll": [],
+"name": "KI3 chapter 3",
+"comp": "KI3",
+"chapter": 3
+},
+{
+"id": "KI3_04",
+"srcname": "akhi",
+"page": "islam",
+"dur": 69.3,
+"style": "redkey",
+"units": [
+[
+0.15,
+6.23,
+"Vëlla, një njeri mund të jetë hafiz i Kuranit. Mund të jetë dijetar. Mund të jetë nxënës i dijes.",
+"Kuranit"
+],
+[
+9.93,
+16.33,
+"Mos thuaj më. Mund të jetë dijetari më i madh në botë,",
+"dijetari"
+],
+[
+16.33,
+21.57,
+"por nëse sjellja dhe karakteri i tij janë të shëmtuar, të neveritshëm, të shqetësueshëm,",
+"shqetësueshëm"
+],
+[
+21.57,
+29.35,
+"beso më, vëlla, ajo dije, ai hifz, nuk vlejnë asgjë.",
+"vlejnë"
+],
+[
+29.35,
+36.05,
+"E shikon, jam shumë mirënjohës për vendin ku jam, që më thërrasin Akhi Ajman. Nuk jam ustaz. Nuk jam imam.",
+"mirënjohës"
+],
+[
+36.05,
+40.85,
+"Por fjala Akhi, kushdo që e thotë, automatikisht më bën vëllain e tij.",
+"automatikisht"
+],
+[
+41.73,
+45.45,
+"Ky është Akhi Ajman. Ky është vëllai im Ajman. Elhamdulil-lah për këtë.",
+"Elhamdulil-lah"
+],
+[
+45.45,
+49.57,
+"Dhe jam shumë i kënaqur me dijen e pakët që kam. E di pse, vëlla?",
+"kënaqur"
+],
+[
+49.57,
+55.93,
+"Kam parë njerëz që shkojnë të kërkojnë dije, dhe karakteri e sjellja e tyre ndaj muslimanëve janë të prishura.",
+"muslimanëve"
+],
+[
+55.93,
+59.193,
+"Dhe kam parë njerëz që shkuan të fitojnë dije dhe",
+"fitojnë"
+],
+[
+59.193,
+63.27,
+"bënë ndryshim në bashkësinë e tyre. U bënë më të mirë.",
+"bashkësinë"
+],
+[
+63.27,
+68.95,
+"E bënë familjen më të mirë, bashkësinë më të mirë, qytetin më të mirë, botën më të mirë.",
+"bashkësinë"
+]
+],
+"zooms": [
+28.75,
+40.84999999999991,
+49.17000000000007
+],
+"pieces": [
+[
+1375.52,
+1444.82
+]
+],
+"frame": "land",
+"grade": "dusk",
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 29.9,
+"stars": false,
+"src": "src/A13.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"broll": [],
+"name": "KI3 chapter 4",
+"comp": "KI3",
+"chapter": 4
+},
+{
+"id": "KI3_05",
+"srcname": "hammuda",
+"page": "islam",
+"dur": 69.5,
+"style": "redkey",
+"units": [
+[
+0.15,
+6.767,
+"Mos u bë ai njeri që pret një fatkeqësi në",
+"fatkeqësi"
+],
+[
+6.767,
+10.55,
+"jetë për ta kuptuar sa borxh i ka pasur gjithmonë Allahut.",
+"gjithmonë"
+],
+[
+12.27,
+17.38,
+"Mos prit që një begati të të mbahet apo të të merret,",
+"begati"
+],
+[
+17.38,
+22.31,
+"për ta kuptuar sa i bekuar ishe. Mos u bë ai njeri.",
+"kuptuar"
+],
+[
+23.11,
+26.65,
+"Mos u bë si ai që mbetet i bllokuar në ashensor.",
+"bllokuar"
+],
+[
+27.37,
+32.203,
+"Merr frymë ajër të nxehtë e të lagësht, i merren mendtë,",
+"lagësht"
+],
+[
+32.203,
+37.01,
+"po bëhet rrezik, është kritike, është bllokuar dhe ka frikë.",
+"bllokuar"
+],
+[
+38.03,
+45.37,
+"30 minuta më vonë vjen ekipi i shpëtimit, dyert hapen, ai thith ajër të freskët e të pastër dhe thotë:",
+"shpëtimit"
+],
+[
+46.07,
+52.93,
+"Elhamdulilah, mund të marr frymë përsëri. Elhamdulilah për frymëmarrjen. Prit pak. Për çfarë po e falënderon Allahun?",
+"Elhamdulilah"
+],
+[
+52.93,
+59.83,
+"Për çfarë po e falënderon? Për një begati që e ke pasur gjithë jetën.",
+"falënderon"
+],
+[
+60.69,
+64.222,
+"Por duhej të të mbahej për gjysmë ore e pastaj",
+"mbahej"
+],
+[
+64.222,
+69.15,
+"të të kthehej, që ta kuptoje sa borxh i ke Allahut xh.sh.",
+"kthehej"
+]
+],
+"zooms": [
+22.310000000000173,
+45.37000000000012,
+59.830000000000155
+],
+"pieces": [
+[
+2026.86,
+2096.36
+]
+],
+"frame": "land",
+"grade": "teal",
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 49.2,
+"stars": false,
+"src": "src/M6.mp4",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"broll": [],
+"name": "KI3 chapter 5",
+"comp": "KI3",
+"chapter": 5
+},
+{
+"id": "KI4_01",
+"srcname": "habits",
+"page": "islam",
+"dur": 69.74,
+"style": "bebas",
+"units": [
+[
+0.15,
+2.63,
+"I thashë: është detyrë e madhe. Ai tha: si ta bëj?",
+"thashë"
+],
+[
+2.63,
+8.51,
+"I thashë: fillo me mendimin. Pastaj merr një ide. Pastaj planifikoje. Pastaj bëje.",
+"planifikoje"
+],
+[
+8.51,
+12.87,
+"Tha: mendimi im është të fal sabahun në xhami çdo ditë. Cila është ideja?",
+"mendimi"
+],
+[
+12.87,
+16.57,
+"Tha: do të fle më herët, sepse nëse s'fle herët, s'zgjohem dot.",
+"s'zgjohem"
+],
+[
+16.57,
+22.11,
+"S'do të pi kafe. S'do të ha vonë. Vakti i fundit do të jetë në 8 të mbrëmjes, për shembull.",
+"mbrëmjes"
+],
+[
+22.11,
+25.97,
+"Çfarëdo që bëri, e njihte veten. E planifikoi.",
+"planifikoi"
+],
+[
+25.97,
+28.99,
+"Pastaj u zgjua. Herën e parë ishte e vështirë. Herën e dytë më lehtë.",
+"vështirë"
+],
+[
+28.99,
+33.39,
+"Edhe unë luajta pak me trurin e tij. Duke studiuar neuroplasticitetin, duhet ta ndihmosh pak.",
+"neuroplasticitetin"
+],
+[
+33.39,
+38.73,
+"I dhashë thjesht një numër, çfarëdo numri. I thashë: do të të duhen 40 ditë.",
+"thjesht"
+],
+[
+40.23,
+42.67,
+"Ndoshta është e saktë, ndoshta jo. Thjesht i thashë 40 ditë.",
+"Ndoshta"
+],
+[
+43.39,
+51.37,
+"Pas 40 ditësh shkova të mbaj një ligjëratë në Sidnej, pra dy a tre muaj më vonë.",
+"ligjëratë"
+],
+[
+51.37,
+60.03,
+"Ai vjen e më thotë: vëlla, vallahi, funksionoi. Pas 40 ditësh s'mund të kthehesha më. Edhe sot e bëj.",
+"funksionoi"
+],
+[
+60.03,
+63.47,
+"I thashë: ndoshta duhej t'ia kisha vënë 20 ditë.",
+"ndoshta"
+],
+[
+63.47,
+69.39,
+"Por çështja është, vëllezër e motra, ai e ndryshoi. U bë zakon. U bë e lehtë.",
+"vëllezër"
+]
+],
+"zooms": [
+8.350000000000023,
+21.94999999999999,
+59.59000000000003
+],
+"pieces": [
+[
+347.01,
+416.75
+]
+],
+"frame": "land",
+"grade": "teal",
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 10,
+"stars": false,
+"src": "src/B3.mp4",
+"crop": [
+0,
+0,
+1090,
+535
+],
+"crop_land": [
+0,
+0,
+1090,
+535
+],
+"logo": "Seated-Prayer-White-Transparent.png",
+"broll": [],
+"name": "KI4 chapter 1",
+"comp": "KI4",
+"chapter": 1
+},
+{
+"id": "KI4_02",
+"srcname": "akhi",
+"page": "islam",
+"dur": 73.4,
+"style": "bebas",
+"units": [
+[
+0.15,
+10.07,
+"Pejgamberi Muhamed a.s. ka thënë: çdo njeri nga ummeti im do të falet, përveç atij që i shfaq mëkatet haptazi.",
+"Pejgamberi"
+],
+[
+11.13,
+17.99,
+"Vëlla, hyj në TikTok, në Snapchat, në Instagram, ku të duash.",
+"Instagram"
+],
+[
+17.99,
+23.17,
+"Çdokush po pi bar dhe po e fryn tymin drejt telefonit.",
+"telefonit"
+],
+[
+23.17,
+30.17,
+"Ose me të dashurat, me krahët rreth tyre. Ose po hanë në vende haram.",
+"dashurat"
+],
+[
+30.17,
+40.03,
+"Ose po pinë alkool, si t'ia quani ju. Vëlla, a këtu ka arritur ummeti?",
+"arritur"
+],
+[
+40.99,
+43.657,
+"A nuk i ke parë fotot dhe videot e vëllezërve dhe motrave",
+"vëllezërve"
+],
+[
+43.657,
+47.09,
+"tona që vuajnë në Palestinë? A e ke parë çfarë po ndodh?",
+"Palestinë"
+],
+[
+47.95,
+55.61,
+"Dhe e di cili ajet më vjen ndër mend për ta? Nga sureja Jusuf:",
+"sureja"
+],
+[
+55.61,
+66.41,
+"Unë ankesën dhe hidhërimin tim ia drejtoj vetëm Allahut. Janë të lodhur, vëlla. Janë të lodhur. Po vuajnë.",
+"hidhërimin"
+],
+[
+66.41,
+73.05,
+"Po vriten. Po dhunohen. Po torturohen. Dhe kjo vetëm sepse besojnë në La ilahe il-lallah.",
+"torturohen"
+]
+],
+"zooms": [
+10.069999999999936,
+55.049999999999955,
+68.50999999999999
+],
+"pieces": [
+[
+854.35,
+927.75
+]
+],
+"frame": "land",
+"grade": "rich",
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 29.74,
+"stars": false,
+"src": "src/A10.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Transparent.png",
+"broll": [],
+"name": "KI4 chapter 2",
+"comp": "KI4",
+"chapter": 2
+},
+{
+"id": "KI4_03",
+"srcname": "hammuda",
+"page": "islam",
+"dur": 85.72,
+"style": "bebas",
+"units": [
+[
+0.15,
+7.243,
+"Ka shumë njerëz që kanë çdo arsye të jenë të mjerë, e prapë janë të lumtur.",
+"njerëz"
+],
+[
+7.243,
+11.508,
+"Pse? Nga mirënjohja. Dhe ka njerëz që kanë çdo",
+"mirënjohja"
+],
+[
+11.508,
+16.51,
+"arsye të jenë të lumtur, e prapë janë të mjerë. Pse? Nga mosmirënjohja.",
+"mosmirënjohja"
+],
+[
+16.51,
+27.47,
+"Çfarë zbuluam? Nuk është lumturia ajo që të bën mirënjohës. Mirënjohja është ajo që të bën të lumtur.",
+"mirënjohës"
+],
+[
+27.47,
+33.365,
+"Do t'ju tregoj një shembull. Shikoni një bisedë mes një mosmirënjohësi dhe një mirënjohësi,",
+"mosmirënjohësi"
+],
+[
+33.365,
+38.51,
+"e më thoni kush është më i lumtur. Ky është mosmirënjohësi:",
+"mosmirënjohësi"
+],
+[
+38.51,
+41.55,
+"Jeta është e vështirë. Shtëpia ime është plot lagështi.",
+"vështirë"
+],
+[
+41.55,
+46.35,
+"Por mirënjohësi i thotë: po, por pjesa më e madhe është në rregull.",
+"mirënjohësi"
+],
+[
+46.35,
+51.93,
+"Mosmirënjohësi thotë: shtëpia ime është shumë e vogël. Po më zë fryma. S'jetoj dot më mes këtyre katër mureve.",
+"Mosmirënjohësi"
+],
+[
+51.93,
+58.121,
+"Por mirënjohësi i thotë: është një çati mbi kokë, mbrojtje nga moti,",
+"mirënjohësi"
+],
+[
+58.121,
+61.61,
+"një vend privat për ty dhe të dashurit e tu.",
+"dashurit"
+],
+[
+61.61,
+65.89,
+"Është vend ku i bën sexhde Allahut xh.sh. A nuk është kështu?",
+"Allahut"
+],
+[
+65.89,
+71.95,
+"Thuaj elhamdulilah. Mosmirënjohësi thotë: jam i varfër. S'kam asgjë në emrin tim.",
+"Mosmirënjohësi"
+],
+[
+71.95,
+77.95,
+"Jetoj me ndihma sociale prej pesë a dhjetë vjetësh. S'po dal dot nga ky rreth.",
+"sociale"
+],
+[
+78.85,
+85.37,
+"Çfarë të bëj? S'kam asgjë, jam i varfër, s'ia dal dot me shpenzimet. S'mund të jetoj kështu.",
+"shpenzimet"
+]
+],
+"zooms": [
+27.470000000000027,
+51.92999999999995,
+65.76999999999998
+],
+"pieces": [
+[
+694.75,
+780.47
+]
+],
+"frame": "land",
+"grade": "golden",
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 3.14,
+"stars": false,
+"src": "src/M3.mp4",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Transparent.png",
+"broll": [],
+"name": "KI4 chapter 3",
+"comp": "KI4",
+"chapter": 3
+},
+{
+"id": "KI4_04",
+"srcname": "akhi",
+"page": "islam",
+"dur": 75.17,
+"style": "bebas",
+"units": [
+[
+0.15,
+9.27,
+"Njoh një vëlla që është therur me thikë mbi njëqind herë. Mbi njëqind herë. Dhe është ende gjallë.",
+"njëqind"
+],
+[
+10.05,
+15.41,
+"Në raste të ndryshme, natyrisht. Disa do ta quanin viktimë. Ai nuk është viktimë, vëlla.",
+"natyrisht"
+],
+[
+16.51,
+23.35,
+"I thashë: Vëlla, si është e mundur që të kanë therur mbi njëqind herë dhe je ende gjallë? Si?",
+"njëqind"
+],
+[
+25.05,
+27.25,
+"I ke plagët kudo.",
+"plagët"
+],
+[
+29.85,
+36.06,
+"Më tha: Kurrë, kurrë nuk e lë namazin e natës, tehexhudin.",
+"tehexhudin"
+],
+[
+36.9,
+41.66,
+"Tha: Tehexhudi është arma ime. Përveç pesë namazeve, tehexhudi është arma ime.",
+"Tehexhudi"
+],
+[
+42.58,
+50.84,
+"Tehexhudi është mbrojtja ime. Tehexhudi më mban gjatë ditës. Tehexhudi më bën të ndihem gjallë.",
+"Tehexhudi"
+],
+[
+50.84,
+54.22,
+"Pse? Sepse Allahu xh.sh. zbret në qiellin më të ulët,",
+"qiellin"
+],
+[
+54.22,
+61.94,
+"dhe pyet: ku janë robërit e Mi që më kërkojnë diçka?",
+"kërkojnë"
+],
+[
+61.94,
+73.72,
+"Ku janë ata që do t'i ngrenë duart e do të bëjnë dua, që t'u jap atë që kërkojnë?",
+"kërkojnë"
+],
+[
+73.72,
+74.82,
+"Ku janë robërit e Mi, vëlla?",
+"robërit"
+]
+],
+"zooms": [
+27.25,
+36.059999999999945,
+61.36000000000013
+],
+"pieces": [
+[
+1778.77,
+1853.94
+]
+],
+"frame": "land",
+"grade": "moody",
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 38.86,
+"stars": false,
+"src": "src/A17.mp4",
+"crop": [
+0,
+80,
+1010,
+720
+],
+"crop_land": [
+0,
+112,
+1280,
+720
+],
+"logo": "Seated-Prayer-White-Transparent.png",
+"broll": [],
+"name": "KI4 chapter 4",
+"comp": "KI4",
+"chapter": 4
+},
+{
+"id": "KI4_05",
+"srcname": "habits",
+"page": "islam",
+"dur": 76.64,
+"style": "bebas",
+"units": [
+[
+0.15,
+7.95,
+"Vajza ime më shikon dhe unë thjesht rri aty. Vetëm më shikon. Them: çfarë?",
+"thjesht"
+],
+[
+9.25,
+11.21,
+"Të gjithë baballarët po hipin, babi.",
+"baballarët"
+],
+[
+12.75,
+20.61,
+"Fillova të djersij. Thashë: nëse s'hipi, vajza ime do të mendojë gjithë jetën që jam i dobët. Frikacak. I dobët.",
+"Frikacak"
+],
+[
+20.61,
+22.79,
+"Pastaj fillova të mendoj, fillova të kem sulme ankthi.",
+"fillova"
+],
+[
+23.59,
+27.43,
+"Vajza ime do të rritet duke më parë të dobët. Do të bëhet edhe ajo e dobët.",
+"rritet"
+],
+[
+27.43,
+35.15,
+"O Zot. Oh, jo. Fillova të imagjinoja gjëra që s'kishin ndodhur ende.",
+"imagjinoja"
+],
+[
+35.15,
+37.61,
+"Subhanallah, mora shokun dhe i thashë: më ndihmo, vëlla.",
+"Subhanallah"
+],
+[
+38.49,
+43.29,
+"I shtrëngova dhëmbët dhe thashë: do ta bëj. S'më intereson nëse djersij, dridhem apo bie të fikët.",
+"shtrëngova"
+],
+[
+44.31,
+50.01,
+"Hipa deri lart. Ai gati pësoi infarkt. Dhe elhamdulilah, e bëra.",
+"elhamdulilah"
+],
+[
+50.73,
+58.15,
+"Dhe pasi e bëra, e di çfarë? Thashë: do t'i provoj të gjitha. Çdo lojë. Dua ta pushtoj botën.",
+"pushtoj"
+],
+[
+58.91,
+64.87,
+"Vetëbesimi m'u rrit menjëherë. Sigurisht, s'ua këshilloj të gjithëve këtë. Mund të lëndoheni.",
+"Vetëbesimi"
+],
+[
+65.83,
+71.507,
+"Por mësimi është: mënyra për ta mundur ankthin është të bësh",
+"ankthin"
+],
+[
+71.507,
+76.29,
+"të kundërtën dhe t'i provosh vetes që s'je ai që mendoje.",
+"kundërtën"
+]
+],
+"zooms": [
+7.9500000000000455,
+22.789999999999964,
+64.87
+],
+"pieces": [
+[
+703.02,
+779.66
+]
+],
+"frame": "land",
+"grade": "vivid",
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 14.03,
+"stars": false,
+"src": "src/B6.mp4",
+"crop": [
+0,
+0,
+1090,
+535
+],
+"crop_land": [
+0,
+0,
+1090,
+535
+],
+"logo": "Seated-Prayer-White-Transparent.png",
+"broll": [],
+"name": "KI4 chapter 5",
+"comp": "KI4",
+"chapter": 5
+},
+{
+"id": "KM2_01",
+"srcname": "guy",
+"page": "motiv",
+"dur": 74.6,
+"style": "accent",
+"units": [
+[
+0.15,
+3.69,
+"Nuk e di si ka njerëz pa para që flenë të qetë natën.",
+"njerëz"
+],
+[
+3.69,
+9.49,
+"Thonë: inflacioni është 20%, nafta është shtrenjtuar gjashtë herë. Gjithçka në lajme është gënjeshtër.",
+"shtrenjtuar"
+],
+[
+9.49,
+15.53,
+"S'kam asnjë shans të bëhem ndonjëherë i pasur. Ku e kam jastëkun? Çfarë nuk shkon me ju, njerëz?",
+"ndonjëherë"
+],
+[
+15.53,
+23.67,
+"Si adoleshent, shtrihesha natën dhe mendoja. E kisha kërkuar në internet. Ishte një Honda Civic Type R.",
+"adoleshent"
+],
+[
+23.67,
+28.31,
+"E doja shumë. Kushtonte 38.000 paund. S'kisha para. Kisha më pak se 50 paund në llogari. S'e përballoja dot.",
+"përballoja"
+],
+[
+28.31,
+31.63,
+"Pastaj pashë sa kushton një Ferrari. 210.000 paund.",
+"kushton"
+],
+[
+31.63,
+38.51,
+"I thashë vëllait tim: ka njerëz që kanë 210.000 paund për një makinë.",
+"vëllait"
+],
+[
+39.61,
+42.95,
+"Ai tha: po, edhe çfarë? Jo, jo, s'është 'edhe çfarë'. Si e bëjnë?",
+"s'është"
+],
+[
+42.95,
+48.162,
+"Edhe sikur të punoja gjashtë vjet, ta kursej çdo qindarkë,",
+"qindarkë"
+],
+[
+48.162,
+53.11,
+"të shkoja në punë në këmbë e të mos haja, s'do ta blija dot. Si e bëjnë këta njerëz?",
+"shkoja"
+],
+[
+53.11,
+58.61,
+"Nuk flija dot natën kur isha pa para. E dija që gjithçka ishte gënjeshtër. E dija që Matrica më gënjente.",
+"gënjeshtër"
+],
+[
+58.61,
+60.21,
+"E dija që duhej të gjeja një rrugëdalje.",
+"rrugëdalje"
+],
+[
+60.21,
+66.45,
+"Rrija e thoja: refuzoj t'i jetoj vitet e mia si qytetar i dorës së dytë,",
+"refuzoj"
+],
+[
+66.45,
+70.79,
+"kur ka njerëz që bëjnë çfarë të duan. Nuk e duroja dot.",
+"njerëz"
+],
+[
+70.79,
+74.25,
+"Dhe isha aq i pakënaqur, sa kjo më dha motivimin që më duhej për të shpëtuar.",
+"pakënaqur"
+]
+],
+"zooms": [
+11.170000000000002,
+12.149999999999999,
+60.09
+],
+"pieces": [
+[
+34.61,
+109.21
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 10,
+"src": "src/G1.m4a",
+"logo": "Motivational-M-Lime-Transparent.png",
+"broll": [
+[
+0.0,
+3.69,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+0.43
+],
+[
+3.69,
+2.338,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+11.68
+],
+[
+6.028,
+1.862,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+1.39
+],
+[
+7.89,
+2.333,
+"64.mp4",
+3.06
+],
+[
+10.223,
+2.147,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+12.54
+],
+[
+12.37,
+3.16,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+8.98
+],
+[
+15.53,
+3.211,
+"Reelvideo-41948.mp4",
+4.75
+],
+[
+18.741,
+3.309,
+"1327.mp4",
+3.2
+],
+[
+22.05,
+3.3,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+1.18
+],
+[
+25.35,
+2.96,
+"IMG_0187.MP4",
+8.41
+],
+[
+28.31,
+3.32,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+1.5
+],
+[
+31.63,
+3.086,
+"SaveInsta.App+-+2984508604847321873.MP4",
+4.43
+],
+[
+34.716,
+2.845,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+12.79
+],
+[
+37.561,
+2.049,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+2.72
+],
+[
+39.61,
+3.34,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+16.03
+],
+[
+42.95,
+2.372,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+1.92
+],
+[
+45.322,
+2.561,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+3.74
+],
+[
+47.883,
+3.307,
+"SaveIG.App_3177783237477123132.mp4",
+4.01
+],
+[
+51.19,
+3.378,
+"Reelvideo-21006.mp4",
+17.3
+],
+[
+54.568,
+2.991,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+4.12
+],
+[
+57.558,
+2.652,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+9.59
+],
+[
+60.21,
+2.365,
+"IMG_1405.MP4",
+5.87
+],
+[
+62.575,
+2.722,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+12.22
+],
+[
+65.297,
+2.354,
+"679.MOV",
+0.0
+],
+[
+67.651,
+1.659,
+"2285.MOV",
+1.37
+],
+[
+69.31,
+2.708,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+5.57
+],
+[
+72.018,
+2.582,
+"318158737_337461235836723_303571230406591357_n.mp4",
+20.89
+]
+],
+"name": "KM2 chapter 1",
+"comp": "KM2",
+"chapter": 1,
+"stars": false
+},
+{
+"id": "KM2_02",
+"srcname": "tate",
+"page": "motiv",
+"dur": 75.32,
+"style": "accent",
+"units": [
+[
+0.15,
+10.11,
+"Ndoshta arsyeja pse shumica nuk marrin rreziqe të mëdha është se kanë frikë se do t'i tallin.",
+"Ndoshta"
+],
+[
+10.11,
+18.55,
+"Për këtë do të flasim sot: për talljen, për njerëzit që qeshin me ty kur dështon.",
+"njerëzit"
+],
+[
+19.61,
+23.97,
+"Sepse mendoj se shumë prej jush nuk bëhen ata që duan",
+"mendoj"
+],
+[
+23.97,
+30.67,
+"të jenë, nga frika e mendimit të keq të të tjerëve.",
+"mendimit"
+],
+[
+30.67,
+33.27,
+"Dua ta bëj shumë të qartë që në fillim:",
+"fillim"
+],
+[
+35.77,
+43.49,
+"Nëse të shqetëson mendimi i të tjerëve për ty, ata tashmë të zotërojnë. Tashmë të kontrollojnë.",
+"kontrollojnë"
+],
+[
+43.49,
+52.69,
+"Nëse të shqetëson çfarë do të thonë, edhe nëse të duhet lavdërimi i tyre, ata të zotërojnë.",
+"shqetëson"
+],
+[
+53.59,
+58.06,
+"Nëse thua: do ta provoj këtë, e di që do",
+"provoj"
+],
+[
+58.06,
+63.35,
+"t'ia dal dhe të gjithë do të flasin mirë për mua,",
+"gjithë"
+],
+[
+63.35,
+67.834,
+"e për t'u siguruar, do të mashtroj, do të bëj diçka",
+"siguruar"
+],
+[
+67.834,
+74.97,
+"të pandershme, sepse më duhet që të flasin mirë për mua, ata tashmë të zotërojnë.",
+"pandershme"
+]
+],
+"zooms": [
+18.55000000000001,
+43.49000000000001,
+52.69
+],
+"pieces": [
+[
+109.94,
+185.26
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 34.6,
+"src": "src/T02.m4a",
+"logo": "Motivational-M-Lime-Transparent.png",
+"broll": [
+[
+0.0,
+2.453,
+"318158737_337461235836723_303571230406591357_n.mp4",
+12.2
+],
+[
+2.453,
+3.387,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+8.11
+],
+[
+5.84,
+2.952,
+"Reelvideo-41948.mp4",
+5.94
+],
+[
+8.792,
+2.498,
+"64.mp4",
+8.0
+],
+[
+11.29,
+2.781,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+1.56
+],
+[
+14.07,
+2.875,
+"Reelvideo-21006.mp4",
+2.04
+],
+[
+16.945,
+2.665,
+"IMG_7711(1).mov",
+0.0
+],
+[
+19.61,
+3.171,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+9.41
+],
+[
+22.781,
+2.716,
+"SaveIG.App_3177783237477123132.mp4",
+4.7
+],
+[
+25.497,
+2.406,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+0.26
+],
+[
+27.903,
+2.767,
+"IMG_1405.MP4",
+11.19
+],
+[
+30.67,
+2.331,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+11.81
+],
+[
+33.001,
+2.769,
+"IMG_0187.MP4",
+9.35
+],
+[
+35.77,
+3.168,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+29.04
+],
+[
+38.938,
+2.619,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+4.88
+],
+[
+41.556,
+3.031,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+3.78
+],
+[
+44.587,
+3.18,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+10.65
+],
+[
+47.767,
+3.317,
+"82503488004.MP4",
+0.85
+],
+[
+51.084,
+2.506,
+"SnapTik_App_7283899046652120326-HD.mp4",
+6.48
+],
+[
+53.59,
+2.627,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+3.17
+],
+[
+56.217,
+3.397,
+"1327.mp4",
+0.67
+],
+[
+59.613,
+3.737,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+7.74
+],
+[
+63.35,
+2.991,
+"1423.mp4",
+7.59
+],
+[
+66.341,
+2.676,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+2.45
+],
+[
+69.017,
+2.913,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+0.87
+],
+[
+71.93,
+3.39,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+8.72
+]
+],
+"name": "KM2 chapter 2",
+"comp": "KM2",
+"chapter": 2,
+"stars": false
+},
+{
+"id": "KM2_03",
+"srcname": "dark",
+"page": "motiv",
+"dur": 74.2,
+"style": "accent",
+"units": [
+[
+0.15,
+5.45,
+"Duhet të besosh se je burrë i vërtetë dhe që mund të arrish gjithçka.",
+"gjithçka"
+],
+[
+5.45,
+8.364,
+"Nuk po them që do ta arrish lehtë, as që",
+"arrish"
+],
+[
+8.364,
+11.27,
+"s'do të duhet shumë punë, as që do të ndodhë shpejt.",
+"ndodhë"
+],
+[
+11.27,
+13.93,
+"Por duhet të besosh që mund të arrish gjithçka.",
+"gjithçka"
+],
+[
+13.93,
+18.77,
+"Po të them diçka: qoftë të bëhem astronaut apo të ngjitem në Everest,",
+"astronaut"
+],
+[
+18.77,
+22.01,
+"më jep kohë të mjaftueshme të stërvitem dhe do ta bëj.",
+"mjaftueshme"
+],
+[
+22.01,
+24.71,
+"E di këtë me siguri, sepse e di kush jam si burrë.",
+"siguri"
+],
+[
+24.71,
+28.15,
+"Gjëja e dytë: duhet të jesh mendjemprehtë.",
+"mendjemprehtë"
+],
+[
+28.15,
+33.25,
+"Duhet të kuptosh që në këtë botë ka shumë njerëz që bëjnë gjëra të mahnitshme që ti s'i bën.",
+"mahnitshme"
+],
+[
+33.25,
+38.49,
+"Dhe kjo duhet të të nervozojë, sepse kur të nervozon, papritur bëhesh i motivuar.",
+"nervozojë"
+],
+[
+38.49,
+43.23,
+"Isha i vetmi që u nervozova kur ai Aston Martin ishte pranë meje, e unë kisha punën në shitje.",
+"nervozova"
+],
+[
+43.23,
+46.07,
+"Isha i vetmi që u nervozova kur pashë atë Ferrari të kalonte.",
+"nervozova"
+],
+[
+46.07,
+50.97,
+"Të tjerët s'u bezdisën. Nuk i shtyn asgjë ta arrijnë.",
+"bezdisën"
+],
+[
+50.97,
+55.31,
+"Të gjithë e dinë cili është vendimi i duhur. Njerëzit bëjnë sikur s'e dinë.",
+"Njerëzit"
+],
+[
+55.31,
+59.79,
+"E di që vendimi është të shkosh në palestër. E di që vendimi është ta lësh çokollatën.",
+"çokollatën"
+],
+[
+59.79,
+66.89,
+"E di që vendimi është të mos pish. Thjesht bën sikur s'e di. Oh, por ndihem kështu e ashtu.",
+"vendimi"
+],
+[
+66.89,
+72.17,
+"E di që duhet të jesh në palestër, qofsh i lumtur apo i trishtuar. S'ka rëndësi si ndihesh.",
+"trishtuar"
+],
+[
+72.17,
+73.85,
+"E di çfarë duhet të bësh.",
+"çfarë"
+]
+],
+"zooms": [
+38.49000000000001,
+43.23000000000002,
+59.78999999999991
+],
+"pieces": [
+[
+327.43,
+378.25
+],
+[
+673.33,
+696.71
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 9.92,
+"src": "src/D2.m4a",
+"logo": "Motivational-M-Lime-Transparent.png",
+"broll": [
+[
+0.0,
+3.107,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+1.12
+],
+[
+3.107,
+3.056,
+"318158737_337461235836723_303571230406591357_n.mp4",
+21.81
+],
+[
+6.163,
+3.005,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+6.05
+],
+[
+9.169,
+2.858,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+0.57
+],
+[
+12.027,
+2.774,
+"2285.MOV",
+0.0
+],
+[
+14.801,
+3.969,
+"82503488004.MP4",
+4.54
+],
+[
+18.77,
+2.496,
+"IMG_7711(1).mov",
+0.0
+],
+[
+21.266,
+3.444,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+8.66
+],
+[
+24.71,
+3.44,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+3.31
+],
+[
+28.15,
+2.918,
+"SaveInsta.App+-+2984508604847321873.MP4",
+5.76
+],
+[
+31.068,
+3.096,
+"SnapTik_App_7164629136282012930-HD.mp4",
+5.44
+],
+[
+34.164,
+2.892,
+"IMG_0187.MP4",
+13.52
+],
+[
+37.056,
+3.306,
+"SaveIG.App_3177783237477123132.mp4",
+3.76
+],
+[
+40.363,
+2.867,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+1.3
+],
+[
+43.23,
+2.84,
+"Reelvideo-10659.mp4",
+8.59
+],
+[
+46.07,
+2.764,
+"1423.mp4",
+7.6
+],
+[
+48.834,
+2.9,
+"Reelvideo-41948.mp4",
+5.07
+],
+[
+51.734,
+3.576,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+5.73
+],
+[
+55.31,
+3.011,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+1.96
+],
+[
+58.321,
+3.389,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+1.78
+],
+[
+61.71,
+3.044,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+2.81
+],
+[
+64.754,
+2.136,
+"679.MOV",
+0.27
+],
+[
+66.89,
+3.22,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+21.3
+],
+[
+70.11,
+2.06,
+"Reelvideo-21006.mp4",
+17.61
+],
+[
+72.17,
+2.03,
+"IMG_0399.MOV",
+0.36
+]
+],
+"name": "KM2 chapter 3",
+"comp": "KM2",
+"chapter": 3,
+"stars": false
+},
+{
+"id": "KM2_04",
+"srcname": "tate",
+"page": "motiv",
+"dur": 65.43,
+"style": "accent",
+"units": [
+[
+0.15,
+4.746,
+"Nuk e gënjej Zotin, sepse i premtova Zotit që ato që them,",
+"premtova"
+],
+[
+4.746,
+10.19,
+"i mendoj. Dhe nuk mendoj se kam kaluar diçka vërtet të vështirë.",
+"vështirë"
+],
+[
+11.31,
+15.27,
+"Po, shkova në burg. Po, isha i mbyllur në shtëpi për tre vjet.",
+"mbyllur"
+],
+[
+15.27,
+19.39,
+"Po, m'i morën të gjitha paratë. Po, nuk më lanë ta shihja nënën kur pati sulm në zemër.",
+"gjitha"
+],
+[
+19.39,
+23.49,
+"Po, nuk i pashë fëmijët për vite. Po, u përpoqën të ma shkatërrojnë emrin.",
+"shkatërrojnë"
+],
+[
+23.49,
+30.99,
+"Po, më ofendojnë në media, e kështu me radhë. Por unë nuk ndiej aspak mëshirë për veten. Nuk funksionoj kështu.",
+"funksionoj"
+],
+[
+30.99,
+38.344,
+"Pra nuk mendoj se ishte aq e vështirë. Mund të ishte më keq. Mund të kesh kancer,",
+"vështirë"
+],
+[
+38.344,
+41.81,
+"mund të humbësh një fëmijë në aksident. Mund të ishte shumë më keq.",
+"aksident"
+],
+[
+42.67,
+51.73,
+"Njerëzit më thonë: Ajo që të bënë është turp, është shumë e trishtë. Unë jam i patrazuar.",
+"patrazuar"
+],
+[
+51.73,
+54.13,
+"Ndoshta prandaj më urrejnë kaq shumë.",
+"Ndoshta"
+],
+[
+54.13,
+58.29,
+"Por i premtova Zotit se jam burri që thashë se jam, dhe pata rastin ta provoj.",
+"premtova"
+],
+[
+58.29,
+61.442,
+"Zoti na ruajttë, nëse më ndodh diçka edhe më e keqe,",
+"ruajttë"
+],
+[
+61.442,
+65.31,
+"shpresoj të mos ndodhë, por nëse ndodh, do të jem po i njëjti.",
+"shpresoj"
+]
+],
+"zooms": [
+15.149999999999864,
+18.930000000000064,
+58.17000000000007
+],
+"pieces": [
+[
+1092.96,
+1158.39
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 34.12,
+"src": "src/T09.m4a",
+"logo": "Motivational-M-Lime-Transparent.png",
+"broll": [
+[
+0.0,
+3.05,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+8.17
+],
+[
+3.05,
+3.172,
+"IMG_0187.MP4",
+6.36
+],
+[
+6.222,
+2.801,
+"2285.MOV",
+0.0
+],
+[
+9.023,
+2.287,
+"679.MOV",
+0.0
+],
+[
+11.31,
+3.184,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+2.01
+],
+[
+14.494,
+3.313,
+"318158737_337461235836723_303571230406591357_n.mp4",
+16.75
+],
+[
+17.807,
+2.738,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+16.65
+],
+[
+20.545,
+2.945,
+"SnapTik_App_7164629136282012930-HD.mp4",
+7.06
+],
+[
+23.49,
+2.48,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+5.11
+],
+[
+25.97,
+2.387,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+4.33
+],
+[
+28.357,
+2.633,
+"IMG_0399.MOV",
+0.35
+],
+[
+30.99,
+2.766,
+"SnapTik_App_7283899046652120326-HD.mp4",
+14.39
+],
+[
+33.756,
+3.14,
+"SaveIG.App_3177783237477123132.mp4",
+2.69
+],
+[
+36.896,
+2.625,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+7.06
+],
+[
+39.52,
+3.15,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+2.01
+],
+[
+42.67,
+2.313,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+12.97
+],
+[
+44.983,
+2.831,
+"Reelvideo-10659.mp4",
+1.82
+],
+[
+47.814,
+2.45,
+"1423.mp4",
+8.28
+],
+[
+50.263,
+3.124,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+0.9
+],
+[
+53.387,
+3.043,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+2.38
+],
+[
+56.43,
+2.79,
+"64.mp4",
+10.5
+],
+[
+59.221,
+2.356,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+12.82
+],
+[
+61.577,
+3.853,
+"SaveInsta.App+-+2984508604847321873.MP4",
+3.38
+]
+],
+"name": "KM2 chapter 4",
+"comp": "KM2",
+"chapter": 4,
+"stars": false
+},
+{
+"id": "KM2_05",
+"srcname": "howbad",
+"page": "motiv",
+"dur": 68.54,
+"style": "accent",
+"units": [
+[
+0.15,
+3.33,
+"Pse luftoj? A më pëlqen? Jo.",
+"luftoj"
+],
+[
+4.27,
+9.31,
+"A më pëlqen stërvitja? Jo. A më pëlqen të bie në peshë? Jo. A jam nervoz? Po.",
+"stërvitja"
+],
+[
+9.31,
+12.57,
+"A them me vete: çfarë po bëj? Po. Plotësisht.",
+"Plotësisht"
+],
+[
+13.47,
+17.13,
+"Fatkeqësisht, është nga ato gjëra që ose lind me to, ose jo.",
+"Fatkeqësisht"
+],
+[
+18.37,
+22.85,
+"E vetmja mënyrë si mund ta shpjegoj që të ketë kuptim",
+"shpjegoj"
+],
+[
+22.85,
+32.23,
+"është që nëse s'bëj diçka jashtëzakonisht të vështirë apo stresuese, jam në një mërzi të përhershme që më paralizon.",
+"jashtëzakonisht"
+],
+[
+32.23,
+37.25,
+"Nuk e shpjegoj dot. Shoh njerëz që thonë: s'po pres dot fundjavën, sepse dua ta shoh këtë film.",
+"fundjavën"
+],
+[
+37.95,
+43.91,
+"Mendoj: kujt i intereson një film? Pret fundjavën për një film, pret fundjavën për t'u dehur.",
+"intereson"
+],
+[
+43.91,
+48.07,
+"Këto gjëra për mua janë kaq të zakonshme. S'kanë asnjë kuptim.",
+"zakonshme"
+],
+[
+48.07,
+56.47,
+"Dhe nëse s'luftoj, nëse s'jam në një situatë stresi apo shqetësimi, jam vazhdimisht i mërzitur. Dhe mërzia të paralizon.",
+"vazhdimisht"
+],
+[
+56.47,
+62.65,
+"Nëse je njeri inteligjent dhe ke tru në kokë, s'mund të rrish ashtu i mërzitur, e di?",
+"inteligjent"
+],
+[
+62.65,
+65.45,
+"Prandaj shumica e njerëzve të zgjuar zgjedhin rrugën akademike për t'i ikur mërzisë.",
+"akademike"
+],
+[
+65.45,
+68.19,
+"Mësojnë, mësojnë, mësojnë. Por as kjo s'më ka interesuar kurrë.",
+"interesuar"
+]
+],
+"zooms": [
+9.069999999999993,
+56.00999999999999,
+62.19
+],
+"pieces": [
+[
+366.33,
+434.87
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 49.55,
+"src": "src/H5.m4a",
+"logo": "Motivational-M-Lime-Transparent.png",
+"broll": [
+[
+0.0,
+3.135,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+6.44
+],
+[
+3.135,
+2.295,
+"Reelvideo-21006.mp4",
+18.74
+],
+[
+5.43,
+2.52,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+2.63
+],
+[
+7.95,
+2.43,
+"Reelvideo-10659.mp4",
+1.41
+],
+[
+10.38,
+3.09,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+10.43
+],
+[
+13.47,
+2.846,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+9.15
+],
+[
+16.316,
+2.054,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+13.1
+],
+[
+18.37,
+2.494,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+6.04
+],
+[
+20.864,
+2.966,
+"SaveInsta.App+-+2984508604847321873.MP4",
+3.15
+],
+[
+23.83,
+3.073,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+11.09
+],
+[
+26.903,
+2.975,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+17.65
+],
+[
+29.877,
+2.353,
+"IMG_7711(1).mov",
+0.39
+],
+[
+32.23,
+3.367,
+"SaveIG.App_3177783237477123132.mp4",
+2.39
+],
+[
+35.597,
+2.353,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+2.23
+],
+[
+37.95,
+2.12,
+"318158737_337461235836723_303571230406591357_n.mp4",
+13.16
+],
+[
+40.07,
+3.012,
+"Reelvideo-41948.mp4",
+8.97
+],
+[
+43.082,
+2.687,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+11.34
+],
+[
+45.769,
+3.18,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+7.0
+],
+[
+48.949,
+3.228,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+3.24
+],
+[
+52.177,
+2.893,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+3.19
+],
+[
+55.07,
+2.647,
+"1423.mp4",
+1.09
+],
+[
+57.717,
+3.178,
+"IMG_0399.MOV",
+0.62
+],
+[
+60.895,
+2.633,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+3.6
+],
+[
+63.528,
+1.922,
+"IMG_1405.MP4",
+1.9
+],
+[
+65.45,
+3.09,
+"SnapTik_App_7283899046652120326-HD.mp4",
+20.93
+]
+],
+"name": "KM2 chapter 5",
+"comp": "KM2",
+"chapter": 5,
+"stars": false
+},
+{
+"id": "KM3_01",
+"srcname": "guy",
+"page": "motiv",
+"dur": 62.39,
+"style": "coolv",
+"units": [
+[
+0.0,
+2.02,
+"Mund të ishe dikush!",
+"dikush"
+],
+[
+3.38,
+6.38,
+"Gjithçka që duhej të bëje ishte të punoje këto vitet e fundit.",
+"Gjithçka"
+],
+[
+8.13,
+11.0,
+"Mund të ishe milioner, të dilje në pension.",
+"milioner"
+],
+[
+11.9,
+16.94,
+"Mund ta shpëtoje nënën tënde që të mos detyrohet të punojë.",
+"detyrohet"
+],
+[
+17.8,
+28.18,
+"Mund t'ua zgjasje jetën të dashurve me kujdes mjekësor. Mund t'i mbaje prindërit gjallë më gjatë.",
+"prindërit"
+],
+[
+28.94,
+35.16,
+"E prapë nuk u përpoqe. Është e premte! Po fiton para? Çfarë po bën?",
+"përpoqe"
+],
+[
+36.18,
+38.88,
+"Oh, ka një koncert. Dua shumë ta shoh këtë grup.",
+"koncert"
+],
+[
+40.0,
+43.68,
+"Me sa duket e meriton të humbasësh, mik. Me sa duket je thjesht budalla.",
+"humbasësh"
+],
+[
+44.48,
+48.9,
+"Dhe nuk më vjen keq për ty. Kështu e mendoj.",
+"Kështu"
+],
+[
+50.4,
+56.04,
+"Thjesht pa fat. Nuk je pa fat, je dembel. Nuk je pa fat.",
+"Thjesht"
+],
+[
+56.74,
+62.04,
+"Po merr frymë. Je me fat. Ata pa fat nuk janë më. Je gjallë dhe je dembel.",
+"gjallë"
+]
+],
+"zooms": [
+11.0,
+30.7,
+48.89999999999996
+],
+"pieces": [
+[
+0,
+31.05
+],
+[
+306.74,
+338.08
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 10,
+"src": "src/G4.m4a",
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"broll": [
+[
+0.0,
+2.338,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+5.44
+],
+[
+2.338,
+2.689,
+"SnapTik_App_7164629136282012930-HD.mp4",
+7.12
+],
+[
+5.027,
+3.103,
+"SaveInsta.App+-+2984508604847321873.MP4",
+21.26
+],
+[
+8.13,
+3.77,
+"318158737_337461235836723_303571230406591357_n.mp4",
+19.58
+],
+[
+11.9,
+2.439,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+7.2
+],
+[
+14.339,
+2.399,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+7.48
+],
+[
+16.738,
+2.407,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+1.73
+],
+[
+19.145,
+2.752,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+5.56
+],
+[
+21.896,
+3.391,
+"IMG_0399.MOV",
+0.34
+],
+[
+25.287,
+3.653,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+12.71
+],
+[
+28.94,
+3.134,
+"82503488004.MP4",
+4.24
+],
+[
+32.074,
+2.82,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+7.04
+],
+[
+34.894,
+3.036,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+2.22
+],
+[
+37.93,
+2.883,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+7.97
+],
+[
+40.813,
+2.867,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+13.33
+],
+[
+43.68,
+3.058,
+"Reelvideo-10659.mp4",
+7.05
+],
+[
+46.738,
+3.662,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+9.58
+],
+[
+50.4,
+2.402,
+"SnapTik_App_7283899046652120326-HD.mp4",
+3.67
+],
+[
+52.802,
+2.352,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+1.95
+],
+[
+55.154,
+3.355,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+1.57
+],
+[
+58.508,
+3.882,
+"IMG_1405.MP4",
+4.86
+]
+],
+"name": "KM3 chapter 1",
+"comp": "KM3",
+"chapter": 1,
+"stars": false
+},
+{
+"id": "KM3_02",
+"srcname": "tate",
+"page": "motiv",
+"dur": 61.2,
+"style": "coolv",
+"units": [
+[
+0.15,
+8.27,
+"Po ju jap një këshillë për jetën: kurrë mos ia mohoni fitoren kundërshtarit tuaj.",
+"kundërshtarit"
+],
+[
+9.89,
+13.47,
+"Është si të paguash një borxh. Nëse vë bast, je burrë.",
+"paguash"
+],
+[
+14.23,
+20.57,
+"Nëse vë 100 dollarë bast për një skuadër, shtrëngon dorën, skuadra jote humb dhe ti nuk paguan,",
+"shtrëngon"
+],
+[
+20.57,
+26.15,
+"çfarë burri të bën kjo? Jo, duhet t'i paguash bastet.",
+"paguash"
+],
+[
+27.07,
+35.85,
+"Forcat e universit nuk e duan dhe nuk e shpërblejnë kurrë një burrë që nuk i paguan bastet.",
+"shpërblejnë"
+],
+[
+38.03,
+46.21,
+"Ai e meriton këtë fitore. E meriton famën, lumturinë, paratë, meritën.",
+"lumturinë"
+],
+[
+46.21,
+55.87,
+"E fitoi, dhe unë nuk do t'ia marr me justifikime, me revansh, me gënjeshtra se më kapi kështu apo ashtu.",
+"justifikime"
+],
+[
+55.87,
+60.85,
+"Ai fitoi dhe e meriton, dhe unë i paguaj borxhet. Gjithmonë i paguaj borxhet.",
+"Gjithmonë"
+]
+],
+"zooms": [
+20.470000000000027,
+35.85000000000002,
+55.29000000000002
+],
+"pieces": [
+[
+433.02,
+494.22
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 22.39,
+"src": "src/T05.m4a",
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"broll": [
+[
+0.0,
+3.219,
+"SaveInsta.App+-+2984508604847321873.MP4",
+8.83
+],
+[
+3.219,
+2.475,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+9.69
+],
+[
+5.694,
+3.375,
+"318158737_337461235836723_303571230406591357_n.mp4",
+6.28
+],
+[
+9.068,
+3.132,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+15.04
+],
+[
+12.2,
+3.331,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+4.03
+],
+[
+15.531,
+2.433,
+"64.mp4",
+3.06
+],
+[
+17.963,
+2.607,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+4.84
+],
+[
+20.57,
+3.301,
+"IMG_0399.MOV",
+0.36
+],
+[
+23.871,
+2.44,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+4.93
+],
+[
+26.311,
+2.565,
+"1423.mp4",
+6.01
+],
+[
+28.876,
+3.092,
+"Reelvideo-41948.mp4",
+19.45
+],
+[
+31.968,
+2.781,
+"2285.MOV",
+0.0
+],
+[
+34.749,
+3.281,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+2.63
+],
+[
+38.03,
+2.707,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+5.81
+],
+[
+40.737,
+3.054,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+9.03
+],
+[
+43.791,
+2.419,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+7.21
+],
+[
+46.21,
+2.46,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+1.24
+],
+[
+48.67,
+2.726,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+12.52
+],
+[
+51.395,
+2.336,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+1.07
+],
+[
+53.731,
+2.139,
+"1327.mp4",
+5.89
+],
+[
+55.87,
+3.221,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+0.45
+],
+[
+59.091,
+2.109,
+"IMG_7711(1).mov",
+0.37
+]
+],
+"name": "KM3 chapter 2",
+"comp": "KM3",
+"chapter": 2,
+"stars": false
+},
+{
+"id": "KM3_03",
+"srcname": "dark",
+"page": "motiv",
+"dur": 65.45,
+"style": "coolv",
+"units": [
+[
+0.15,
+4.09,
+"Një nga shtyllat e burrërisë është kontrolli i emocioneve.",
+"emocioneve"
+],
+[
+4.09,
+10.81,
+"Kur them që burrat s'qajnë... Kam qarë. Qava kur më vdiq babai. Një herë në 15 vjet.",
+"s'qajnë"
+],
+[
+10.81,
+13.046,
+"Nuk po them që s'duhet të qash kurrë. Po them",
+"s'duhet"
+],
+[
+13.046,
+16.61,
+"që reagimi yt i parë ndaj vështirësive s'duhet të jenë lotët.",
+"vështirësive"
+],
+[
+16.61,
+21.117,
+"Duhet të ketë një pengesë të madhe që i ndal lotët e të lejon të gjesh zgjidhje,",
+"zgjidhje"
+],
+[
+21.117,
+24.67,
+"të fillosh punën e të veprosh, në vend që të rrish e të qash.",
+"fillosh"
+],
+[
+24.67,
+30.81,
+"Kur them që burrat s'qajnë, më thonë: je toksik, burrat e vërtetë qajnë. Nuk pajtohem.",
+"pajtohem"
+],
+[
+30.81,
+38.63,
+"Burrat e vërtetë i kontrollojnë emocionet, veprojnë pavarësisht tyre dhe marrin vendime logjike.",
+"kontrollojnë"
+],
+[
+38.63,
+43.63,
+"Si burrë duhet t'i kontrollosh emocionet. Nëse s'kontrollon veten, s'kontrollon asgjë.",
+"s'kontrollon"
+],
+[
+43.63,
+48.11,
+"Prandaj shoqëria po bëhet kaq keq: burrave u thuhet të mos e kontrollojnë veten.",
+"kontrollojnë"
+],
+[
+48.11,
+55.91,
+"Dhe të gjithë pyesin pse ka kaq dhunë. Sepse ne burrat zemërohemi, dhe kjo ndodh.",
+"zemërohemi"
+],
+[
+55.91,
+65.47,
+"Duhet shumë vetëkontroll për të jetuar në shoqëri si burrë, dhe burrat duhet të mësohen ta kenë.",
+"vetëkontroll"
+]
+],
+"zooms": [
+16.610000000000014,
+38.629999999999995,
+48.110000000000014
+],
+"pieces": [
+[
+258.15,
+313.71
+],
+[
+313.91,
+323.8
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 33.59,
+"src": "src/D3.m4a",
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"broll": [
+[
+0.0,
+2.521,
+"IMG_1405.MP4",
+9.35
+],
+[
+2.521,
+2.433,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+3.94
+],
+[
+4.954,
+2.786,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+15.72
+],
+[
+7.74,
+3.07,
+"IMG_0187.MP4",
+4.55
+],
+[
+10.81,
+3.288,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+4.08
+],
+[
+14.098,
+2.512,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+1.37
+],
+[
+16.61,
+2.614,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+5.77
+],
+[
+19.224,
+2.761,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+32.49
+],
+[
+21.985,
+2.685,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+4.95
+],
+[
+24.67,
+2.378,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+2.47
+],
+[
+27.048,
+3.762,
+"1327.mp4",
+1.7
+],
+[
+30.81,
+2.55,
+"Reelvideo-21006.mp4",
+1.86
+],
+[
+33.36,
+2.356,
+"64.mp4",
+7.4
+],
+[
+35.716,
+2.914,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+9.18
+],
+[
+38.63,
+2.922,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+4.22
+],
+[
+41.552,
+2.078,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+9.49
+],
+[
+43.63,
+2.669,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+5.75
+],
+[
+46.299,
+2.715,
+"IMG_0399.MOV",
+0.45
+],
+[
+49.015,
+2.357,
+"2285.MOV",
+0.35
+],
+[
+51.372,
+2.628,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+1.42
+],
+[
+54.0,
+1.91,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+3.01
+],
+[
+55.91,
+2.322,
+"Reelvideo-41948.mp4",
+22.68
+],
+[
+58.232,
+2.696,
+"SaveInsta.App+-+2984508604847321873.MP4",
+10.51
+],
+[
+60.928,
+2.878,
+"SnapTik_App_7164629136282012930-HD.mp4",
+0.37
+],
+[
+63.806,
+1.644,
+"IMG_7711(1).mov",
+0.92
+]
+],
+"name": "KM3 chapter 3",
+"comp": "KM3",
+"chapter": 3,
+"stars": false
+},
+{
+"id": "KM3_04",
+"srcname": "tate",
+"page": "motiv",
+"dur": 61.8,
+"style": "coolv",
+"units": [
+[
+0.15,
+10.385,
+"Kur ndiej emocione, pozitive apo negative, i vëzhgoj. Nuk jam kurrë në",
+"emocione"
+],
+[
+10.385,
+17.27,
+"detin me stuhi. Nuk jam kurrë në varkën që lëkundet në stuhi.",
+"lëkundet"
+],
+[
+17.27,
+23.976,
+"Në fakt jam një dron sipër. Jam afër, e shoh anijen që lëkundet,",
+"lëkundet"
+],
+[
+23.976,
+28.69,
+"i shoh të gjitha dallgët, e shikoj, por jam këtu lart.",
+"dallgët"
+],
+[
+28.69,
+37.19,
+"Nuk jam brenda, prandaj jam gjithmonë mirë. Dhe kjo vlen edhe për emocionet e lumtura. Është saktësisht e njëjta gjë.",
+"saktësisht"
+],
+[
+37.93,
+46.87,
+"Kur shoh njerëz që gëzohen shumë për asgjë, e di që ata edhe mërziten shumë për problemet e tyre.",
+"problemet"
+],
+[
+46.87,
+58.19,
+"Prandaj nuk ndiej xhelozi. Më thonë: A nuk i ke zili njerëzit që gëzohen me gjëra të thjeshta?",
+"njerëzit"
+],
+[
+58.19,
+61.45,
+"Jo, sepse kur ai të godasë detin me stuhi, do të fundoset.",
+"fundoset"
+]
+],
+"zooms": [
+37.190000000000055,
+46.67000000000007,
+49.330000000000155
+],
+"pieces": [
+[
+1239.58,
+1301.38
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 49.04,
+"src": "src/T11.m4a",
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"broll": [
+[
+0.0,
+2.547,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+8.04
+],
+[
+2.547,
+3.267,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+17.59
+],
+[
+5.814,
+2.603,
+"IMG_0187.MP4",
+1.97
+],
+[
+8.416,
+3.08,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+13.51
+],
+[
+11.497,
+2.367,
+"82503488004.MP4",
+6.76
+],
+[
+13.863,
+3.407,
+"IMG_0399.MOV",
+0.21
+],
+[
+17.27,
+2.827,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+4.47
+],
+[
+20.097,
+2.415,
+"IMG_1405.MP4",
+10.37
+],
+[
+22.512,
+3.328,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+1.23
+],
+[
+25.84,
+2.85,
+"1327.mp4",
+1.66
+],
+[
+28.69,
+3.04,
+"SnapTik_App_7164629136282012930-HD.mp4",
+0.94
+],
+[
+31.73,
+2.667,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+5.27
+],
+[
+34.396,
+2.82,
+"SaveIG.App_3177783237477123132.mp4",
+2.78
+],
+[
+37.216,
+2.956,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+4.72
+],
+[
+40.172,
+3.325,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+4.88
+],
+[
+43.497,
+3.373,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+3.76
+],
+[
+46.87,
+2.84,
+"2285.MOV",
+0.0
+],
+[
+49.71,
+2.806,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+5.54
+],
+[
+52.516,
+2.967,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+8.03
+],
+[
+55.483,
+2.707,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+1.78
+],
+[
+58.19,
+3.61,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+1.31
+]
+],
+"name": "KM3 chapter 4",
+"comp": "KM3",
+"chapter": 4,
+"stars": false
+},
+{
+"id": "KM3_05",
+"srcname": "tate",
+"page": "motiv",
+"dur": 80.2,
+"style": "coolv",
+"units": [
+[
+0.15,
+3.45,
+"Rashë në betejë si burrë, dhe do ta bëja sërish.",
+"betejë"
+],
+[
+5.31,
+9.445,
+"Ai më mundi, por nuk më futi frikë. Nuk kam",
+"mundi"
+],
+[
+9.445,
+13.41,
+"frikë nga luftimi. Nuk kam frikë nga ai. Thjesht më mundi.",
+"luftimi"
+],
+[
+14.53,
+20.57,
+"Ende nuk kam pasur kohë ta kuptoj pse më mundi.",
+"kuptoj"
+],
+[
+22.01,
+27.444,
+"U lodha pas raundit të dytë, nuk e di pse. Në raundin e parë dhe të dytë,",
+"raundit"
+],
+[
+27.444,
+32.11,
+"as nuk më prekte dot. Po të mos isha lodhur, do të kisha fituar.",
+"prekte"
+],
+[
+32.87,
+38.382,
+"Jam boksier më i mirë, por u lodha. Ndoshta nga mungesa e ndeshjeve.",
+"ndeshjeve"
+],
+[
+38.382,
+41.85,
+"Ndoshta jam shumë i vjetër. Ndoshta ai ishte shumë i rëndë.",
+"Ndoshta"
+],
+[
+42.77,
+47.352,
+"Nuk e di pse, por më mundi, dhe dua ta",
+"mundi"
+],
+[
+47.352,
+52.63,
+"bëj të qartë diçka tjetër: kam respekt të plotë për të.",
+"respekt"
+],
+[
+54.57,
+58.441,
+"Respekt të plotë, sepse e di presionin që duhet të",
+"presionin"
+],
+[
+58.441,
+61.63,
+"ketë pasur për ta pranuar këtë ndeshje. Ishte mundësi për të.",
+"pranuar"
+],
+[
+61.63,
+71.69,
+"Për mua ishte rrezik, por kishim presion nga anë të ndryshme. Dy anët e monedhës.",
+"ndryshme"
+],
+[
+71.69,
+73.891,
+"Do të ketë qenë shumë e vështirë mendërisht për të,",
+"mendërisht"
+],
+[
+73.891,
+79.85,
+"ashtu si ishte për mua, dhe ai erdhi atë ditë dhe e kreu punën. Respekt të plotë për të.",
+"Respekt"
+]
+],
+"zooms": [
+13.410000000000025,
+20.569999999999993,
+61.450000000000045
+],
+"pieces": [
+[
+353.02,
+433.22
+]
+],
+"frame": "landv",
+"grade": "bw",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 10.84,
+"src": "src/T18.m4a",
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"broll": [
+[
+0.0,
+2.367,
+"1327.mp4",
+4.45
+],
+[
+2.367,
+2.943,
+"IMG_0399.MOV",
+0.82
+],
+[
+5.31,
+3.39,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+2.16
+],
+[
+8.7,
+3.043,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+9.3
+],
+[
+11.743,
+2.787,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+4.31
+],
+[
+14.53,
+3.003,
+"318158737_337461235836723_303571230406591357_n.mp4",
+2.54
+],
+[
+17.533,
+3.29,
+"IMG_1405.MP4",
+7.87
+],
+[
+20.824,
+3.183,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+5.68
+],
+[
+24.006,
+2.526,
+"SaveInsta.App+-+2984508604847321873.MP4",
+10.76
+],
+[
+26.532,
+3.049,
+"SaveIG.App_3177783237477123132.mp4",
+3.32
+],
+[
+29.581,
+2.42,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+0.25
+],
+[
+32.0,
+2.738,
+"SnapTik_App_7283899046652120326-HD.mp4",
+5.98
+],
+[
+34.738,
+2.549,
+"1423.mp4",
+2.19
+],
+[
+37.287,
+2.757,
+"SnapTik_App_7164629136282012930-HD.mp4",
+5.1
+],
+[
+40.044,
+2.726,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+12.75
+],
+[
+42.77,
+2.323,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+14.65
+],
+[
+45.093,
+2.97,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+13.89
+],
+[
+48.063,
+2.975,
+"64.mp4",
+6.16
+],
+[
+51.038,
+2.673,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+0.95
+],
+[
+53.711,
+3.03,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+0.83
+],
+[
+56.741,
+3.049,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+4.5
+],
+[
+59.79,
+3.035,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+13.74
+],
+[
+62.825,
+3.189,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+8.29
+],
+[
+66.014,
+3.194,
+"82503488004.MP4",
+6.33
+],
+[
+69.208,
+2.482,
+"IMG_7711(1).mov",
+0.0
+],
+[
+71.69,
+2.316,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+3.99
+],
+[
+74.006,
+3.002,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+20.74
+],
+[
+77.008,
+3.192,
+"Reelvideo-21006.mp4",
+9.55
+]
+],
+"name": "KM3 chapter 5",
+"comp": "KM3",
+"chapter": 5,
+"stars": false
+},
+{
+"id": "KM4_01",
+"srcname": "howbad",
+"page": "motiv",
+"dur": 80.76,
+"style": "bebas",
+"units": [
+[
+0.15,
+5.51,
+"Shoh njerëz që ngjiten në Everest, që hidhen nga ndërtesat, apo ai që u hodh nga hapësira.",
+"ndërtesat"
+],
+[
+5.51,
+10.89,
+"Njerëzit mendojnë: çfarë po bën? Është i çmendur. Unë e kuptoj, sepse disa njerëz s'mund të jetojnë jetë normale.",
+"Njerëzit"
+],
+[
+10.89,
+15.49,
+"Disa thjesht s'funksionojnë me punë zyre nga nëntë në pesë dhe dehje në fundjavë.",
+"s'funksionojnë"
+],
+[
+15.49,
+18.81,
+"Kjo s'është për disa njerëz, dhe s'është për mua.",
+"s'është"
+],
+[
+18.81,
+26.11,
+"Prandaj duhet të gjej diçka që më lodh mjaftueshëm fizikisht dhe mendërisht, që të mos dal nga binarët.",
+"mjaftueshëm"
+],
+[
+26.11,
+32.13,
+"Kam zgjedhur luftën, sepse pa të, kur s'stërvitem, zgjohem çdo ditë e mendoj: mirë, çfarë do të bëj sot?",
+"s'stërvitem"
+],
+[
+32.13,
+34.97,
+"Është ora 9 e mëngjesit, e martë. Jam i mërzitur. Të gjithë janë në punë, jam i mërzitur.",
+"mëngjesit"
+],
+[
+34.97,
+42.05,
+"Dhe përfundoj duke bërë diçka të çmendur, një jetë krejt e rastësishme,",
+"rastësishme"
+],
+[
+42.05,
+45.63,
+"sepse vazhdimisht kërkoj argëtim të pafund, dhe ai s'ekziston.",
+"vazhdimisht"
+],
+[
+45.63,
+49.85,
+"E vetmja gjë që do të më ndalonte së luftuari është të kisha aq para sa të argëtohesha pa pushim.",
+"argëtohesha"
+],
+[
+49.85,
+54.25,
+"Përveç nëse bëhem miliarder, më duhet diçka që më mban të fokusuar dhe të zënë, dhe kjo është lufta.",
+"miliarder"
+],
+[
+54.25,
+63.25,
+"Stërvitem dy herë në ditë dhe fort, dhe stresi që sjell e zëvendëson argëtimin, mendja më është e zënë.",
+"zëvendëson"
+],
+[
+63.25,
+65.37,
+"Më mban të zënë. Është e vetmja mënyrë si mund ta shpjegoj.",
+"shpjegoj"
+],
+[
+65.37,
+71.23,
+"Dhe s'do ta ndaloja kurrë, edhe sikur të humbisja 100 ndeshje, sepse s'jam i ndërtuar për një jetë normale.",
+"humbisja"
+],
+[
+71.23,
+77.31,
+"S'mundem. S'mund të rri thjesht në shtëpi, të punoj pak e të pushoj.",
+"S'mundem"
+],
+[
+77.31,
+80.41,
+"Kurrë s'kam pushuar në gjithë jetën time. S'e di çfarë është pushimi. Thjesht s'jam unë.",
+"pushuar"
+]
+],
+"zooms": [
+6.670000000000016,
+31.77000000000004,
+54.25
+],
+"pieces": [
+[
+439.71,
+520.47
+]
+],
+"frame": "landv",
+"grade": "bw",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 10,
+"src": "src/H6.m4a",
+"logo": "Motivational-M-White-Transparent.png",
+"broll": [
+[
+0.0,
+2.673,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+11.14
+],
+[
+2.673,
+2.837,
+"SnapTik_App_7283899046652120326-HD.mp4",
+16.59
+],
+[
+5.51,
+2.694,
+"Reelvideo-10659.mp4",
+5.25
+],
+[
+8.204,
+2.686,
+"2285.MOV",
+0.36
+],
+[
+10.89,
+3.154,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+27.4
+],
+[
+14.044,
+3.395,
+"IMG_0399.MOV",
+0.23
+],
+[
+17.439,
+2.642,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+2.41
+],
+[
+20.08,
+2.681,
+"IMG_0187.MP4",
+5.59
+],
+[
+22.762,
+2.406,
+"IMG_7711(1).mov",
+0.33
+],
+[
+25.168,
+2.888,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+7.54
+],
+[
+28.056,
+3.209,
+"1423.mp4",
+1.1
+],
+[
+31.265,
+2.782,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+4.06
+],
+[
+34.047,
+2.722,
+"IMG_1405.MP4",
+3.69
+],
+[
+36.768,
+3.361,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+0.89
+],
+[
+40.129,
+2.784,
+"Reelvideo-41948.mp4",
+20.85
+],
+[
+42.914,
+2.716,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+0.57
+],
+[
+45.63,
+2.405,
+"SaveInsta.App+-+2984508604847321873.MP4",
+4.21
+],
+[
+48.035,
+2.799,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+4.97
+],
+[
+50.834,
+3.416,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+13.19
+],
+[
+54.25,
+2.918,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+4.04
+],
+[
+57.168,
+3.12,
+"318158737_337461235836723_303571230406591357_n.mp4",
+24.84
+],
+[
+60.288,
+2.962,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+8.31
+],
+[
+63.25,
+2.96,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+7.22
+],
+[
+66.21,
+2.831,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+12.49
+],
+[
+69.041,
+3.057,
+"Reelvideo-21006.mp4",
+5.99
+],
+[
+72.098,
+3.094,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+7.66
+],
+[
+75.192,
+3.208,
+"82503488004.MP4",
+1.01
+],
+[
+78.4,
+2.36,
+"679.MOV",
+0.0
+]
+],
+"name": "KM4 chapter 1",
+"comp": "KM4",
+"chapter": 1,
+"stars": false
+},
+{
+"id": "KM4_02",
+"srcname": "tate",
+"page": "motiv",
+"dur": 76.86,
+"style": "bebas",
+"units": [
+[
+0.15,
+6.175,
+"Nuk më intereson nëse njerëzit flasin mirë apo keq për mua. Ata nuk më zotërojnë,",
+"intereson"
+],
+[
+6.175,
+12.89,
+"nuk vendosin vlerën time, nuk vendosin si jetoj, sepse ulen e shkruajnë komente.",
+"shkruajnë"
+],
+[
+12.89,
+18.79,
+"Çfarë burri do të isha nëse ulem në shtëpi e mendoj: ndoshta duhet ta pranoj këtë sfidë.",
+"ndoshta"
+],
+[
+19.71,
+23.392,
+"Po, është rrezik i madh. Po, ai është më i",
+"rrezik"
+],
+[
+23.392,
+28.43,
+"ri se unë. Më aktiv. Më i rëndë. Më i gjatë.",
+"aktiv"
+],
+[
+28.43,
+34.59,
+"Po, mund të humb, dhe nëse humb, njerëzit në internet do të tallen me mua. Prandaj nuk do ta bëj.",
+"njerëzit"
+],
+[
+34.59,
+41.69,
+"A janë këta njerëz shefat e mi? Zotërinjtë e mi? A do t'i lejoj të më trajtojnë si skllav?",
+"Zotërinjtë"
+],
+[
+41.69,
+44.97,
+"A jam skllav i mendimeve të njerëzve që as nuk i kam takuar kurrë?",
+"mendimeve"
+],
+[
+46.27,
+50.25,
+"Unë jam njeri i papërsosur, por edhe ata me mendime janë të papërsosur.",
+"papërsosur"
+],
+[
+51.45,
+57.71,
+"Pse të më interesojë mendimi i njerëzve të papërsosur që nuk e morën rrezikun që mora unë?",
+"interesojë"
+],
+[
+59.13,
+71.11,
+"Nuk më intereson nëse qeshin me mua. Prandaj e mora rrezikun, dhe prandaj jeta ime është kjo që është.",
+"intereson"
+],
+[
+71.11,
+76.51,
+"Sepse s'kam bërë gjë tjetër veç të marr rreziqe pa fund, deri në majë.",
+"rreziqe"
+]
+],
+"zooms": [
+33.94999999999999,
+57.70999999999998,
+70.98999999999998
+],
+"pieces": [
+[
+186.02,
+262.88
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 40.76,
+"src": "src/T03.m4a",
+"logo": "Motivational-M-White-Transparent.png",
+"broll": [
+[
+0.0,
+3.297,
+"318158737_337461235836723_303571230406591357_n.mp4",
+24.35
+],
+[
+3.297,
+2.668,
+"2285.MOV",
+0.27
+],
+[
+5.964,
+3.396,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+1.39
+],
+[
+9.36,
+2.393,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+0.5
+],
+[
+11.753,
+3.232,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+2.05
+],
+[
+14.986,
+2.939,
+"IMG_0399.MOV",
+0.49
+],
+[
+17.925,
+2.903,
+"SnapTik_App_7283899046652120326-HD.mp4",
+20.83
+],
+[
+20.827,
+2.637,
+"1423.mp4",
+1.88
+],
+[
+23.464,
+2.773,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+5.88
+],
+[
+26.238,
+2.192,
+"64.mp4",
+11.11
+],
+[
+28.43,
+2.866,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+4.69
+],
+[
+31.296,
+2.438,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+2.99
+],
+[
+33.734,
+3.236,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+3.86
+],
+[
+36.97,
+2.523,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+4.14
+],
+[
+39.493,
+2.197,
+"679.MOV",
+0.25
+],
+[
+41.69,
+2.418,
+"82503488004.MP4",
+1.71
+],
+[
+44.108,
+2.162,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+20.41
+],
+[
+46.27,
+3.236,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+2.52
+],
+[
+49.506,
+1.944,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+16.38
+],
+[
+51.45,
+2.303,
+"IMG_1405.MP4",
+10.83
+],
+[
+53.753,
+3.255,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+29.47
+],
+[
+57.007,
+2.123,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+14.04
+],
+[
+59.13,
+2.563,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+5.25
+],
+[
+61.693,
+2.548,
+"Reelvideo-21006.mp4",
+9.67
+],
+[
+64.241,
+2.628,
+"SaveInsta.App+-+2984508604847321873.MP4",
+3.12
+],
+[
+66.869,
+2.409,
+"IMG_0187.MP4",
+16.47
+],
+[
+69.278,
+2.784,
+"1327.mp4",
+0.87
+],
+[
+72.063,
+2.934,
+"Reelvideo-41948.mp4",
+20.77
+],
+[
+74.996,
+1.864,
+"IMG_7711(1).mov",
+0.58
+]
+],
+"name": "KM4 chapter 2",
+"comp": "KM4",
+"chapter": 2,
+"stars": false
+},
+{
+"id": "KM4_03",
+"srcname": "tate",
+"page": "motiv",
+"dur": 61.15,
+"style": "bebas",
+"units": [
+[
+0.15,
+3.896,
+"Babai im ishte shumë i qartë me mua që në fillim: absolutisht gjithçka në jetë është faji im.",
+"absolutisht"
+],
+[
+3.896,
+7.47,
+"Të gjitha problemet e mia janë të miat për t'i zgjidhur.",
+"problemet"
+],
+[
+7.47,
+11.048,
+"Nuk kam të drejtë të vrapoj te dikush tjetër. Nuk kam të drejtë të",
+"drejtë"
+],
+[
+11.048,
+14.63,
+"kërkoj ndihmë kur ngatërrohesha me djemtë në shkollë dhe ata ishin më shumë se unë.",
+"ngatërrohesha"
+],
+[
+14.63,
+20.833,
+"Duhej të luftoja, edhe nëse më rrihnin. Kështu funksiononte bota atëherë, kështu u rrita, dhe duhet ta falënderoj për",
+"funksiononte"
+],
+[
+20.833,
+25.23,
+"një edukatë kaq të mirë. Më përgatiti shumë mirë për botën,",
+"përgatiti"
+],
+[
+25.23,
+28.654,
+"që ta kuptoj se është e padrejtë që më sulmuan",
+"padrejtë"
+],
+[
+28.654,
+32.37,
+"pesë burra, por është faji im sepse eca nëpër atë rrugicë.",
+"rrugicë"
+],
+[
+32.37,
+36.29,
+"Është e padrejtë që dikush gënjeu për mua, por është faji im sepse isha atje.",
+"padrejtë"
+],
+[
+36.29,
+39.438,
+"Gjithmonë mund ta fajësoj veten për diçka, dhe kur e bën këtë,",
+"Gjithmonë"
+],
+[
+39.438,
+43.13,
+"mund të përfundosh në një qeli plot me buburreca dhe prapë të buzëqeshësh.",
+"buzëqeshësh"
+],
+[
+43.13,
+47.092,
+"Ndoshta kur e do luftën, nuk ka të bëjë me fundin.",
+"Ndoshta"
+],
+[
+47.092,
+50.83,
+"Kur e do luftimin, nuk ka të bëjë me fitoren apo humbjen.",
+"luftimin"
+],
+[
+50.83,
+57.17,
+"Ata që janë të fiksuar pas humbjes janë ata që mendojnë vetëm për fitoren dhe humbjen.",
+"mendojnë"
+],
+[
+57.17,
+60.93,
+"Unë thjesht dua të luftoj. Prandaj isha i mirë në luftim.",
+"thjesht"
+]
+],
+"zooms": [
+25.230000000000018,
+35.91000000000008,
+42.79000000000008
+],
+"pieces": [
+[
+899.91,
+961.06
+]
+],
+"frame": "landv",
+"grade": "night",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 17.62,
+"src": "src/T08.m4a",
+"logo": "Motivational-M-White-Transparent.png",
+"broll": [
+[
+0.0,
+3.353,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+0.39
+],
+[
+3.353,
+2.612,
+"IMG_1405.MP4",
+0.47
+],
+[
+5.964,
+2.581,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+7.92
+],
+[
+8.546,
+3.4,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+3.24
+],
+[
+11.945,
+2.685,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+11.09
+],
+[
+14.63,
+2.74,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+5.67
+],
+[
+17.37,
+2.996,
+"SnapTik_App_7283899046652120326-HD.mp4",
+3.92
+],
+[
+20.366,
+3.278,
+"Snapinsta.app_video_46420019_1363599651205324_6613821487123087400_n.mp4",
+7.82
+],
+[
+23.643,
+3.275,
+"SaveIG.App_3177783237477123132.mp4",
+1.22
+],
+[
+26.918,
+2.842,
+"2285.MOV",
+0.0
+],
+[
+29.761,
+2.609,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+13.81
+],
+[
+32.37,
+2.649,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+4.83
+],
+[
+35.019,
+2.79,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+10.55
+],
+[
+37.808,
+2.783,
+"64.mp4",
+2.51
+],
+[
+40.592,
+2.538,
+"Reelvideo-10659.mp4",
+9.84
+],
+[
+43.13,
+3.363,
+"SaveInsta.App+-+2984508604847321873.MP4",
+6.81
+],
+[
+46.493,
+2.512,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+9.83
+],
+[
+49.004,
+3.272,
+"318158737_337461235836723_303571230406591357_n.mp4",
+10.56
+],
+[
+52.276,
+2.907,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+18.35
+],
+[
+55.183,
+3.277,
+"IMG_0399.MOV",
+0.4
+],
+[
+58.46,
+2.69,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+7.5
+]
+],
+"name": "KM4 chapter 3",
+"comp": "KM4",
+"chapter": 3,
+"stars": false
+},
+{
+"id": "KM4_04",
+"srcname": "tate",
+"page": "motiv",
+"dur": 65.4,
+"style": "bebas",
+"units": [
+[
+0.15,
+5.75,
+"Kënaqësinë e marr nga qëllimi. A ka qëllim pa dhimbje?",
+"Kënaqësinë"
+],
+[
+5.75,
+9.11,
+"Kënaqësinë e marr nga krenaria. A ka krenari pa dhimbje?",
+"Kënaqësinë"
+],
+[
+10.47,
+13.131,
+"Nëse e shmang dhimbjen, mund t'i shmangësh të gjitha gjërat e rëndësishme.",
+"rëndësishme"
+],
+[
+13.131,
+18.17,
+"E shmang çdo rrezik, dhe rreziku është kusht për të qenë i rëndësishëm.",
+"rëndësishëm"
+],
+[
+19.87,
+22.802,
+"Pra nuk mendoj se kënaqem me vetë dhimbjen, përveç kur e",
+"dhimbjen"
+],
+[
+22.802,
+26.03,
+"di që dhimbja po më çon atje ku duhet të shkoj.",
+"dhimbja"
+],
+[
+29.69,
+34.15,
+"A kënaqem me dhimbjen? Ndoshta pak, sepse atëherë ndihem se jam në rrugën e duhur.",
+"dhimbjen"
+],
+[
+34.15,
+37.39,
+"Po buzëqesh kur flet për këtë. Po, sepse atëherë ndihem në rrugën e duhur.",
+"buzëqesh"
+],
+[
+37.39,
+42.07,
+"Nëse je në një lojë video dhe ecën nëpër korridor e s'ka asgjë përpara, thua: çfarë po ndodh?",
+"korridor"
+],
+[
+42.07,
+47.01,
+"Por nëse ecën nëpër korridor dhe ka plot armiq, thua: po i afrohem diçkaje.",
+"korridor"
+],
+[
+47.01,
+50.109,
+"Pra, nëse po përpiqem të bëj diçka, nëse po them të vërtetën për",
+"përpiqem"
+],
+[
+50.109,
+54.45,
+"një temë dhe problemet vazhdojnë të dalin, them: ha, po i afrohem diçkaje.",
+"problemet"
+],
+[
+56.27,
+60.727,
+"Ndoshta dhimbja, ndoshta problemet, ndoshta i gjithë stresi janë shenjat që më",
+"problemet"
+],
+[
+60.727,
+65.05,
+"duhen për të qëndruar i motivuar, sepse po të ishte shumë e lehtë…",
+"qëndruar"
+]
+],
+"zooms": [
+18.169999999999845,
+26.029999999999973,
+33.82999999999993
+],
+"pieces": [
+[
+1422.4,
+1487.8
+]
+],
+"frame": "landv",
+"grade": "bw",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 28.77,
+"src": "src/T12.m4a",
+"logo": "Motivational-M-White-Transparent.png",
+"broll": [
+[
+0.0,
+2.682,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+1.21
+],
+[
+2.682,
+3.068,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+1.82
+],
+[
+5.75,
+2.373,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+1.58
+],
+[
+8.123,
+2.347,
+"SaveIG.App_3177783237477123132.mp4",
+2.4
+],
+[
+10.47,
+3.229,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+2.52
+],
+[
+13.699,
+2.816,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+5.04
+],
+[
+16.516,
+3.354,
+"Snapinsta.app_video_344A8D4F8A9EF3EA24618A5B22600490_video_dashinit.mp4",
+1.32
+],
+[
+19.87,
+3.211,
+"82503488004.MP4",
+2.67
+],
+[
+23.081,
+3.012,
+"Snapinsta.app_video_119492223_203902945781826_5762985720919221360_n.mp4",
+4.04
+],
+[
+26.092,
+2.678,
+"2285.MOV",
+0.23
+],
+[
+28.77,
+2.52,
+"Snapinsta.app_video_164538878_231375949422791_2665992703332131667_n.mp4",
+5.33
+],
+[
+31.291,
+2.859,
+"Reelvideo-41948.mp4",
+18.43
+],
+[
+34.15,
+3.24,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+5.04
+],
+[
+37.39,
+2.517,
+"SaveInsta.App+-+2984508604847321873.MP4",
+17.6
+],
+[
+39.907,
+3.191,
+"45703099_363857896084612_6190214833595500390_n.mp4",
+1.98
+],
+[
+43.098,
+2.905,
+"IMG_1405.MP4",
+2.05
+],
+[
+46.004,
+2.912,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+1.1
+],
+[
+48.916,
+3.177,
+"IMG_0399.MOV",
+0.22
+],
+[
+52.092,
+3.107,
+"SnapTik_App_7164629136282012930-HD.mp4",
+5.37
+],
+[
+55.2,
+2.94,
+"1423.mp4",
+2.33
+],
+[
+58.14,
+2.373,
+"679.MOV",
+0.0
+],
+[
+60.514,
+2.51,
+"IMG_7711(1).mov",
+0.0
+],
+[
+63.024,
+2.376,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+15.07
+]
+],
+"name": "KM4 chapter 4",
+"comp": "KM4",
+"chapter": 4,
+"stars": false
+},
+{
+"id": "KM4_05",
+"srcname": "tate",
+"page": "motiv",
+"dur": 64.44,
+"style": "bebas",
+"units": [
+[
+0.15,
+7.23,
+"Të gjitha ditët e këqija po vijnë. Të garantuara. Janë të shkruara në yje, në kozmos.",
+"garantuara"
+],
+[
+7.23,
+8.757,
+"Kjo më çudit kur njerëzit rrinë e thonë: Nuk dua",
+"njerëzit"
+],
+[
+8.757,
+11.83,
+"të stresohem, nuk e duroj dot dhimbjen. Por është e garantuar.",
+"stresohem"
+],
+[
+12.91,
+15.77,
+"Nëse është e garantuar, pse të mos mësohesh të paktën me të?",
+"garantuar"
+],
+[
+17.17,
+20.003,
+"Pse buzëqesh me idenë e dhimbjes? Sepse do të jem në dhimbje gjithë jetën.",
+"buzëqesh"
+],
+[
+20.003,
+23.97,
+"Pra më mirë të bëhem i mirë në të. Më mirë të mësohem.",
+"mësohem"
+],
+[
+23.97,
+26.255,
+"Sa e dobët do të ishte të kalosh jetën duke u përpjekur",
+"përpjekur"
+],
+[
+26.255,
+32.79,
+"të mos ndihesh i trishtuar? Imagjino sa vendim fëmijëror dhe pa kuptim është.",
+"trishtuar"
+],
+[
+32.79,
+36.296,
+"Nuk dua të jem i trishtuar në jetë, kur e di",
+"trishtuar"
+],
+[
+36.296,
+41.35,
+"që do të jesh i trishtuar të paktën 30% të kohës.",
+"trishtuar"
+],
+[
+42.93,
+47.01,
+"Po përpiqesh të shmangësh të pashmangshmen. Është si struci që fut kokën në rërë. Është e dobët.",
+"pashmangshmen"
+],
+[
+48.31,
+52.951,
+"Ndihem i trishtuar dhe jam i mirë në këtë. Mendoj se është rrugë më e mirë se ta shmangësh:",
+"trishtuar"
+],
+[
+52.951,
+55.15,
+"do të ndodhë, ndaj le të bëhem i mirë në të.",
+"ndodhë"
+],
+[
+55.15,
+59.53,
+"Kur deti bëhet me stuhi, jam mirë. Jam i qetë.",
+"bëhet"
+],
+[
+60.25,
+64.09,
+"Pra nuk do të thosha se kënaqem me dhimbjen. Thjesht jam shumë i qetë me realitetin e jetës.",
+"realitetin"
+]
+],
+"zooms": [
+11.829999999999927,
+32.34999999999991,
+54.50999999999999
+],
+"pieces": [
+[
+1581.27,
+1645.71
+]
+],
+"frame": "landv",
+"grade": "moody",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 44.17,
+"src": "src/T14.m4a",
+"logo": "Motivational-M-White-Transparent.png",
+"broll": [
+[
+0.0,
+2.933,
+"SnapTik_App_7164629136282012930-HD.mp4",
+2.35
+],
+[
+2.933,
+2.417,
+"IMG_0187.MP4",
+20.8
+],
+[
+5.35,
+1.88,
+"Snapinsta.app_video_10000000_1388303295434293_8972290624063627596_n.mp4",
+8.05
+],
+[
+7.23,
+3.319,
+"SaveInsta.App+-+2984508604847321873.MP4",
+10.86
+],
+[
+10.549,
+3.352,
+"4846CE9670980BD8A4801688A2CC6480_video_dashinit.mp4",
+13.66
+],
+[
+13.902,
+3.268,
+"119857252_894273655032619_6325202094127793719_n.mp4",
+8.78
+],
+[
+17.17,
+3.209,
+"121409043_1570952367034212_4828668801264302547_n.mp4",
+0.23
+],
+[
+20.379,
+3.591,
+"EA9011DC-5E3B-4A5B-BFD3-724FB64C85A9.mp4",
+2.55
+],
+[
+23.97,
+3.088,
+"1ed3a837b92b45d29755ffe9ca687dd2.mov",
+6.14
+],
+[
+27.058,
+3.053,
+"Reelvideo-10659.mp4",
+9.77
+],
+[
+30.111,
+2.679,
+"5EDB824F-B0F3-4090-9517-1CDD0E4D672B.mp4",
+6.02
+],
+[
+32.79,
+2.455,
+"318158737_337461235836723_303571230406591357_n.mp4",
+17.96
+],
+[
+35.245,
+2.878,
+"SaveIG.App_2967052310949690288_30138228698.mp4",
+12.18
+],
+[
+38.122,
+2.604,
+"64.mp4",
+1.93
+],
+[
+40.726,
+3.325,
+"10000000_306216542232079_1283759123256258073_n.mp4",
+10.29
+],
+[
+44.051,
+2.596,
+"4B2E5C88-BEF6-42E2-A054-4CFBE92D959B.mp4",
+4.64
+],
+[
+46.648,
+2.529,
+"1327.mp4",
+1.94
+],
+[
+49.177,
+3.139,
+"C9BDEBCF-A908-4E83-AA8E-2C170412A1DF.mp4",
+9.14
+],
+[
+52.316,
+2.834,
+"Snapinsta.app_video_119596805_981791176208978_1557403328336578213_n.mp4",
+13.36
+],
+[
+55.15,
+2.692,
+"Reelvideo-41948.mp4",
+3.89
+],
+[
+57.842,
+2.408,
+"Snapinsta.app_video_322287857_321429696945869_2972654351081284137_n.mp4",
+4.71
+],
+[
+60.25,
+4.19,
+"B8A2CEC9-ECAD-4090-A6F7-A50A359EAB74.mp4",
+2.52
+]
+],
+"name": "KM4 chapter 5",
+"comp": "KM4",
+"chapter": 5,
 "stars": false
 }
 ]
