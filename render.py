@@ -92,6 +92,20 @@ def join(ws, cuts):
         out += w + ('\\N' if k in cuts else (' ' if k < len(ws) - 1 else ''))
     return out
 
+def split_lines(txt, lh):
+    """one event per line, so the gap between the 2 lines is set by us (fonts like Poppins have a big built-in line gap)"""
+    m = re.match(r'^(\{[^}]*\})', txt)
+    head, rest = (m.group(1), txt[m.end():]) if m else ('', txt)
+    parts = rest.split('\\N')
+    if len(parts) == 1: return [txt]
+    out = []
+    for i, p in enumerate(parts):
+        dy = (i - (len(parts) - 1) / 2) * lh
+        h = re.sub(r'\\pos\(([-\d.]+),([-\d.]+)\)', lambda m: f'\\pos({m.group(1)},{float(m.group(2)) + dy:.1f})', head)
+        h = re.sub(r'\\move\(([-\d.]+),([-\d.]+),([-\d.]+),([-\d.]+)', lambda m: f'\\move({m.group(1)},{float(m.group(2)) + dy:.1f},{m.group(3)},{float(m.group(4)) + dy:.1f}', h)
+        out.append(h + p)
+    return out
+
 def build_ass(units, style, path):
     font, ffile, size, case, _k, _c, sp = STY[style]
     land = W > H
@@ -108,6 +122,7 @@ def build_ass(units, style, path):
         sz0 = int(size * 1.6) if big else size
         for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
             fs = ass_size(sz, style)
+            lh = sz * (0.98 if case == 'upper' else 1.08)     # tight line spacing
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
             if style == 'box':            # no box: the spoken word lights up red-orange, the text stays clean
                 pos = f'\\pos({x},{y})'
@@ -116,7 +131,7 @@ def build_ass(units, style, path):
                 for k in range(len(ws)):
                     a0 = t0 + (t1 - t0) * acc / L; acc += len(ws[k]) + 1; a1 = t0 + (t1 - t0) * acc / L if k < len(ws) - 1 else t1
                     body = join([('{\\c' + BOXC + '}' + w + '{\\c&HFFFFFF&}') if j == k else w for j, w in enumerate(ws)], cuts)
-                    ev.append((a0, a1, 1, 'Default', f'{{{pos}\\fs{fs}' + (intro if k == 0 else '') + '}' + arabic(body, font, fs)))
+                    ev.append((lh, a0, a1, 1, 'Default', f'{{{pos}\\fs{fs}' + (intro if k == 0 else '') + '}' + arabic(body, font, fs)))
                 continue
             if style == 'twotone':
                 c2 = lambda w: ('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w
@@ -126,7 +141,7 @@ def build_ass(units, style, path):
                 else:
                     body = ' '.join(map(c2, ws))
                 intro = f'\\move({x},{y + 16},{x},{y},0,260)\\fad(170,130)\\blur4\\t(0,240,\\blur0.8)'
-                ev.append((t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, 'Poppins Bold', fs)))
+                ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, 'Poppins Bold', fs)))
                 continue
             if style == 'glitch':
                 kc = GOLD if i % 2 else RED
@@ -135,9 +150,9 @@ def build_ass(units, style, path):
                 for dx, col, lay in ((-1, '&H2020FF&', 0), (1, '&HFFFF20&', 0)):   # red / cyan ghosts that snap in
                     ghost = (f'{{\\move({x + dx * 16},{y},{x + dx * 3},{y},0,260)\\fs{fs}\\1c{col}\\1a&H70&\\bord0\\shad0\\blur1.5'
                              f'\\fad(90,120)}}' + arabic(plain, font, fs))
-                    ev.append((t0, t1, lay, 'Default', ghost))
+                    ev.append((lh, t0, t1, lay, 'Default', ghost))
                 main = f'{{\\pos({x},{y})\\fs{fs}\\fad(90,120)\\blur3\\t(0,200,\\blur0.7)}}' + arabic(body, font, fs)
-                ev.append((t0, t1, 1, 'Default', main))
+                ev.append((lh, t0, t1, 1, 'Default', main))
                 continue
             # punch
             if big:
@@ -145,7 +160,7 @@ def build_ass(units, style, path):
             else:
                 body = join([('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w for w in ws], cuts)
             intro = f'\\pos({x},{y})\\fad(110,120)\\fscx125\\fscy125\\blur6\\t(0,200,0.6,\\fscx100\\fscy100\\blur0.8)'
-            ev.append((t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
+            ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -163,7 +178,10 @@ Style: Tag,Poppins SemiBold,44,&H00B8E4F5&,&H00FFFFFF,&H00000000,&H80000000,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    lines = [f'Dialogue: {lay},{ts(a0)},{ts(a1)},{sty},,0,0,0,,{txt}' for a0, a1, lay, sty, txt in ev]
+    lines = []
+    for lh, a0, a1, lay, sty, txt in ev:
+        for t in split_lines(txt, lh):
+            lines.append(f'Dialogue: {lay},{ts(a0)},{ts(a1)},{sty},,0,0,0,,{t}')
     lines += HANDLE_EVENTS + TAG_EVENTS
     open(path, 'w', encoding='utf-8').write(hdr + '\n'.join(lines) + '\n')
 
