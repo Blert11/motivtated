@@ -46,8 +46,8 @@ import re
 def arabic(body, font, sz):
     """sacred names keep their honorific and get the Arabic after them"""
     ar = int(sz * 0.8)
-    body = re.sub(r'((?:ALLAH|Allah|allah)\w*\s+(?:XH\.SH\.|xh\.sh\.))', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}الله{{\\fn{font}\\fs{sz}}}', body)
-    body = re.sub(r'((?:MUHAMED|Muhamed|muhamed)\w*\s+(?:A\.S\.|a\.s\.))', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}محمد ﷺ{{\\fn{font}\\fs{sz}}}', body)
+    body = re.sub(r'((?:ALLAH|Allah|allah)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:XH\.SH\.|xh\.sh\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}الله{{\\fn{font}\\fs{sz}}}', body)
+    body = re.sub(r'((?:MUHAMED|Muhamed|muhamed)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:A\.S\.|a\.s\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}محمد ﷺ{{\\fn{font}\\fs{sz}}}', body)
     return body
 
 def build_ass(units, style, path):
