@@ -39,7 +39,7 @@ jobs:
             /logos/
       - run: |
           for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null && break; sleep 20; done; which ffmpeg
-          pip install -q "opencv-python-headless<5" numpy
+          pip install -q "opencv-python-headless<5" numpy pillow
       - run: python fetch.py ${{ matrix.id }}
       - run: python render.py ${{ matrix.id }}
       - env:

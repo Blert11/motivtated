@@ -23,45 +23,68 @@ def ts(t):
     return f'{h}:{m:02d}:{s:05.2f}'
 
 STY = {
-    # phrase captions (10-20 words), centred, wrapped on up to 3 balanced lines
-    #        font                    size  bold col           outline           shadow/back      bord shad
-    'redkey':  ('Montserrat ExtraBold', 58, 0, '&H00FFFFFF', '&H00000000', '&H90000000', 2, 3),
-    'coolv':   ('Coolvetica',           68, 0, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
-    'accent':  ('Coolvetica',           66, 0, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
-    'boldital':('Helvetica Neue',       62, 1, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
-    'bebas':   ('Bebas Neue',           86, 0, '&H00EDE6DC', '&H00000000', '&H90000000', 2, 2),
+    # caption looks taken from the @muslimani.ideal references: geometric sans (Poppins), max 2 lines, centred.
+    #          measure font file          em  case
+    'box':     ('Poppins SemiBold',  'Poppins-SemiBold.ttf',   68, 'norm',  None, None, 0),   # red box slides word to word
+    'twotone': ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # line 1 medium, line 2 bold, red keyword
+    'glitch':  ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # RGB split that settles, gold/red keyword
+    'punch':   ('Montserrat Black',  'Montserrat-Black.ttf',   66, 'upper', None, None, 0),   # heavy caps, red keyword; short lines go big & red
 }
+RED, GOLD, BOXC = '&H3B3BE8&', '&H4EC1F2&', '&H1E38D9&'
 SMALL = set('e i a në të në me për nga që se si do ka ky kjo ai ajo ti ne ju ata unë u po jo mos as ose por edhe dhe tek te deri pa mbi nën prej the of'.split())
 
+from PIL import ImageFont
+_FC = {}
+def text_w(text, size, style):
+    f = STY[style][1]; sp = STY[style][6]
+    if (f, size) not in _FC: _FC[(f, size)] = ImageFont.truetype(f'fonts/{f}', size)
+    extra = 0.9 * size if re.search(r'(xh\.sh|a\.s)\.', text, re.I) else 0      # room for the Arabic name
+    return _FC[(f, size)].getlength(text) * 1.03 + sp * len(text) + extra
+
+_R = {}
+def ass_size(sz, style):
+    f = STY[style][1]
+    if f not in _R:
+        a, d = ImageFont.truetype(f'fonts/{f}', 100).getmetrics(); _R[f] = 100 / (a + d)
+    return int(round(sz / _R[f]))
+
 def width_guess(text, size, font):
-    k = {'Bebas Neue': 0.27, 'Coolvetica': 0.44, 'Montserrat ExtraBold': 0.58, 'Montserrat SemiBold': 0.43, 'Helvetica Neue': 0.42}.get(font, 0.56)
-    return len(text) * size * k
+    return len(text) * size * 0.43
 
 import re
-def arabic(body, font, sz):
-    """sacred names keep their honorific and get the Arabic after them"""
+def arabic(body, font, sz, sp=0):
+    """sacred names keep their honorific and get the Arabic after them (no tracking: it breaks Arabic joining)"""
     ar = int(sz * 0.85)
-    body = re.sub(r'((?:ALLAH|Allah|allah)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:XH\.SH\.|xh\.sh\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}الله{{\\fn{font}\\fs{sz}}}', body)
-    body = re.sub(r'((?:MUHAMED|Muhamed|muhamed)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:A\.S\.|a\.s\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}محمد ﷺ{{\\fn{font}\\fs{sz}}}', body)
+    body = re.sub(r'((?:ALLAH|Allah|allah)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:XH\.SH\.|xh\.sh\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\fsp0\\i0}}الله{{\\fn{font}\\fs{sz}\\fsp{sp}}}', body)
+    body = re.sub(r'((?:MUHAMED|Muhamed|muhamed)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:A\.S\.|a\.s\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\fsp0\\i0}}محمد ﷺ{{\\fn{font}\\fs{sz}\\fsp{sp}}}', body)
     return body
 
-def breaks_for(words, sz, font, maxw):
-    """indices after which to break: fewest lines that fit maxw, cut so the lines are as even as possible"""
-    from itertools import combinations
-    def ww(ws): return width_guess(' '.join(ws) + (' xxxx' if any(re.match(r'(xh\.sh|a\.s)\.', w, re.I) for w in ws) else ''), sz, font)
-    n = len(words)
-    if ww(words) <= maxw: return []
+def two_lines(words, sz, style, maxw):
+    """None if it can't fit on 2 lines, else the break index list ([] = one line)"""
+    if text_w(' '.join(words), sz, style) <= maxw: return []
     best = None
-    for L in range(2, 6):
-        for cuts in combinations(range(n - 1), L - 1):
-            segs = []; st = 0
-            for c in list(cuts) + [n - 1]: segs.append(words[st:c + 1]); st = c + 1
-            wd = [ww(sg) for sg in segs]
-            if max(wd) > maxw: continue
-            score = max(wd) - min(wd) * 0.6
-            if best is None or score < best[0]: best = (score, list(cuts))
-        if best: return best[1]
-    return list(range(0, n - 1, 4))
+    for c in range(len(words) - 1):
+        a, b = text_w(' '.join(words[:c + 1]), sz, style), text_w(' '.join(words[c + 1:]), sz, style)
+        if max(a, b) <= maxw and (best is None or max(a, b) < best[0]): best = (max(a, b), c)
+    return [best[1]] if best else None
+
+def split_caption(t0, t1, words):
+    """split one caption in two (at punctuation near the middle), timing by characters"""
+    n = len(words); mid = n / 2
+    cands = [i for i in range(max(1, n // 2 - 4), min(n - 2, n // 2 + 4) + 1) if re.search(r'[.,!?:;]$', words[i])]
+    c = min(cands, key=lambda i: abs(i + 0.5 - mid)) if cands else n // 2 - 1
+    la, lb = len(' '.join(words[:c + 1])), len(' '.join(words[c + 1:]))
+    tm = t0 + (t1 - t0) * la / (la + lb)
+    return [(t0, tm, words[:c + 1]), (tm, t1, words[c + 1:])]
+
+def fit(t0, t1, words, size, style, maxw):
+    """-> list of (t0, t1, words, size, cuts) each at most 2 lines"""
+    for f in (1.0, 0.92, 0.85):
+        sz = int(size * f); cuts = two_lines(words, sz, style, maxw)
+        if cuts is not None: return [(t0, t1, words, sz, cuts)]
+    out = []
+    for a, b, ws in split_caption(t0, t1, words): out += fit(a, b, ws, size, style, maxw)
+    return out
 
 def join(ws, cuts):
     out = ''
@@ -70,41 +93,60 @@ def join(ws, cuts):
     return out
 
 def build_ass(units, style, path):
-    font, size, bold, col, ocol, bcol, bord, shad = STY[style]
+    font, ffile, size, case, _k, _c, sp = STY[style]
     land = W > H
-    maxw = 1500 if land else 940
+    maxw = 1500 if land else 920
+    if land: size = int(size * 0.95)
     ev = []
+    x, y = W // 2, CAP_Y
     for i, u in enumerate(units):
-        t0, t1, text = u[0], u[1], u[2]
-        key = u[3] if len(u) > 3 else None
-        if style == 'coolv':
-            disp = text.lower().replace('allahu', 'Allahu').replace('allah', 'Allah').replace('muhamed', 'Muhamed')
-        else:
-            disp = text
-        sz = size
-        ws = disp.split(' ')
-        cuts = breaks_for(ws, sz, font, maxw)
-        for f in (0.9, 0.8):   # prefer at most 3 lines: shrink a little instead
-            if len(cuts) < 3: break
-            sz = int(size * f); cuts = breaks_for(ws, sz, font, maxw)
-        a = '\\fad(160,120)\\blur6\\t(0,220,\\blur0.6)\\fscx104\\fscy104\\t(0,260,\\fscx100\\fscy100)'
-        if style == 'redkey' and key:
-            body = join([('{\\c&H2A23E8&}' + w + '{\\c' + col + '}') if w.lower().strip('.,!?:') == key.lower() else w for w in ws], cuts)
-        elif style == 'accent':
-            dur = (t1 - t0) / max(1, len(ws))
-            for k in range(len(ws)):
-                body = join([('{\\c&H2B8AFF&}' + x + '{\\c&HFFFFFF&}') if j == k else x for j, x in enumerate(ws)], cuts)
-                head = f'{{\\fs{sz}' + (a if k == 0 else '') + '}'
-                ev.append((t0 + k * dur, t0 + (k + 1) * dur if k < len(ws) - 1 else t1, head + arabic(body, font, sz)))
-            continue
-        elif style == 'boldital':
-            body = join([('{\\i1}' + w + '{\\i0}') if (len(w) >= 6 and w.lower() not in SMALL) else w for w in ws], cuts)
-        elif style == 'bebas' and key:
-            body = join([('{\\c&H5FC8F2&}' + w + '{\\c&HDCE6ED&}') if w.lower().strip('.,!?:') == key.lower() else w for w in ws], cuts)
-        else:
-            body = join(ws, cuts)
-        ev.append((t0, t1, f'{{\\fs{sz}{a}}}' + arabic(body, font, sz)))
-    pos = f'\\an5\\pos({W // 2},{CAP_Y})'
+        key = (u[3] if len(u) > 3 else None) or ''
+        kk = key.lower()
+        text = u[2].upper() if case == 'upper' else u[2]
+        words = text.split(' ')
+        big = style == 'punch' and len(words) <= 3
+        sz0 = int(size * 1.6) if big else size
+        for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
+            fs = ass_size(sz, style)
+            iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
+            if style == 'box':
+                pos = f'\\pos({x},{y})'
+                L = sum(len(w) + 1 for w in ws); acc = 0
+                intro = f'\\fad(150,120)\\fscx106\\fscy106\\t(0,220,\\fscx100\\fscy100)'
+                ev.append((t0, t1, 2, 'Default', f'{{{pos}\\fs{fs}{intro}}}' + arabic(join(ws, cuts), font, fs)))
+                for k in range(len(ws)):
+                    a0 = t0 + (t1 - t0) * acc / L; acc += len(ws[k]) + 1; a1 = t0 + (t1 - t0) * acc / L if k < len(ws) - 1 else t1
+                    body = join([('{\\3a&H00&}' + w + '{\\3a&HFF&}') if j == k else w for j, w in enumerate(ws)], cuts)
+                    ev.append((a0, a1, 1, 'Box', f'{{{pos}\\fs{fs}\\3a&HFF&}}' + arabic(body, font, fs)))
+                continue
+            if style == 'twotone':
+                c2 = lambda w: ('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w
+                if cuts:
+                    l1, l2 = ws[:cuts[0] + 1], ws[cuts[0] + 1:]
+                    body = '{\\fnPoppins Medium}' + ' '.join(map(c2, l1)) + '\\N{\\fnPoppins Bold\\fs' + str(int(fs * 1.06)) + '}' + ' '.join(map(c2, l2))
+                else:
+                    body = ' '.join(map(c2, ws))
+                intro = f'\\move({x},{y + 16},{x},{y},0,260)\\fad(170,130)\\blur4\\t(0,240,\\blur0.8)'
+                ev.append((t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, 'Poppins Bold', fs)))
+                continue
+            if style == 'glitch':
+                kc = GOLD if i % 2 else RED
+                body = join([('{\\c' + kc + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w for w in ws], cuts)
+                plain = join(ws, cuts)
+                for dx, col, lay in ((-1, '&H2020FF&', 0), (1, '&HFFFF20&', 0)):   # red / cyan ghosts that snap in
+                    ghost = (f'{{\\move({x + dx * 16},{y},{x + dx * 3},{y},0,260)\\fs{fs}\\1c{col}\\1a&H70&\\bord0\\shad0\\blur1.5'
+                             f'\\fad(90,120)}}' + arabic(plain, font, fs))
+                    ev.append((t0, t1, lay, 'Default', ghost))
+                main = f'{{\\pos({x},{y})\\fs{fs}\\fad(90,120)\\blur3\\t(0,200,\\blur0.7)}}' + arabic(body, font, fs)
+                ev.append((t0, t1, 1, 'Default', main))
+                continue
+            # punch
+            if big:
+                body = '{\\c' + RED + '}' + join(ws, cuts)
+            else:
+                body = join([('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w for w in ws], cuts)
+            intro = f'\\pos({x},{y})\\fad(110,120)\\fscx125\\fscy125\\blur6\\t(0,200,0.6,\\fscx100\\fscy100\\blur0.8)'
+            ev.append((t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -114,15 +156,19 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font},{size},{col},&H00FFFFFF,{ocol},{bcol},{bold},0,0,0,100,100,{1 if style == 'bebas' else 0},0,1,{bord},{shad},5,0,0,0,1
+Style: Default,{font},{ass_size(size, style)},&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,0,0,1,1.4,2,5,0,0,0,1
+Style: Box,{font},{ass_size(size, style)},&HFF000000,&HFF000000,{BOXC},&HFF000000,0,0,0,0,100,100,0,0,3,9,0,5,0,0,0,1
 Style: Handle,Montserrat SemiBold,{HANDLE_SZ},&H38FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,0,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
+Style: Tag,Poppins SemiBold,44,&H00B8E4F5&,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,0,1,6,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    lines = [f'Dialogue: 0,{ts(a0)},{ts(a1)},Default,,0,0,0,,{{{pos}}}{txt}' for a0, a1, txt in ev]
-    lines += HANDLE_EVENTS
+    lines = [f'Dialogue: {lay},{ts(a0)},{ts(a1)},{sty},,0,0,0,,{txt}' for a0, a1, lay, sty, txt in ev]
+    lines += HANDLE_EVENTS + TAG_EVENTS
     open(path, 'w', encoding='utf-8').write(hdr + '\n'.join(lines) + '\n')
+
+TAG_EVENTS = []
 
 # ---------------------------------------------------------------- animated watermark: logo + @handle that slides out and hides
 HANDLE_SZ = 40
@@ -160,7 +206,7 @@ def watermark(c, lw, ly, dur):
 # ---------------------------------------------------------------- frames / layouts
 def layout(frame):
     """(window w, h, y-center, rounded radius)"""
-    return {'full': (W, H, H // 2, 0), 'round': (1000, 1300, 860, 46), 'r34': (1080, 1440, H // 2, 0),
+    return {'full': (W, H, H // 2, 0), 'round': (1000, 1300, 860, 46), 'glow': (1000, 1300, 860, 40), 'r34': (1080, 1440, H // 2, 0),
             'sq': (1080, 1080, 820, 0), 'band': (1080, 760, 820, 0), 'land': (1920, 1080, 540, 0), 'landv': (608, 1080, 540, 0)}[frame]
 
 def round_mask(w, h, r):
@@ -171,6 +217,37 @@ def round_mask(w, h, r):
     for cx, cy in ((r, r), (w - r - 1, r), (r, h - r - 1), (w - r - 1, h - r - 1)):
         cv2.circle(m, (cx, cy), r, 1, -1, lineType=cv2.LINE_AA)
     return cv2.GaussianBlur(m, (3, 3), 0)[..., None]
+
+def glow_layer(x0, y0, fw, fh, r):
+    """gold glowing border around the window (added on top of each frame)"""
+    g = np.zeros((H, W, 3), np.float32)
+    col = (58, 163, 232)          # BGR, warm gold-orange
+    def rr(img, th, c):
+        cv2.rectangle(img, (x0 + r, y0), (x0 + fw - r, y0 + fh), c, th, cv2.LINE_AA) if False else None
+        for (ax, ay, sa) in ((x0 + r, y0 + r, 180), (x0 + fw - r, y0 + r, 270), (x0 + fw - r, y0 + fh - r, 0), (x0 + r, y0 + fh - r, 90)):
+            cv2.ellipse(img, (ax, ay), (r, r), 0, sa, sa + 90, c, th, cv2.LINE_AA)
+        cv2.line(img, (x0 + r, y0), (x0 + fw - r, y0), c, th, cv2.LINE_AA); cv2.line(img, (x0 + r, y0 + fh), (x0 + fw - r, y0 + fh), c, th, cv2.LINE_AA)
+        cv2.line(img, (x0, y0 + r), (x0, y0 + fh - r), c, th, cv2.LINE_AA); cv2.line(img, (x0 + fw, y0 + r), (x0 + fw, y0 + fh - r), c, th, cv2.LINE_AA)
+    soft = np.zeros_like(g); rr(soft, 14, col); soft = cv2.GaussianBlur(soft, (0, 0), 22) * 1.6
+    sharp = np.zeros_like(g); rr(sharp, 3, (140, 210, 255)); sharp = cv2.GaussianBlur(sharp, (0, 0), 1.2)
+    return np.clip(soft + sharp, 0, 255).astype(np.uint8)
+
+def leak_frame(T, seed, strength=1.0):
+    """orange film light leaks drifting along the edges (low-res, upscaled)"""
+    w, h = W // 8, H // 8
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    out = np.zeros((h, w, 3), np.float32)
+    rnd = np.random.RandomState(seed)
+    for k in range(3):
+        side = rnd.randint(2); ph = rnd.rand() * 6.28; sp = 0.25 + rnd.rand() * 0.35
+        cx = (-0.08 if side == 0 else 1.08) * w + np.sin(T * sp + ph) * w * 0.08
+        cy = (0.5 + 0.42 * np.sin(T * sp * 0.7 + ph * 2)) * h
+        rad = (0.32 + 0.12 * np.sin(T * 0.9 + ph)) * w
+        a = np.exp(-(((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * rad * rad)))
+        inten = (0.55 + 0.45 * np.sin(T * 1.3 + ph * 3)) * strength
+        col = np.array([(30, 110, 255), (20, 60, 235), (60, 160, 255)][k], np.float32)
+        out += a[..., None] * col * inten
+    return cv2.resize(np.clip(out, 0, 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
 
 GRADES = {
     'moody': "eq=contrast=1.10:saturation=0.78:brightness=-0.035:gamma=0.95,curves=all='0/0.02 0.25/0.18 0.7/0.72 1/0.97',vignette=PI/5",
@@ -293,11 +370,17 @@ def render(c):
         lim = cv2.imread(f"logos/{c['logo']}", cv2.IMREAD_UNCHANGED)
         lw = int(round(lim.shape[1] * lh / lim.shape[0]))
         xexpr = watermark(c, lw, ly, dur)
+    TAG_EVENTS.clear()
+    if c.get('frame') == 'glow' and c.get('tag'):
+        gx0 = (W - 1000) // 2; gy1 = 860 + 650
+        TAG_EVENTS.append(f"Dialogue: 2,{ts(0.8)},{ts(dur - 0.5)},Tag,,0,0,0,,{{\\an6\\pos({gx0 + 1000 - 6},{gy1 + 40})\\fad(400,300)}}{{\\c&H3A9FF0&}}| {{\\c&HB8E4F5&}}{c['tag'].upper()}")
     build_ass(c['units'], c['style'], f'{OUT}/{cid}.ass')
     make_audio(c, f'{OUT}/{cid}.wav')
     fw, fh, fcy, rad = layout(c['frame'])
     y0 = fcy - fh // 2; x0 = (W - fw) // 2
     mask = round_mask(fw, fh, rad) if rad else None
+    glow = glow_layer(x0, y0, fw, fh, rad) if c['frame'] == 'glow' else None
+    leak_seed = abs(hash(cid)) % 9999 if c.get('leaks') else None
     zt = c.get('zooms', [])
     def zoom(T):
         z = 1.0
@@ -388,6 +471,10 @@ def render(c):
                 canvas[y0:y0 + fh, x0:x0 + fw] = (content.astype(np.float32) * mask + reg * (1 - mask)).astype(np.uint8)
             else:
                 canvas[y0:y0 + fh, x0:x0 + fw] = content
+        if glow is not None:
+            canvas = cv2.add(canvas, glow)
+        if leak_seed is not None:
+            canvas = cv2.add(canvas, leak_frame(T, leak_seed, 0.85))
         if T > dur - 0.6:  # fade out
             canvas = (canvas.astype(np.float32) * max(0, (dur - T) / 0.6)).astype(np.uint8)
         enc.stdin.write(np.ascontiguousarray(canvas).tobytes())
