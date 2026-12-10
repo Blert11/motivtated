@@ -30,7 +30,7 @@ STY = {
     'glitch':  ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # RGB split that settles, gold/red keyword
     'punch':   ('Montserrat Black',  'Montserrat-Black.ttf',   66, 'upper', None, None, 0),   # heavy caps, red keyword; short lines go big & red
 }
-RED, GOLD, BOXC = '&H3B3BE8&', '&H4EC1F2&', '&H1E38D9&'
+RED, GOLD, BOXC = '&H3B3BE8&', '&H4EC1F2&', '&H2E55F2&'
 SMALL = set('e i a në të në me për nga që se si do ka ky kjo ai ajo ti ne ju ata unë u po jo mos as ose por edhe dhe tek te deri pa mbi nën prej the of'.split())
 
 from PIL import ImageFont
@@ -109,15 +109,14 @@ def build_ass(units, style, path):
         for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
             fs = ass_size(sz, style)
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
-            if style == 'box':
+            if style == 'box':            # no box: the spoken word lights up red-orange, the text stays clean
                 pos = f'\\pos({x},{y})'
                 L = sum(len(w) + 1 for w in ws); acc = 0
                 intro = f'\\fad(150,120)\\fscx106\\fscy106\\t(0,220,\\fscx100\\fscy100)'
-                ev.append((t0, t1, 2, 'Default', f'{{{pos}\\fs{fs}{intro}}}' + arabic(join(ws, cuts), font, fs)))
                 for k in range(len(ws)):
                     a0 = t0 + (t1 - t0) * acc / L; acc += len(ws[k]) + 1; a1 = t0 + (t1 - t0) * acc / L if k < len(ws) - 1 else t1
-                    body = join([('{\\3a&H00&}' + w + '{\\3a&HFF&}') if j == k else w for j, w in enumerate(ws)], cuts)
-                    ev.append((a0, a1, 1, 'Box', f'{{{pos}\\fs{fs}\\3a&HFF&}}' + arabic(body, font, fs)))
+                    body = join([('{\\c' + BOXC + '}' + w + '{\\c&HFFFFFF&}') if j == k else w for j, w in enumerate(ws)], cuts)
+                    ev.append((a0, a1, 1, 'Default', f'{{{pos}\\fs{fs}' + (intro if k == 0 else '') + '}' + arabic(body, font, fs)))
                 continue
             if style == 'twotone':
                 c2 = lambda w: ('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w
