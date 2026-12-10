@@ -268,6 +268,8 @@ def render(c):
         if main is not None:
             frame_src = main.read()
         b = next((b for b in brs if b[0] <= T < b[0] + b[1]), None)
+        if b is None and main is None and brs:   # all-b-roll clip: bridge tiny rounding gaps / the tail
+            b = max((x for x in brs if x[0] <= T), key=lambda x: x[0], default=brs[0])
         if b is not None:
             if cur_key != id(b):
                 if cur_br: cur_br.close()
