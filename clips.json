@@ -18196,7 +18196,8 @@ null
 1.08
 ]
 ],
-"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë"
+"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë",
+"skip": true
 },
 {
 "id": "G1",
@@ -18879,7 +18880,8 @@ null
 11.04
 ]
 ],
-"name": "02. Nuk flija dot natën pa para"
+"name": "02. Nuk flija dot natën pa para",
+"skip": true
 },
 {
 "id": "T03",
@@ -20162,7 +20164,8 @@ null
 20.18
 ]
 ],
-"name": "03. A jam skllav i mendimeve të tyre"
+"name": "03. A jam skllav i mendimeve të tyre",
+"skip": true
 },
 {
 "id": "G2",
@@ -21852,7 +21855,8 @@ null
 4.06
 ]
 ],
-"name": "05. Fitorja është përgjithmonë"
+"name": "05. Fitorja është përgjithmonë",
+"skip": true
 },
 {
 "id": "G3",
@@ -22577,7 +22581,8 @@ null
 4.31
 ]
 ],
-"name": "06. Disiplina, jo motivimi"
+"name": "06. Disiplina, jo motivimi",
+"skip": true
 },
 {
 "id": "T05",
@@ -23599,7 +23604,8 @@ null
 11.23
 ]
 ],
-"name": "08. Mund të ishe dikush"
+"name": "08. Mund të ishe dikush",
+"skip": true
 },
 {
 "id": "T06",
@@ -24715,7 +24721,8 @@ null
 3.27
 ]
 ],
-"name": "10. Askush s'do ta bëjë për ty"
+"name": "10. Askush s'do ta bëjë për ty",
+"skip": true
 },
 {
 "id": "T08",
@@ -26064,7 +26071,8 @@ null
 10.35
 ]
 ],
-"name": "11. Gjithçka është faji im"
+"name": "11. Gjithçka është faji im",
+"skip": true
 },
 {
 "id": "H5",
@@ -26657,7 +26665,8 @@ null
 0.81
 ]
 ],
-"name": "12. Mërzia të paralizon"
+"name": "12. Mërzia të paralizon",
+"skip": true
 },
 {
 "id": "T09",
@@ -27916,7 +27925,8 @@ null
 8.61
 ]
 ],
-"name": "13. Nuk ndiej mëshirë për veten"
+"name": "13. Nuk ndiej mëshirë për veten",
+"skip": true
 },
 {
 "id": "H6",
@@ -28677,7 +28687,8 @@ null
 7.0
 ]
 ],
-"name": "14. S'jam bërë për jetë normale"
+"name": "14. S'jam bërë për jetë normale",
+"skip": true
 },
 {
 "id": "T10",
@@ -29330,7 +29341,8 @@ null
 9.97
 ]
 ],
-"name": "15. Gjithçka është e përkohshme"
+"name": "15. Gjithçka është e përkohshme",
+"skip": true
 },
 {
 "id": "D1",
@@ -30223,7 +30235,8 @@ null
 17.66
 ]
 ],
-"name": "16. Kurrë s'je i lodhur kur fiton"
+"name": "16. Kurrë s'je i lodhur kur fiton",
+"skip": true
 },
 {
 "id": "T11",
@@ -30636,7 +30649,8 @@ null
 9.26
 ]
 ],
-"name": "17. Jam droni mbi detin me stuhi"
+"name": "17. Jam droni mbi detin me stuhi",
+"skip": true
 },
 {
 "id": "D2",
@@ -31335,7 +31349,8 @@ null
 1.48
 ]
 ],
-"name": "18. Beso që mund të arrish gjithçka"
+"name": "18. Beso që mund të arrish gjithçka",
+"skip": true
 },
 {
 "id": "T12",
@@ -32576,7 +32591,8 @@ null
 9.43
 ]
 ],
-"name": "19. Dhimbja tregon rrugën e duhur"
+"name": "19. Dhimbja tregon rrugën e duhur",
+"skip": true
 },
 {
 "id": "D3",
@@ -33143,7 +33159,8 @@ null
 2.3
 ]
 ],
-"name": "20. Burri i vërtetë kontrollon emocionet"
+"name": "20. Burri i vërtetë kontrollon emocionet",
+"skip": true
 },
 {
 "id": "T13",
@@ -35862,7 +35879,8 @@ null
 7.49
 ]
 ],
-"name": "23. Burrat e mëdhenj janë bërë nga dhimbja"
+"name": "23. Burrat e mëdhenj janë bërë nga dhimbja",
+"skip": true
 },
 {
 "id": "T18",
@@ -36635,7 +36653,8 @@ null
 15.84
 ]
 ],
-"name": "24. Respekt për atë që të mundi"
+"name": "24. Respekt për atë që të mundi",
+"skip": true
 },
 {
 "id": "KI1_01",
@@ -40104,7 +40123,8 @@ null
 "name": "KM1 chapter 1",
 "comp": "KM1",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_02",
@@ -40592,7 +40612,8 @@ null
 "name": "KM1 chapter 2",
 "comp": "KM1",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_03",
@@ -41888,7 +41909,8 @@ null
 "name": "KM1 chapter 4",
 "comp": "KM1",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_05",
@@ -42526,7 +42548,8 @@ null
 "name": "KM1 chapter 5",
 "comp": "KM1",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_06",
@@ -43302,7 +43325,8 @@ null
 "name": "KM1 chapter 6",
 "comp": "KM1",
 "chapter": 6,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_07",
@@ -43974,6 +43998,7 @@ null
 "name": "KM1 chapter 7",
 "comp": "KM1",
 "chapter": 7,
-"stars": false
+"stars": false,
+"skip": true
 }
 ]

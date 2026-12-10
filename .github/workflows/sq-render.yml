@@ -39,7 +39,7 @@ jobs:
             /logos/
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
-          pip install -q opencv-python-headless numpy
+          pip install -q "opencv-python-headless<5" numpy
       - run: python fetch.py ${{ matrix.id }}
       - run: python render.py ${{ matrix.id }}
       - env:
