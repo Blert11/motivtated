@@ -11,7 +11,7 @@ import json, os, sys, subprocess, math
 import numpy as np, cv2
 
 W, H, FPS = 1080, 1920, 60
-CAP_Y = int(H * 0.75)                       # captions fixed: halfway between middle and bottom
+CAP_Y = H // 2                              # captions fixed in the centre
 FONTS = os.path.abspath('fonts')
 OUT = 'out'
 
@@ -23,75 +23,88 @@ def ts(t):
     return f'{h}:{m:02d}:{s:05.2f}'
 
 STY = {
+    # phrase captions (10-20 words), centred, wrapped on up to 3 balanced lines
     #        font                    size  bold col           outline           shadow/back      bord shad
-    'redkey':  ('Montserrat ExtraBold', 78, 0, '&H00FFFFFF', '&H00000000', '&H90000000', 0, 3),
-    'cinzel':  ('Cinzel SemiBold',      66, 0, '&H00E6EEF2', '&H00000000', '&HA0000000', 0, 2),
-    'coolv':   ('Coolvetica',           86, 0, '&H00FFFFFF', '&H00000000', '&H70000000', 0, 3),
-    'accent':  ('Coolvetica',           84, 0, '&H00FFFFFF', '&H00000000', '&H70000000', 0, 3),
-    'boldital':('Helvetica Neue',       72, 1, '&H00FFFFFF', '&H00000000', '&H70000000', 0, 3),
-    'bebas':   ('Bebas Neue',           112, 0, '&H00EDE6DC', '&H00000000', '&H90000000', 0, 2),
-    'gold':    ('Playfair Display SemiBold', 80, 0, '&H006AC4E9', '&H00000000', '&H90000000', 0, 2),
-    'hbox':    ('Montserrat',           58, 1, '&H00111111', '&H00FFFFFF', '&H00FFFFFF', 14, 0),
-    'tiny':    ('Montserrat SemiBold',  46, 0, '&H00FFFFFF', '&H00000000', '&HA0000000', 0, 1),
-    'mixed':   ('Montserrat Black',     76, 0, '&H00FFFFFF', '&H00000000', '&H80000000', 0, 3),
-    'overlay': ('Montserrat Black',     190, 0, '&H00FFFFFF', '&H00000000', '&H00000000', 0, 0),
+    'redkey':  ('Montserrat ExtraBold', 58, 0, '&H00FFFFFF', '&H00000000', '&H90000000', 2, 3),
+    'coolv':   ('Coolvetica',           68, 0, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
+    'accent':  ('Coolvetica',           66, 0, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
+    'boldital':('Helvetica Neue',       62, 1, '&H00FFFFFF', '&H00000000', '&H80000000', 2, 3),
+    'bebas':   ('Bebas Neue',           86, 0, '&H00EDE6DC', '&H00000000', '&H90000000', 2, 2),
 }
 SMALL = set('e i a në të në me për nga që se si do ka ky kjo ai ajo ti ne ju ata unë u po jo mos as ose por edhe dhe tek te deri pa mbi nën prej the of'.split())
 
 def width_guess(text, size, font):
-    k = {'Bebas Neue': 0.42, 'Coolvetica': 0.5, 'Cinzel SemiBold': 0.72}.get(font, 0.6)
+    k = {'Bebas Neue': 0.27, 'Coolvetica': 0.44, 'Montserrat ExtraBold': 0.58, 'Montserrat SemiBold': 0.43, 'Helvetica Neue': 0.42}.get(font, 0.56)
     return len(text) * size * k
 
 import re
 def arabic(body, font, sz):
     """sacred names keep their honorific and get the Arabic after them"""
-    ar = int(sz * 0.8)
+    ar = int(sz * 0.85)
     body = re.sub(r'((?:ALLAH|Allah|allah)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:XH\.SH\.|xh\.sh\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}الله{{\\fn{font}\\fs{sz}}}', body)
     body = re.sub(r'((?:MUHAMED|Muhamed|muhamed)\w*(?:\{[^}]*\})*\s+(?:\{[^}]*\})*(?:A\.S\.|a\.s\.)(?:\{[^}]*\})*)', lambda m: m.group(1) + f' {{\\fnNoto Naskh Arabic\\fs{ar}\\i0}}محمد ﷺ{{\\fn{font}\\fs{sz}}}', body)
     return body
 
+def breaks_for(words, sz, font, maxw):
+    """indices after which to break: fewest lines that fit maxw, cut so the lines are as even as possible"""
+    from itertools import combinations
+    def ww(ws): return width_guess(' '.join(ws) + (' xxxx' if any(re.match(r'(xh\.sh|a\.s)\.', w, re.I) for w in ws) else ''), sz, font)
+    n = len(words)
+    if ww(words) <= maxw: return []
+    best = None
+    for L in range(2, 6):
+        for cuts in combinations(range(n - 1), L - 1):
+            segs = []; st = 0
+            for c in list(cuts) + [n - 1]: segs.append(words[st:c + 1]); st = c + 1
+            wd = [ww(sg) for sg in segs]
+            if max(wd) > maxw: continue
+            score = max(wd) - min(wd) * 0.6
+            if best is None or score < best[0]: best = (score, list(cuts))
+        if best: return best[1]
+    return list(range(0, n - 1, 4))
+
+def join(ws, cuts):
+    out = ''
+    for k, w in enumerate(ws):
+        out += w + ('\\N' if k in cuts else (' ' if k < len(ws) - 1 else ''))
+    return out
+
 def build_ass(units, style, path):
     font, size, bold, col, ocol, bcol, bord, shad = STY[style]
-    maxw = 900
+    land = W > H
+    maxw = 1500 if land else 940
     ev = []
     for i, u in enumerate(units):
         t0, t1, text = u[0], u[1], u[2]
         key = u[3] if len(u) > 3 else None
-        if style in ('cinzel', 'bebas', 'redkey', 'tiny', 'overlay'):
-            disp = text.upper()
-        elif style in ('coolv', 'accent', 'boldital'):
-            disp = text.lower().replace('allahu', 'Allahu').replace('allah', 'Allah').replace('muhamed', 'Muhamed').replace('xh.sh.', 'xh.sh.')
+        if style == 'coolv':
+            disp = text.lower().replace('allahu', 'Allahu').replace('allah', 'Allah').replace('muhamed', 'Muhamed')
         else:
             disp = text
         sz = size
-        wg = width_guess(disp, size, font)
-        if wg > maxw: sz = max(int(size * maxw / wg), int(size * 0.55))
-        a = '\\fad(90,40)\\blur4\\t(0,140,\\blur0.6)'
+        ws = disp.split(' ')
+        cuts = breaks_for(ws, sz, font, maxw)
+        for f in (0.9, 0.8):   # prefer at most 3 lines: shrink a little instead
+            if len(cuts) < 3: break
+            sz = int(size * f); cuts = breaks_for(ws, sz, font, maxw)
+        a = '\\fad(160,120)\\blur6\\t(0,220,\\blur0.6)\\fscx104\\fscy104\\t(0,260,\\fscx100\\fscy100)'
         if style == 'redkey' and key:
-            parts = [('{\\c&H2A23E8&}' + w + '{\\c' + col + '}') if w.lower().strip('.,!?') == key.lower() else w for w in disp.split(' ')]
-            body = ' '.join(parts)
+            body = join([('{\\c&H2A23E8&}' + w + '{\\c' + col + '}') if w.lower().strip('.,!?:') == key.lower() else w for w in ws], cuts)
         elif style == 'accent':
-            ws = disp.split(' ')
             dur = (t1 - t0) / max(1, len(ws))
-            for k, w in enumerate(ws):
-                body = ' '.join(('{\\c&H2B8AFF&}' + x + '{\\c&HFFFFFF&}') if j == k else x for j, x in enumerate(ws))
-                ev.append((t0 + k * dur, t0 + (k + 1) * dur if k < len(ws) - 1 else t1, f'{{\\fs{sz}\\fad({90 if k == 0 else 0},0)}}' + arabic(body, font, sz)))
+            for k in range(len(ws)):
+                body = join([('{\\c&H2B8AFF&}' + x + '{\\c&HFFFFFF&}') if j == k else x for j, x in enumerate(ws)], cuts)
+                head = f'{{\\fs{sz}' + (a if k == 0 else '') + '}'
+                ev.append((t0 + k * dur, t0 + (k + 1) * dur if k < len(ws) - 1 else t1, head + arabic(body, font, sz)))
             continue
         elif style == 'boldital':
-            body = ' '.join(('{\\i1}' + w + '{\\i0}') if (len(w) >= 5 and w.lower() not in SMALL) else w for w in disp.split(' '))
-        elif style == 'mixed':
-            body = ' '.join(('{\\fnPlayfair Display\\i1\\b0\\fs' + str(int(sz * 0.62)) + '}' + w + '{\\fnMontserrat Black\\i0\\fs' + str(sz) + '}') if w.lower() in SMALL else w.lower() for w in disp.split(' '))
-        elif style == 'gold':
-            body = '{\\i1}' + disp
-        elif style == 'overlay':
-            a = '\\fad(40,20)\\fscx112\\fscy112\\t(0,160,\\fscx100\\fscy100)'
-            body = disp
+            body = join([('{\\i1}' + w + '{\\i0}') if (len(w) >= 6 and w.lower() not in SMALL) else w for w in ws], cuts)
+        elif style == 'bebas' and key:
+            body = join([('{\\c&H5FC8F2&}' + w + '{\\c&HDCE6ED&}') if w.lower().strip('.,!?:') == key.lower() else w for w in ws], cuts)
         else:
-            body = disp
-        if style in ('bebas', 'redkey', 'coolv', 'mixed'):
-            a += '\\fscx106\\fscy106\\t(0,160,\\fscx100\\fscy100)'
+            body = join(ws, cuts)
         ev.append((t0, t1, f'{{\\fs{sz}{a}}}' + arabic(body, font, sz)))
-    pos = f'\\an5\\pos({W // 2},{CAP_Y if style != "overlay" else H // 2})'
+    pos = f'\\an5\\pos({W // 2},{CAP_Y})'
     hdr = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -101,13 +114,48 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font},{size},{col},&H00FFFFFF,{ocol},{bcol},{bold},0,0,0,100,100,{4 if style in ('cinzel', 'tiny') else 0},0,{3 if style == 'hbox' else 1},{bord},{shad},5,0,0,0,1
+Style: Default,{font},{size},{col},&H00FFFFFF,{ocol},{bcol},{bold},0,0,0,100,100,{1 if style == 'bebas' else 0},0,1,{bord},{shad},5,0,0,0,1
+Style: Handle,Montserrat SemiBold,{HANDLE_SZ},&H38FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,0,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = [f'Dialogue: 0,{ts(a0)},{ts(a1)},Default,,0,0,0,,{{{pos}}}{txt}' for a0, a1, txt in ev]
+    lines += HANDLE_EVENTS
     open(path, 'w', encoding='utf-8').write(hdr + '\n'.join(lines) + '\n')
+
+# ---------------------------------------------------------------- animated watermark: logo + @handle that slides out and hides
+HANDLE_SZ = 40
+HANDLE_EVENTS = []
+WM_T0, WM_P, WM_IN, WM_HOLD = 1.8, 9.0, 0.55, 3.4
+
+def watermark(c, lw, ly, dur):
+    """fills HANDLE_EVENTS; returns the logo's x-shift expression (pixels to the left while the handle is out)"""
+    global HANDLE_SZ
+    HANDLE_EVENTS.clear()
+    handle = '@aimuslimani' if c['page'] == 'islam' else '@aimotivuesi'
+    HANDLE_SZ = 34 if W > H else 40
+    tw = int(width_guess(handle, HANDLE_SZ, 'Montserrat SemiBold') * 0.98)
+    gap = 18
+    total = lw + gap + tw
+    left = W // 2 - total // 2          # logo's left edge while the handle is out
+    tx = left + lw + gap
+    y0, y1 = int(ly - HANDLE_SZ), int(ly + HANDLE_SZ)
+    ms_in, ms_hold = int(WM_IN * 1000), int(WM_HOLD * 1000)
+    t = WM_T0; wins = []
+    while t + WM_IN * 2 + WM_HOLD < dur - 0.4:
+        a0, a1 = t, t + WM_IN * 2 + WM_HOLD
+        # text unrolls only once the logo has slid left, and rolls back before the logo returns
+        txt = (f'{{\\an4\\pos({tx},{int(ly)})\\fad(200,150)\\clip({tx},{y0},{tx + 1},{y1})'
+               f'\\t({int(ms_in * 0.55)},{ms_in + 220},0.8,\\clip({tx},{y0},{tx + tw + 12},{y1}))'
+               f'\\t({ms_in + ms_hold - 260},{ms_in + ms_hold + int(ms_in * 0.4)},1.4,\\clip({tx},{y0},{tx + 1},{y1}))}}{handle}')
+        HANDLE_EVENTS.append(f'Dialogue: 1,{ts(a0)},{ts(a1)},Handle,,0,0,0,,{txt}')
+        wins.append(a0); t += WM_P
+    shift = (W - lw) / 2 - left
+    if not wins: return "(W-w)/2"
+    # eased 0..1 for each window the handle is out
+    s = '+'.join(f'(clip((t-{a:.2f})/{WM_IN},0,1)-clip((t-{a + WM_IN + WM_HOLD:.2f})/{WM_IN},0,1))' for a in wins)
+    return f"(W-w)/2-{shift:.1f}*(1-cos(PI*({s})))/2"
 
 # ---------------------------------------------------------------- frames / layouts
 def layout(frame):
@@ -130,17 +178,26 @@ GRADES = {
     'bw':    "hue=s=0,eq=contrast=1.18:brightness=-0.03,curves=all='0/0 0.3/0.22 0.75/0.8 1/1',vignette=PI/5",
     'vivid': "eq=contrast=1.12:saturation=1.18:brightness=-0.01,vignette=PI/6",
     'night': "eq=contrast=1.12:saturation=0.85:brightness=-0.07:gamma=0.9,colorbalance=bs=0.05:bm=0.03,vignette=PI/4",
+    'teal':  "eq=contrast=1.12:saturation=1.16:brightness=-0.015,colorbalance=rs=-0.07:gs=0.01:bs=0.09:rh=0.07:gh=0.02:bh=-0.07,vignette=PI/5",
+    'golden':"eq=contrast=1.09:saturation=1.14:brightness=-0.01,colorbalance=rs=0.02:bs=-0.04:rm=0.06:gm=0.025:bm=-0.07:rh=0.04:bh=-0.05,vignette=PI/5",
+    'emerald':"eq=contrast=1.13:saturation=1.10:brightness=-0.02,colorbalance=rs=-0.04:gs=0.05:bs=0.03:gm=0.025:rh=0.03,vignette=PI/5",
+    'dusk':  "eq=contrast=1.11:saturation=1.12:brightness=-0.02,colorbalance=rs=0.03:bs=0.09:bm=0.03:rh=0.07:gh=0.01:bh=-0.04,vignette=PI/5",
+    'rich':  "eq=contrast=1.15:saturation=1.28:brightness=-0.01:gamma=0.97,colorbalance=rm=0.03:bm=-0.02,vignette=PI/6",
 }
 CLARITY = "unsharp=7:7:0.9:5:5:0.0,hqdn3d=1.2:1.2:3:3"
 
-def reader(path, t, d, grade, w=1280, h=720, extra=''):
-    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{CLARITY},{GRADES[grade]},fps={FPS}{extra}"
+MINTERP = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+
+def reader(path, t, d, grade, w=1280, h=720, interp=False):
+    # interp: true 60 fps by motion interpolation (no doubled frames -> no judder)
+    mot = f"{MINTERP}," if interp else ""
+    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{mot}{CLARITY},{GRADES[grade]},fps={FPS}"
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 
 class Stream:
-    def __init__(self, path, t, d, grade, w=1280, h=720):
-        self.w, self.h = w, h; self.p = reader(path, t, d, grade, w, h); self.last = None
+    def __init__(self, path, t, d, grade, w=1280, h=720, interp=False):
+        self.w, self.h = w, h; self.p = reader(path, t, d, grade, w, h, interp); self.last = None
     def read(self):
         b = self.p.stdout.read(self.w * self.h * 3)
         if len(b) == self.w * self.h * 3: self.last = np.frombuffer(b, np.uint8).reshape(self.h, self.w, 3)
@@ -177,10 +234,16 @@ def head_track(path, dur, crop_box):
         xs.append(lx); ys.append(ly)
     p.wait()
     xs, ys = np.array(xs, float), np.array(ys, float)
-    k = 9  # ~2.2 s window
-    if len(xs) > k:
-        ker = np.ones(k) / k
-        xs = np.convolve(np.pad(xs, k // 2, mode='edge'), ker, 'valid'); ys = np.convolve(np.pad(ys, k // 2, mode='edge'), ker, 'valid')
+    # robust: median over ~1.25 s removes detector jumps, then two box passes (~3 s) -> slow, steady drift only
+    def med(a, k=5):
+        if len(a) <= k: return a
+        p = np.pad(a, k // 2, mode='edge'); return np.array([np.median(p[i:i + k]) for i in range(len(a))])
+    xs, ys = med(xs), med(ys)
+    k = 13
+    for _ in range(2):
+        if len(xs) > k:
+            ker = np.ones(k) / k
+            xs = np.convolve(np.pad(xs, k // 2, mode='edge'), ker, 'valid'); ys = np.convolve(np.pad(ys, k // 2, mode='edge'), ker, 'valid')
     return xs, ys
 
 # ---------------------------------------------------------------- stars (light particles)
@@ -220,9 +283,16 @@ def render(c):
     global W, H, CAP_Y
     land = c.get('frame') in ('land', 'landv')
     W, H = (1920, 1080) if land else (1080, 1920)
-    CAP_Y = int(H * (0.84 if land else 0.75))
+    CAP_Y = H // 2
     cid = c['id']; os.makedirs(OUT, exist_ok=True)
     dur = c['dur']; N = int(round(dur * FPS))
+    xexpr = "(W-w)/2"
+    HANDLE_EVENTS.clear()
+    if c.get('logo'):
+        ly = int(H * (0.9 if land else 0.865)); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
+        lim = cv2.imread(f"logos/{c['logo']}", cv2.IMREAD_UNCHANGED)
+        lw = int(round(lim.shape[1] * lh / lim.shape[0]))
+        xexpr = watermark(c, lw, ly, dur)
     build_ass(c['units'], c['style'], f'{OUT}/{cid}.ass')
     make_audio(c, f'{OUT}/{cid}.wav')
     fw, fh, fcy, rad = layout(c['frame'])
@@ -248,8 +318,7 @@ def render(c):
     else:
         fc = f"[0:v]{grain},{sub},format=yuv420p[v]"
     if c.get('logo'):
-        ly = int(H * (0.9 if land else 0.865)); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
-        fc = fc.replace('format=yuv420p[v]', 'format=yuv420p[v0]') + f";[2:v]scale=-1:{lh},format=rgba,colorchannelmixer=aa=0.72[lg];[v0][lg]overlay=(W-w)/2:{ly}-h/2:enable='gte(t,0.6)',format=yuv420p[v]"
+        fc = fc.replace('format=yuv420p[v]', 'format=yuv420p[v0]') + f";[2:v]scale=-1:{lh},format=rgba,colorchannelmixer=aa=0.78[lg];[v0][lg]overlay=x='{xexpr}':y={ly}-h/2:eval=frame:enable='gte(t,0.6)',format=yuv420p[v]"
     outp = f"{OUT}/{cid}.mp4"
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-i', f'{OUT}/{cid}.wav'] + (['-i', f"logos/{c['logo']}"] if c.get('logo') else []) + ['-filter_complex', fc, '-map', '[v]', '-map', '1:a',
@@ -257,7 +326,7 @@ def render(c):
                             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{dur:.3f}', outp], stdin=subprocess.PIPE)
     main = None; tx = ty = None
     if page == 'islam':
-        main = Stream(f"in/{c['src']}", 0, dur, c['grade'])
+        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], interp=True)
         tx, ty = head_track(f"in/{c['src']}", dur, None)
     cur_br = None; cur_key = None
     cuts = sorted({round(b[0], 3) for b in brs} | {round(b[0] + b[1], 3) for b in brs})
@@ -273,15 +342,15 @@ def render(c):
         if b is not None:
             if cur_key != id(b):
                 if cur_br: cur_br.close()
-                cur_br = Stream(f"in/broll/{b[2]}", b[3], b[1], c['bgrade'] if c.get('bgrade') else c['grade'], fw - fw % 2, fh - fh % 2); cur_key = id(b)
+                cur_br = Stream(f"in/broll/{b[2]}", b[3], b[1], c['bgrade'] if c.get('bgrade') else c['grade'], fw - fw % 2, fh - fh % 2, interp=(page == 'islam')); cur_key = id(b)
             bimg = cur_br.read()
             p = (T - b[0]) / max(0.1, b[1])
             content = cover(bimg, bimg.shape[1] / 2 + (p - 0.5) * 40, bimg.shape[0] / 2, (1.06 + 0.07 * p) * zoom(T), fw, fh)
         else:
             if cur_br: cur_br.close(); cur_br = None; cur_key = None
             img = frame_src
-            k = min(int(T * 4), len(tx) - 1)
-            fx, fy = tx[k], ty[k]
+            q = np.arange(len(tx)) / 4.0 + 0.125      # sample centres (4 Hz)
+            fx, fy = float(np.interp(T, q, tx)), float(np.interp(T, q, ty))   # sub-pixel, per frame: no stair-step jumps
             # head locked at ~36% from the top of the window, inside the source's clean area
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
             bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, 1280, 720])
@@ -309,7 +378,7 @@ def render(c):
         if c['frame'] in ('full', 'land'):
             canvas = content
         else:
-            if bg_cache is None or i % 6 == 0:
+            if bg_cache is None or i % 2 == 0:
                 bg = cv2.resize(content, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
                 bg = cv2.GaussianBlur(bg, (0, 0), 6); bg = cv2.resize(bg, (W, H), interpolation=cv2.INTER_LINEAR)
                 bg_cache = (bg.astype(np.float32) * 0.28).astype(np.uint8)
