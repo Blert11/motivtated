@@ -12,14 +12,19 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        s: [guy, howbad, dark, men, habits, hammuda]
+        s: [men]
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /asr.py
+            /in/*.raw
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install faster-whisper
-      - run: python asr.py ${{ matrix.s }}
+      - run: python asr.py ${{ matrix.s }} en
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
