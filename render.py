@@ -198,7 +198,9 @@ def watermark(c, lw, ly, dur):
     HANDLE_EVENTS.clear()
     handle = '@aimuslimani' if c['page'] == 'islam' else '@aimotivuesi'
     HANDLE_SZ = 34 if W > H else 40
-    tw = int(width_guess(handle, HANDLE_SZ, 'Montserrat SemiBold') * 0.98)
+    hf = ImageFont.truetype('fonts/Montserrat-SemiBold.ttf', 100); ha, hd = hf.getmetrics()
+    em = HANDLE_SZ * 100 / (ha + hd)                       # what libass actually draws for \\fs HANDLE_SZ
+    tw = int(ImageFont.truetype('fonts/Montserrat-SemiBold.ttf', max(1, int(round(em)))).getlength(handle) * 0.82 + len(handle) * 1)
     gap = 18
     total = lw + gap + tw
     left = W // 2 - total // 2          # logo's left edge while the handle is out
@@ -210,7 +212,7 @@ def watermark(c, lw, ly, dur):
         a0, a1 = t, t + WM_IN * 2 + WM_HOLD
         # text unrolls only once the logo has slid left, and rolls back before the logo returns
         txt = (f'{{\\an4\\pos({tx},{int(ly)})\\fad(200,150)\\clip({tx},{y0},{tx + 1},{y1})'
-               f'\\t({int(ms_in * 0.55)},{ms_in + 220},0.8,\\clip({tx},{y0},{tx + tw + 12},{y1}))'
+               f'\\t({int(ms_in * 0.55)},{ms_in + 220},0.8,\\clip({tx},{y0},{tx + tw + 40},{y1}))'
                f'\\t({ms_in + ms_hold - 260},{ms_in + ms_hold + int(ms_in * 0.4)},1.4,\\clip({tx},{y0},{tx + 1},{y1}))}}{handle}')
         HANDLE_EVENTS.append(f'Dialogue: 1,{ts(a0)},{ts(a1)},Handle,,0,0,0,,{txt}')
         wins.append(a0); t += WM_P
