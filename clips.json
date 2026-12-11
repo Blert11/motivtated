@@ -4,7 +4,7 @@
 "srcname": "akhi",
 "page": "islam",
 "dur": 60.89,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.49,
@@ -150,7 +150,7 @@
 "srcname": "habits",
 "page": "islam",
 "dur": 65.03,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.31,
@@ -172,14 +172,8 @@
 ],
 [
 9.84,
-11.969,
-"ne kemi kontroll ta",
-"kontroll"
-],
-[
-11.969,
 15.26,
-"ndryshojmë ashtu siç duam.",
+"ne kemi kontroll ta ndryshojmë ashtu siç duam.",
 "ndryshojmë"
 ],
 [
@@ -202,15 +196,9 @@
 ],
 [
 24.5,
-25.96,
-"30 miliardë, 300 miliardë,",
-"miliardë"
-],
-[
-25.96,
 28.19,
-"s'e di, shumë miliarda neurone.",
-"miliarda"
+"30 miliardë, 300 miliardë, s'e di, shumë miliarda neurone.",
+"miliardë"
 ],
 [
 28.19,
@@ -220,14 +208,8 @@
 ],
 [
 31.34,
-33.527,
-"rriten si rrënjë të vogla dhe",
-"rriten"
-],
-[
-33.527,
 36.7,
-"krijojnë ura e lidhje të reja.",
+"rriten si rrënjë të vogla dhe krijojnë ura e lidhje të reja.",
 "krijojnë"
 ],
 [
@@ -256,15 +238,9 @@
 ],
 [
 44.84,
-47.33,
-"Truri yt rilidhet çdo herë.",
-"rilidhet"
-],
-[
-47.33,
 48.2,
-"Është studim i bukur.",
-"studim"
+"Truri yt rilidhet çdo herë. Është studim i bukur.",
+"rilidhet"
 ],
 [
 49.6,
@@ -274,27 +250,15 @@
 ],
 [
 55.14,
-56.905,
-"Na tregon se jemi përgjegjës",
+60.36,
+"Na tregon se jemi përgjegjës për atë që vendos truri ynë.",
 "përgjegjës"
 ],
 [
-58.02,
 60.36,
-"për atë që vendos truri ynë.",
-"vendos"
-],
-[
-60.36,
-61.767,
-"Por përgjegjës jemi për",
-"përgjegjës"
-],
-[
-61.767,
 63.48,
-"pjesën e përparme të trurit,",
-"përparme"
+"Por përgjegjës jemi për pjesën e përparme të trurit,",
+"përgjegjës"
 ],
 [
 63.48,
@@ -350,7 +314,7 @@
 "srcname": "hammuda",
 "page": "islam",
 "dur": 64.35,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.29,
@@ -738,7 +702,7 @@
 "srcname": "habits",
 "page": "islam",
 "dur": 68.52,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -914,7 +878,7 @@
 "srcname": "hammuda",
 "page": "islam",
 "dur": 87.06,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.46,
@@ -960,15 +924,9 @@
 ],
 [
 25.678,
-29.569,
-"ndoshta dekada, të kalojnë si në koma,",
-"ndoshta"
-],
-[
-29.569,
 30.49,
-"si robot.",
-"robot"
+"ndoshta dekada, të kalojnë si në koma, si robot.",
+"ndoshta"
 ],
 [
 30.49,
@@ -984,39 +942,21 @@
 ],
 [
 39.141,
-42.869,
-"të mbulojnë shpërqendrimet,",
+45.77,
+"të mbulojnë shpërqendrimet, dëshirat dhe epshet.",
 "shpërqendrimet"
 ],
 [
-42.869,
 45.77,
-"dëshirat dhe epshet.",
-"dëshirat"
-],
-[
-45.77,
-48.172,
-"Dikush do të të shesë diçka,",
+50.078,
+"Dikush do të të shesë diçka, dikush do të ta marrë",
 "Dikush"
 ],
 [
-48.172,
 50.078,
-"dikush do të ta marrë",
-"dikush"
-],
-[
-50.078,
-52.974,
-"vëmendjen kudo që shikon.",
-"vëmendjen"
-],
-[
-52.974,
 56.45,
-"Në çdo hap ka dikë që reklamon",
-"reklamon"
+"vëmendjen kudo që shikon. Në çdo hap ka dikë që reklamon",
+"vëmendjen"
 ],
 [
 56.45,
@@ -1038,15 +978,9 @@
 ],
 [
 70.28,
-74.61,
-"që të bëhesh konsumator e të blesh.",
-"konsumator"
-],
-[
-74.61,
 77.41,
-"Allahu xh.sh. ka thënë:",
-"Allahu"
+"që të bëhesh konsumator e të blesh. Allahu xh.sh. ka thënë:",
+"konsumator"
 ],
 [
 78.59,
@@ -1114,7 +1048,7 @@
 "srcname": "akhi",
 "page": "islam",
 "dur": 70.34,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.25,
@@ -1520,7 +1454,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 85.72,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.34,
@@ -1756,7 +1690,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 62.62,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.22,
@@ -1819,21 +1753,9 @@ null
 "shtratin"
 ],
 [
-40.27,
-40.962,
-"Vëllai im,",
-"Vëllai"
-],
-[
-40.962,
-41.883,
-"ti shkove dhe",
-"shkove"
-],
-[
-41.883,
+40.6,
 43.947,
-"e kundërshtove Allahun xh.sh.,",
+"Vëllai im, ti shkove dhe e kundërshtove Allahun xh.sh.,",
 "kundërshtove"
 ],
 [
@@ -1938,7 +1860,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 64.27,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -2318,7 +2240,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 67.25,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -2488,7 +2410,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 71.64,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.19,
@@ -2516,15 +2438,9 @@ null
 ],
 [
 10.79,
-12.597,
-"Kështu fillon t'i vësh vetes",
-"Kështu"
-],
-[
-12.597,
 14.29,
-"këto emra dhe këto besime.",
-"besime"
+"Kështu fillon t'i vësh vetes këto emra dhe këto besime.",
+"Kështu"
 ],
 [
 15.55,
@@ -2546,15 +2462,9 @@ null
 ],
 [
 24.11,
-25.147,
-"Bëj dua, Ai s'ma pranon.",
-"pranon"
-],
-[
-25.147,
 26.529,
-"Kjo do të thotë që Allahu xh.sh.",
-"Allahu"
+"Bëj dua, Ai s'ma pranon. Kjo do të thotë që Allahu xh.sh.",
+"pranon"
 ],
 [
 26.529,
@@ -2570,15 +2480,9 @@ null
 ],
 [
 30.048,
-31.291,
-"Krijojnë kaq shumë gjëra",
-"Krijojnë"
-],
-[
-31.291,
 32.97,
-"për të cilat s'dinë vërtet.",
-"s'dinë"
+"Krijojnë kaq shumë gjëra për të cilat s'dinë vërtet.",
+"Krijojnë"
 ],
 [
 32.97,
@@ -2588,14 +2492,8 @@ null
 ],
 [
 35.47,
-36.8,
-"Kaderi i Allahut është që",
-"Allahut"
-],
-[
-36.8,
 39.07,
-"jeta ime të jetë fatkeqësi.",
+"Kaderi i Allahut është që jeta ime të jetë fatkeqësi.",
 "fatkeqësi"
 ],
 [
@@ -2618,15 +2516,9 @@ null
 ],
 [
 44.6,
-45.34,
-"Kur vdes, mbaron.",
-"mbaron"
-],
-[
-45.34,
 46.715,
-"Por për sa kohë merr ende frymë,",
-"frymë"
+"Kur vdes, mbaron. Por për sa kohë merr ende frymë,",
+"mbaron"
 ],
 [
 46.715,
@@ -2642,14 +2534,8 @@ null
 ],
 [
 50.25,
-52.307,
-"Shiko pas dhe pyete veten:",
-"Shiko"
-],
-[
-52.307,
 55.34,
-"për çfarë jam vërtet i shqetësuar?",
+"Shiko pas dhe pyete veten: për çfarë jam vërtet i shqetësuar?",
 "shqetësuar"
 ],
 [
@@ -2666,15 +2552,9 @@ null
 ],
 [
 61.22,
-63.873,
-"Përpiqu të bësh diçka në të cilën je i mirë,",
-"Përpiqu"
-],
-[
-63.873,
 64.73,
-"dhe bëje mirë.",
-"bëje"
+"Përpiqu të bësh diçka në të cilën je i mirë, dhe bëje mirë.",
+"Përpiqu"
 ],
 [
 65.65,
@@ -2742,7 +2622,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 68.48,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.6,
@@ -3094,7 +2974,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 76.64,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.19,
@@ -3282,7 +3162,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 69.5,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.38,
@@ -3292,39 +3172,21 @@ null
 ],
 [
 6.827,
-8.287,
-"jetë për ta kuptuar sa",
-"kuptuar"
-],
-[
-8.287,
 10.55,
-"borxh i ka pasur gjithmonë Allahut.",
+"jetë për ta kuptuar sa borxh i ka pasur gjithmonë Allahut.",
 "gjithmonë"
 ],
 [
 12.44,
-14.787,
-"Mos prit që një begati të",
+17.44,
+"Mos prit që një begati të të mbahet apo të të merret,",
 "begati"
 ],
 [
-14.787,
 17.44,
-"të mbahet apo të të merret,",
-"mbahet"
-],
-[
-17.44,
-20.595,
-"për ta kuptuar sa i bekuar ishe.",
-"kuptuar"
-],
-[
-20.595,
 22.31,
-"Mos u bë ai njeri.",
-"njeri"
+"për ta kuptuar sa i bekuar ishe. Mos u bë ai njeri.",
+"kuptuar"
 ],
 [
 23.51,
@@ -3334,39 +3196,21 @@ null
 ],
 [
 27.55,
-30.97,
-"Merr frymë ajër të nxehtë e të lagësht,",
+32.263,
+"Merr frymë ajër të nxehtë e të lagësht, i merren mendtë,",
 "lagësht"
 ],
 [
-30.97,
 32.263,
-"i merren mendtë,",
-"merren"
-],
-[
-32.263,
-34.789,
-"po bëhet rrezik, është kritike,",
-"kritike"
-],
-[
-34.789,
 37.01,
-"është bllokuar dhe ka frikë.",
+"po bëhet rrezik, është kritike, është bllokuar dhe ka frikë.",
 "bllokuar"
 ],
 [
 38.09,
-41.6,
-"30 minuta më vonë vjen ekipi i shpëtimit,",
-"shpëtimit"
-],
-[
-41.6,
 42.014,
-"dyert hapen,",
-"dyert"
+"30 minuta më vonë vjen ekipi i shpëtimit, dyert hapen,",
+"shpëtimit"
 ],
 [
 42.014,
@@ -3412,15 +3256,9 @@ null
 ],
 [
 64.282,
-65.514,
-"të të kthehej,",
-"kthehej"
-],
-[
-65.514,
 69.15,
-"që ta kuptoje sa borxh i ke Allahut xh.sh.",
-"kuptoje"
+"të të kthehej, që ta kuptoje sa borxh i ke Allahut xh.sh.",
+"kthehej"
 ]
 ],
 "zooms": [
@@ -3476,7 +3314,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 63.55,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -3870,7 +3708,7 @@ null
 "srcname": "men",
 "page": "islam",
 "dur": 79.05,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.72,
@@ -4044,7 +3882,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 65.16,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.25,
@@ -4054,14 +3892,8 @@ null
 ],
 [
 2.12,
-3.019,
-"Dikur isha nga ata",
-"Dikur"
-],
-[
-3.019,
 4.63,
-"njerëz që fajësonin imamin.",
+"Dikur isha nga ata njerëz që fajësonin imamin.",
 "fajësonin"
 ],
 [
@@ -4072,38 +3904,20 @@ null
 ],
 [
 8.106,
-10.205,
-"fajësoja dijetarët,",
-"dijetarët"
-],
-[
-10.205,
 14.07,
-"fajësoja udhëheqësit muslimanë.",
+"fajësoja dijetarët, fajësoja udhëheqësit muslimanë.",
 "udhëheqësit"
 ],
 [
 14.07,
-15.325,
-"Shiko këta udhëheqës,",
+17.57,
+"Shiko këta udhëheqës, s'po bëjnë asgjë. Shiko dijetarët,",
 "udhëheqës"
 ],
 [
-15.325,
 17.57,
-"s'po bëjnë asgjë. Shiko dijetarët,",
-"dijetarët"
-],
-[
-17.57,
-19.336,
-"s'po thonë asgjë. Shiko imamin,",
-"imamin"
-],
-[
-19.336,
 20.85,
-"e ka mbyllur gojën.",
+"s'po thonë asgjë. Shiko imamin, e ka mbyllur gojën.",
 "mbyllur"
 ],
 [
@@ -4156,15 +3970,9 @@ null
 ],
 [
 46.099,
-48.737,
-"në bashkësinë time, në xhaminë time,",
-"bashkësinë"
-],
-[
-48.737,
 49.85,
-"as nuk po i bëj?",
-null
+"në bashkësinë time, në xhaminë time, as nuk po i bëj?",
+"bashkësinë"
 ],
 [
 50.97,
@@ -4238,7 +4046,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 73.4,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.23,
@@ -4602,7 +4410,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 65.04,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.24,
@@ -4754,7 +4562,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 69.3,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -4764,39 +4572,21 @@ null
 ],
 [
 3.123,
-4.59,
-"Mund të jetë dijetar.",
+6.23,
+"Mund të jetë dijetar. Mund të jetë nxënës i dijes.",
 "dijetar"
 ],
 [
-4.59,
-6.23,
-"Mund të jetë nxënës i dijes.",
-"nxënës"
-],
-[
 9.97,
-11.457,
-"Mos thuaj më.",
-"thuaj"
-],
-[
-11.457,
 16.43,
-"Mund të jetë dijetari më i madh në botë,",
+"Mos thuaj më. Mund të jetë dijetari më i madh në botë,",
 "dijetari"
 ],
 [
 16.43,
-18.02,
-"por nëse sjellja dhe karakteri",
-"karakteri"
-],
-[
-18.02,
 19.27,
-"i tij janë të shëmtuar,",
-"shëmtuar"
+"por nëse sjellja dhe karakteri i tij janë të shëmtuar,",
+"karakteri"
 ],
 [
 19.27,
@@ -4812,27 +4602,15 @@ null
 ],
 [
 29.44,
-29.975,
-"E shikon,",
-"shikon"
-],
-[
-29.975,
 32.425,
-"jam shumë mirënjohës për vendin ku jam,",
+"E shikon, jam shumë mirënjohës për vendin ku jam,",
 "mirënjohës"
 ],
 [
 32.425,
-34.116,
-"që më thërrasin Akhi Ajman.",
-"thërrasin"
-],
-[
-34.116,
 36.17,
-"Nuk jam ustaz. Nuk jam imam.",
-"ustaz"
+"që më thërrasin Akhi Ajman. Nuk jam ustaz. Nuk jam imam.",
+"thërrasin"
 ],
 [
 36.17,
@@ -4890,38 +4668,20 @@ null
 ],
 [
 55.97,
-57.486,
-"Dhe kam parë njerëz që",
-"njerëz"
-],
-[
-57.486,
 59.253,
-"shkuan të fitojnë dije dhe",
+"Dhe kam parë njerëz që shkuan të fitojnë dije dhe",
 "fitojnë"
 ],
 [
 59.253,
-62.07,
-"bënë ndryshim në bashkësinë e tyre.",
+63.35,
+"bënë ndryshim në bashkësinë e tyre. U bënë më të mirë.",
 "bashkësinë"
 ],
 [
-62.07,
 63.35,
-"U bënë më të mirë.",
-"bënë"
-],
-[
-63.35,
-65.129,
-"E bënë familjen më të mirë,",
-"familjen"
-],
-[
-65.129,
 66.594,
-"bashkësinë më të mirë,",
+"E bënë familjen më të mirë, bashkësinë më të mirë,",
 "bashkësinë"
 ],
 [
@@ -4978,7 +4738,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 75.82,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.25,
@@ -5366,7 +5126,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 65.36,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -5442,8 +5202,14 @@ null
 ],
 [
 37.67,
+41.71,
+"Të rinjve nuk u jepet vëmendje.",
+"vëmendje"
+],
+[
+41.71,
 44.265,
-"Të rinjve nuk u jepet vëmendje. Nuk merren seriozisht.",
+"Nuk merren seriozisht.",
 "seriozisht"
 ],
 [
@@ -5530,18 +5296,12 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 75.17,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.55,
-2.351,
-"Njoh një vëlla që është",
-"vëlla"
-],
-[
-3.23,
 5.509,
-"therur me thikë mbi njëqind herë.",
+"Njoh një vëlla që është therur me thikë mbi njëqind herë.",
 "njëqind"
 ],
 [
@@ -5576,15 +5336,9 @@ null
 ],
 [
 19.544,
-23.183,
-"kanë therur mbi njëqind herë dhe je ende gjallë?",
+23.35,
+"kanë therur mbi njëqind herë dhe je ende gjallë? Si?",
 "njëqind"
-],
-[
-23.183,
-23.683,
-"Si?",
-null
 ],
 [
 25.2,
@@ -5594,14 +5348,8 @@ null
 ],
 [
 29.91,
-31.435,
-"Më tha: Kurrë,",
-"Kurrë"
-],
-[
-31.435,
 36.06,
-"kurrë nuk e lë namazin e natës, tehexhudin.",
+"Më tha: Kurrë, kurrë nuk e lë namazin e natës, tehexhudin.",
 "tehexhudin"
 ],
 [
@@ -5612,14 +5360,8 @@ null
 ],
 [
 39.41,
-40.141,
-"Përveç pesë namazeve,",
-"namazeve"
-],
-[
-40.141,
 41.66,
-"tehexhudi është arma ime.",
+"Përveç pesë namazeve, tehexhudi është arma ime.",
 "tehexhudi"
 ],
 [
@@ -5642,38 +5384,20 @@ null
 ],
 [
 50.9,
-52.46,
-"Pse? Sepse Allahu xh.sh.",
-"Allahu"
-],
-[
-52.46,
 54.28,
-"zbret në qiellin më të ulët,",
+"Pse? Sepse Allahu xh.sh. zbret në qiellin më të ulët,",
 "qiellin"
 ],
 [
 54.28,
-55.54,
-"dhe pyet:",
-"pyet"
-],
-[
-55.54,
 61.36,
-"ku janë robërit e Mi që më kërkojnë diçka?",
+"dhe pyet: ku janë robërit e Mi që më kërkojnë diçka?",
 "kërkojnë"
 ],
 [
 62.14,
-65.071,
-"Ku janë ata që do t'i",
-null
-],
-[
-65.071,
 69.606,
-"ngrenë duart e do të bëjnë dua,",
+"Ku janë ata që do t'i ngrenë duart e do të bëjnë dua,",
 "ngrenë"
 ],
 [
@@ -5736,7 +5460,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 67.94,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.46,
@@ -6425,7 +6149,7 @@ null
 "srcname": "guy",
 "page": "motiv",
 "dur": 74.6,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -6780,19 +6504,13 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 76.86,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
-2.508,
-"Nuk më intereson nëse njerëzit",
-"intereson"
-],
-[
-2.508,
 4.653,
-"flasin mirë apo keq për mua.",
-"flasin"
+"Nuk më intereson nëse njerëzit flasin mirë apo keq për mua.",
+"intereson"
 ],
 [
 4.653,
@@ -6802,14 +6520,8 @@ null
 ],
 [
 6.235,
-8.231,
-"nuk vendosin vlerën time,",
-"vendosin"
-],
-[
-8.231,
 9.987,
-"nuk vendosin si jetoj,",
+"nuk vendosin vlerën time, nuk vendosin si jetoj,",
 "vendosin"
 ],
 [
@@ -6820,14 +6532,8 @@ null
 ],
 [
 12.95,
-14.471,
-"Çfarë burri do të isha",
-"Çfarë"
-],
-[
-14.471,
 16.476,
-"nëse ulem në shtëpi e mendoj:",
+"Çfarë burri do të isha nëse ulem në shtëpi e mendoj:",
 "shtëpi"
 ],
 [
@@ -6856,26 +6562,14 @@ null
 ],
 [
 30.33,
-32.725,
-"njerëzit në internet do të tallen me mua.",
+34.65,
+"njerëzit në internet do të tallen me mua. Prandaj nuk do ta bëj.",
 "njerëzit"
 ],
 [
-32.725,
 34.65,
-"Prandaj nuk do ta bëj.",
-"Prandaj"
-],
-[
-34.65,
-37.34,
-"A janë këta njerëz shefat e mi?",
-"njerëz"
-],
-[
-37.34,
 38.5,
-"Zotërinjtë e mi?",
+"A janë këta njerëz shefat e mi? Zotërinjtë e mi?",
 "Zotërinjtë"
 ],
 [
@@ -6916,15 +6610,9 @@ null
 ],
 [
 54.464,
-55.85,
-"papërsosur që nuk e",
-"papërsosur"
-],
-[
-55.85,
 57.71,
-"morën rrezikun që mora unë?",
-"rrezikun"
+"papërsosur që nuk e morën rrezikun që mora unë?",
+"papërsosur"
 ],
 [
 59.55,
@@ -6946,14 +6634,8 @@ null
 ],
 [
 71.17,
-73.34,
-"Sepse s'kam bërë gjë tjetër",
-"tjetër"
-],
-[
-73.34,
 75.553,
-"veç të marr rreziqe pa fund,",
+"Sepse s'kam bërë gjë tjetër veç të marr rreziqe pa fund,",
 "rreziqe"
 ],
 [
@@ -7153,7 +6835,7 @@ null
 "srcname": "guy",
 "page": "motiv",
 "dur": 75.34,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.84,
@@ -7869,7 +7551,7 @@ null
 "srcname": "guy",
 "page": "motiv",
 "dur": 74.28,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.75,
@@ -8248,7 +7930,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 61.2,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -8258,27 +7940,15 @@ null
 ],
 [
 3.559,
-5.12,
-"kurrë mos ia",
-"kurrë"
-],
-[
-5.12,
 8.27,
-"mohoni fitoren kundërshtarit tuaj.",
+"kurrë mos ia mohoni fitoren kundërshtarit tuaj.",
 "kundërshtarit"
 ],
 [
 9.95,
-12.14,
-"Është si të paguash një borxh.",
-"paguash"
-],
-[
-12.14,
 13.47,
-"Nëse vë bast, je burrë.",
-"burrë"
+"Është si të paguash një borxh. Nëse vë bast, je burrë.",
+"paguash"
 ],
 [
 14.33,
@@ -8288,26 +7958,14 @@ null
 ],
 [
 17.012,
-18.34,
-"shtrëngon dorën,",
+20.61,
+"shtrëngon dorën, skuadra jote humb dhe ti nuk paguan,",
 "shtrëngon"
 ],
 [
-18.34,
 20.61,
-"skuadra jote humb dhe ti nuk paguan,",
-"skuadra"
-],
-[
-20.61,
-23.038,
-"çfarë burri të bën kjo?",
-"çfarë"
-],
-[
-24.15,
 26.15,
-"Jo, duhet t'i paguash bastet.",
+"çfarë burri të bën kjo? Jo, duhet t'i paguash bastet.",
 "paguash"
 ],
 [
@@ -8318,15 +7976,9 @@ null
 ],
 [
 30.94,
-33.61,
-"shpërblejnë kurrë një burrë",
-"shpërblejnë"
-],
-[
-33.61,
 35.85,
-"që nuk i paguan bastet.",
-"paguan"
+"shpërblejnë kurrë një burrë që nuk i paguan bastet.",
+"shpërblejnë"
 ],
 [
 38.09,
@@ -8336,14 +7988,8 @@ null
 ],
 [
 40.858,
-42.671,
-"E meriton famën,",
-"meriton"
-],
-[
-42.671,
 45.67,
-"lumturinë, paratë, meritën.",
+"E meriton famën, lumturinë, paratë, meritën.",
 "lumturinë"
 ],
 [
@@ -8354,14 +8000,8 @@ null
 ],
 [
 50.59,
-51.518,
-"me revansh,",
-"revansh"
-],
-[
-52.42,
 55.29,
-"me gënjeshtra se më kapi kështu apo ashtu.",
+"me revansh, me gënjeshtra se më kapi kështu apo ashtu.",
 "gënjeshtra"
 ],
 [
@@ -8372,14 +8012,8 @@ null
 ],
 [
 57.5,
-59.34,
-"dhe unë i paguaj borxhet.",
-"borxhet"
-],
-[
-59.34,
 60.85,
-"Gjithmonë i paguaj borxhet.",
+"dhe unë i paguaj borxhet. Gjithmonë i paguaj borxhet.",
 "Gjithmonë"
 ]
 ],
@@ -8543,7 +8177,7 @@ null
 "srcname": "guy",
 "page": "motiv",
 "dur": 62.39,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.31,
@@ -9119,7 +8753,7 @@ null
 "srcname": "howbad",
 "page": "motiv",
 "dur": 66.74,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.45,
@@ -9231,9 +8865,15 @@ null
 ],
 [
 57.99,
-62.71,
-"Nuk do ta kesh kurrë asgjë nga ato që do, nëse s'i merr vetë.",
+60.85,
+"Nuk do ta kesh kurrë asgjë nga ato që do,",
 "kurrë"
+],
+[
+60.85,
+62.71,
+"nëse s'i merr vetë.",
+"nëse"
 ],
 [
 62.71,
@@ -9422,18 +9062,12 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 61.15,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
-1.124,
-"Babai im ishte shumë i",
-"Babai"
-],
-[
-1.124,
 2.205,
-"qartë me mua që në fillim:",
+"Babai im ishte shumë i qartë me mua që në fillim:",
 "fillim"
 ],
 [
@@ -9444,15 +9078,9 @@ null
 ],
 [
 3.97,
-5.39,
-"Të gjitha problemet e mia",
-"problemet"
-],
-[
-5.39,
 7.61,
-"janë të miat për t'i zgjidhur.",
-"zgjidhur"
+"Të gjitha problemet e mia janë të miat për t'i zgjidhur.",
+"problemet"
 ],
 [
 7.61,
@@ -9468,14 +9096,8 @@ null
 ],
 [
 11.108,
-11.821,
-"kërkoj ndihmë kur",
-"kërkoj"
-],
-[
-11.821,
 12.92,
-"ngatërrohesha me djemtë në",
+"kërkoj ndihmë kur ngatërrohesha me djemtë në",
 "ngatërrohesha"
 ],
 [
@@ -9522,14 +9144,8 @@ null
 ],
 [
 28.714,
-29.431,
-"pesë burra,",
-"burra"
-],
-[
-29.431,
 32.43,
-"por është faji im sepse eca nëpër atë rrugicë.",
+"pesë burra, por është faji im sepse eca nëpër atë rrugicë.",
 "rrugicë"
 ],
 [
@@ -9576,15 +9192,9 @@ null
 ],
 [
 47.152,
-48.199,
-"Kur e do luftimin,",
-"luftimin"
-],
-[
-48.199,
 50.35,
-"nuk ka të bëjë me fitoren apo humbjen.",
-"fitoren"
+"Kur e do luftimin, nuk ka të bëjë me fitoren apo humbjen.",
+"luftimin"
 ],
 [
 51.07,
@@ -9600,15 +9210,9 @@ null
 ],
 [
 57.23,
-58.976,
-"Unë thjesht dua të luftoj.",
-"thjesht"
-],
-[
-58.976,
 60.93,
-"Prandaj isha i mirë në luftim.",
-"Prandaj"
+"Unë thjesht dua të luftoj. Prandaj isha i mirë në luftim.",
+"thjesht"
 ]
 ],
 "zooms": [
@@ -9771,7 +9375,7 @@ null
 "srcname": "howbad",
 "page": "motiv",
 "dur": 68.54,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.48,
@@ -10427,7 +10031,7 @@ null
 "srcname": "howbad",
 "page": "motiv",
 "dur": 80.76,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.23,
@@ -10605,8 +10209,14 @@ null
 ],
 [
 65.43,
+66.871,
+"Dhe s'do ta ndaloja kurrë,",
+"ndaloja"
+],
+[
+66.871,
 69.33,
-"Dhe s'do ta ndaloja kurrë, edhe sikur të humbisja 100 ndeshje,",
+"edhe sikur të humbisja 100 ndeshje,",
 "humbisja"
 ],
 [
@@ -10842,7 +10452,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 81.33,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.36,
@@ -10876,14 +10486,8 @@ null
 ],
 [
 13.142,
-15.306,
-"edhe pse e ndiej,",
-"ndiej"
-],
-[
-15.306,
 19.32,
-"nuk e thith vërtet brenda vetes.",
+"edhe pse e ndiej, nuk e thith vërtet brenda vetes.",
 "vërtet"
 ],
 [
@@ -10912,27 +10516,15 @@ null
 ],
 [
 30.07,
-32.33,
-"jam i lënduar dhe më mungon,",
+34.61,
+"jam i lënduar dhe më mungon, e gjitha kjo është e vërtetë.",
 "lënduar"
 ],
 [
-32.33,
 34.61,
-"e gjitha kjo është e vërtetë.",
-"vërtetë"
-],
-[
-34.61,
-36.46,
-"Por në të njëjtën kohë e",
-"njëjtën"
-],
-[
-36.46,
 37.896,
-"shoh nga lart dhe i them vetes:",
-"vetes"
+"Por në të njëjtën kohë e shoh nga lart dhe i them vetes:",
+"njëjtën"
 ],
 [
 37.896,
@@ -10960,27 +10552,15 @@ null
 ],
 [
 49.52,
-52.01,
-"Nëse nuk je i zhytur në të,",
+54.611,
+"Nëse nuk je i zhytur në të, a është vërtet aq e fortë?",
 "zhytur"
 ],
 [
-52.01,
 54.611,
-"a është vërtet aq e fortë?",
-"vërtet"
-],
-[
-54.611,
-56.8,
-"Nëse je shumë i vetëdijshëm",
-"vetëdijshëm"
-],
-[
-56.8,
 58.3,
-"për atë që po ndodh?",
-"ndodh"
+"Nëse je shumë i vetëdijshëm për atë që po ndodh?",
+"vetëdijshëm"
 ],
 [
 58.3,
@@ -11221,7 +10801,7 @@ null
 "srcname": "dark",
 "page": "motiv",
 "dur": 75.25,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.32,
@@ -11865,7 +11445,7 @@ null
 "srcname": "dark",
 "page": "motiv",
 "dur": 74.2,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 1.47,
@@ -11971,9 +11551,15 @@ null
 ],
 [
 43.51,
-46.35,
-"Isha i vetmi që u nervozova kur pashë atë Ferrari të kalonte.",
+44.568,
+"Isha i vetmi që u nervozova",
 "nervozova"
+],
+[
+44.568,
+46.35,
+"kur pashë atë Ferrari të kalonte.",
+"Ferrari"
 ],
 [
 46.35,
@@ -12224,7 +11810,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 65.4,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -12258,14 +11844,8 @@ null
 ],
 [
 11.368,
-12.15,
-"mund t'i shmangësh të",
-"shmangësh"
-],
-[
-12.15,
 13.191,
-"gjitha gjërat e rëndësishme.",
+"mund t'i shmangësh të gjitha gjërat e rëndësishme.",
 "rëndësishme"
 ],
 [
@@ -12276,26 +11856,14 @@ null
 ],
 [
 14.631,
-16.32,
-"dhe rreziku është kusht",
-"rreziku"
-],
-[
-16.32,
 18.17,
-"për të qenë i rëndësishëm.",
+"dhe rreziku është kusht për të qenë i rëndësishëm.",
 "rëndësishëm"
 ],
 [
 19.93,
-21.04,
-"Pra nuk mendoj se",
-"mendoj"
-],
-[
-21.04,
 22.222,
-"kënaqem me vetë dhimbjen,",
+"Pra nuk mendoj se kënaqem me vetë dhimbjen,",
 "dhimbjen"
 ],
 [
@@ -12354,14 +11922,8 @@ null
 ],
 [
 42.13,
-43.27,
-"Por nëse ecën nëpër",
-"nëpër"
-],
-[
-43.27,
 45.02,
-"korridor dhe ka plot armiq,",
+"Por nëse ecën nëpër korridor dhe ka plot armiq,",
 "korridor"
 ],
 [
@@ -12591,7 +12153,7 @@ null
 "srcname": "dark",
 "page": "motiv",
 "dur": 65.45,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.38,
@@ -13257,7 +12819,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 64.44,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.31,
@@ -13558,30 +13120,18 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 76.46,
-"style": "punch",
+"style": "twotone",
 "units": [
 [
 0.21,
-1.983,
-"Të gjithë burrat e",
-"gjithë"
-],
-[
-2.99,
 5.097,
-"mëdhenj janë bërë nga dhimbja.",
+"Të gjithë burrat e mëdhenj janë bërë nga dhimbja.",
 "mëdhenj"
 ],
 [
 5.097,
-7.838,
-"Nëse imagjinon një burrë që",
-"imagjinon"
-],
-[
-7.838,
 10.782,
-"nuk ka pasur kurrë vështirësi",
+"Nëse imagjinon një burrë që nuk ka pasur kurrë vështirësi",
 "vështirësi"
 ],
 [
@@ -13592,15 +13142,9 @@ null
 ],
 [
 11.66,
-13.59,
-"është e pamundur ta",
-"pamundur"
-],
-[
-13.59,
 17.08,
-"shohësh ndryshe veçse të paaftë.",
-"shohësh"
+"është e pamundur ta shohësh ndryshe veçse të paaftë.",
+"pamundur"
 ],
 [
 17.08,
@@ -13622,15 +13166,9 @@ null
 ],
 [
 26.45,
-28.263,
-"Burrave që nuk kanë luftuar",
-"Burrave"
-],
-[
-28.263,
 30.009,
-"kurrë nuk mund t'u besosh.",
-"besosh"
+"Burrave që nuk kanë luftuar kurrë nuk mund t'u besosh.",
+"Burrave"
 ],
 [
 30.009,
@@ -13646,14 +13184,8 @@ null
 ],
 [
 34.19,
-35.043,
-"Burrat që nuk kanë",
-"Burrat"
-],
-[
-35.043,
 37.397,
-"përballuar kurrë vështirësi janë toksikë.",
+"Burrat që nuk kanë përballuar kurrë vështirësi janë toksikë.",
 "përballuar"
 ],
 [
@@ -13664,14 +13196,8 @@ null
 ],
 [
 39.75,
-40.629,
-"Burrat më të mirë në",
-"Burrat"
-],
-[
-40.629,
 42.16,
-"botë janë bërë nga dhimbja.",
+"Burrat më të mirë në botë janë bërë nga dhimbja.",
 "dhimbja"
 ],
 [
@@ -13730,14 +13256,8 @@ null
 ],
 [
 60.27,
-61.24,
-"kam duruar të gjitha gjërat",
-"duruar"
-],
-[
-61.24,
 62.55,
-"e vështira që kam duruar.",
+"kam duruar të gjitha gjërat e vështira që kam duruar.",
 "vështira"
 ],
 [
@@ -13772,15 +13292,9 @@ null
 ],
 [
 74.186,
-75.251,
-"Zotin mjaftueshëm për çdo gjë",
-"mjaftueshëm"
-],
-[
-75.251,
 76.11,
-"të keqe që më ka ndodhur.",
-"ndodhur"
+"Zotin mjaftueshëm për çdo gjë të keqe që më ka ndodhur.",
+"mjaftueshëm"
 ]
 ],
 "zooms": [
@@ -13977,7 +13491,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 80.2,
-"style": "twotone",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -14314,7 +13828,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 68.52,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -14425,7 +13939,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 73.64,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -14554,7 +14068,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 68.48,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.6,
@@ -14653,7 +14167,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 65.16,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.25,
@@ -14764,7 +14278,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 61.24,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -14887,7 +14401,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 70.98,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.87,
@@ -14903,8 +14417,14 @@ null
 ],
 [
 9.77,
+14.691,
+"10.000 paund? 20? Po për mëlçinë? Sa, 200.000 paund?",
+"mëlçinë"
+],
+[
+14.691,
 19.17,
-"10.000 paund? 20? Po për mëlçinë? Sa, 200.000 paund? Për sa do të ma shisje shikimin? Po dëgjimin?",
+"Për sa do të ma shisje shikimin? Po dëgjimin?",
 "shikimin"
 ],
 [
@@ -15008,7 +14528,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 65.36,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -15054,9 +14574,15 @@ null
 ],
 [
 37.67,
-50.97,
-"Të rinjve nuk u jepet vëmendje. Nuk merren seriozisht. Nuk u jepen aktivitete brenda e jashtë xhamisë.",
+44.265,
+"Të rinjve nuk u jepet vëmendje. Nuk merren seriozisht.",
 "seriozisht"
+],
+[
+44.265,
+50.97,
+"Nuk u jepen aktivitete brenda e jashtë xhamisë.",
+"aktivitete"
 ],
 [
 50.97,
@@ -17818,7 +17344,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 87.06,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.46,
@@ -17870,15 +17396,9 @@ null
 ],
 [
 56.45,
-64.442,
-"diçka. Moderniteti është ndërtuar të të kujtojë dëshirat e kaluara,",
-"Moderniteti"
-],
-[
-64.442,
 70.28,
-"madje krijon dëshira që s'e dije se i kishe,",
-"dëshira"
+"diçka. Moderniteti është ndërtuar të të kujtojë dëshirat e kaluara, madje krijon dëshira që s'e dije se i kishe,",
+"Moderniteti"
 ],
 [
 70.28,
@@ -17935,7 +17455,7 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 61.2,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -17951,14 +17471,8 @@ null
 ],
 [
 12.14,
-14.86,
-"Le ta bëj të qartë: nuk ka Xhenet për të.",
-"Xhenet"
-],
-[
-15.68,
 18.47,
-"Këto janë fjalët e Pejgamberit Muhamed a.s.",
+"Le ta bëj të qartë: nuk ka Xhenet për të. Këto janë fjalët e Pejgamberit Muhamed a.s.",
 "Pejgamberit"
 ],
 [
@@ -17975,27 +17489,15 @@ null
 ],
 [
 29.71,
-33.123,
-"Por realiteti është se kjo po i shqetëson bashkësitë tona.",
+35.4,
+"Por realiteti është se kjo po i shqetëson bashkësitë tona. I ndërpresim lidhjet me këdo.",
 "bashkësitë"
 ],
 [
-33.123,
 35.4,
-"I ndërpresim lidhjet me këdo.",
-"ndërpresim"
-],
-[
-35.4,
-38.93,
-"Tani prindërit po ndahen. Nëna na thotë:",
-"prindërit"
-],
-[
-38.93,
 43.67,
-"kjo është situata me babain, kjo është situata me nënën.",
-"situata"
+"Tani prindërit po ndahen. Nëna na thotë: kjo është situata me babain, kjo është situata me nënën.",
+"prindërit"
 ],
 [
 43.67,
@@ -18005,15 +17507,9 @@ null
 ],
 [
 50.8,
-55.14,
-"Dhe çfarë bëjmë ne? I dëgjojmë. Dua ta bëj të qartë,",
-"dëgjojmë"
-],
-[
-55.14,
 57.43,
-"vëlla: mos i ndërpre lidhjet me askënd.",
-"ndërpre"
+"Dhe çfarë bëjmë ne? I dëgjojmë. Dua ta bëj të qartë, vëlla: mos i ndërpre lidhjet me askënd.",
+"dëgjojmë"
 ],
 [
 58.49,
@@ -18064,7 +17560,7 @@ null
 "srcname": "habits",
 "page": "islam",
 "dur": 71.64,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.19,
@@ -18104,14 +17600,8 @@ null
 ],
 [
 27.72,
-30.048,
-"Ndoshta sepse i thashë diçka nënës apo babait.",
-"Ndoshta"
-],
-[
-30.048,
 32.97,
-"Krijojnë kaq shumë gjëra për të cilat s'dinë vërtet.",
+"Ndoshta sepse i thashë diçka nënës apo babait. Krijojnë kaq shumë gjëra për të cilat s'dinë vërtet.",
 "Krijojnë"
 ],
 [
@@ -18122,15 +17612,9 @@ null
 ],
 [
 39.07,
-42.54,
-"Gjithçka është fatkeqësi. Kështu më ka shkruar Allahu. Jo.",
-"fatkeqësi"
-],
-[
-42.54,
 44.6,
-"Si e di ti që Allahu ta ka shkruar këtë?",
-"shkruar"
+"Gjithçka është fatkeqësi. Kështu më ka shkruar Allahu. Jo. Si e di ti që Allahu ta ka shkruar këtë?",
+"fatkeqësi"
 ],
 [
 44.6,
@@ -18211,19 +17695,13 @@ null
 "srcname": "akhi",
 "page": "islam",
 "dur": 69.3,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.21,
-3.123,
-"Vëlla, një njeri mund të jetë hafiz i Kuranit.",
-"Kuranit"
-],
-[
-3.123,
 6.23,
-"Mund të jetë dijetar. Mund të jetë nxënës i dijes.",
-"dijetar"
+"Vëlla, një njeri mund të jetë hafiz i Kuranit. Mund të jetë dijetar. Mund të jetë nxënës i dijes.",
+"Kuranit"
 ],
 [
 9.97,
@@ -18233,14 +17711,8 @@ null
 ],
 [
 16.43,
-19.27,
-"por nëse sjellja dhe karakteri i tij janë të shëmtuar,",
-"karakteri"
-],
-[
-19.27,
 21.63,
-"të neveritshëm, të shqetësueshëm,",
+"por nëse sjellja dhe karakteri i tij janë të shëmtuar, të neveritshëm, të shqetësueshëm,",
 "shqetësueshëm"
 ],
 [
@@ -18352,7 +17824,7 @@ null
 "srcname": "hammuda",
 "page": "islam",
 "dur": 69.5,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.38,
@@ -18398,15 +17870,9 @@ null
 ],
 [
 38.09,
-42.014,
-"30 minuta më vonë vjen ekipi i shpëtimit, dyert hapen,",
-"shpëtimit"
-],
-[
-42.014,
 45.37,
-"ai thith ajër të freskët e të pastër dhe thotë:",
-"freskët"
+"30 minuta më vonë vjen ekipi i shpëtimit, dyert hapen, ai thith ajër të freskët e të pastër dhe thotë:",
+"shpëtimit"
 ],
 [
 46.13,
@@ -19180,7 +18646,7 @@ null
 "srcname": "guy",
 "page": "motiv",
 "dur": 74.6,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.21,
@@ -19202,9 +18668,15 @@ null
 ],
 [
 15.7,
-23.78,
-"Si adoleshent, shtrihesha natën dhe mendoja. E kisha kërkuar në internet. Ishte një Honda Civic Type R.",
+21.255,
+"Si adoleshent, shtrihesha natën dhe mendoja. E kisha kërkuar në internet.",
 "adoleshent"
+],
+[
+22.12,
+23.78,
+"Ishte një Honda Civic Type R.",
+"Ishte"
 ],
 [
 23.78,
@@ -19466,7 +18938,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 75.32,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.29,
@@ -19728,7 +19200,7 @@ null
 "srcname": "dark",
 "page": "motiv",
 "dur": 74.2,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 1.47,
@@ -20030,7 +19502,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 65.43,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.42,
@@ -20280,7 +19752,7 @@ null
 "srcname": "howbad",
 "page": "motiv",
 "dur": 68.54,
-"style": "twotone",
+"style": "box",
 "units": [
 [
 0.48,
@@ -21758,19 +21230,13 @@ null
 "srcname": "howbad",
 "page": "motiv",
 "dur": 80.76,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.23,
-3.75,
-"Shoh njerëz që ngjiten në Everest, që hidhen nga ndërtesat,",
-"ndërtesat"
-],
-[
-3.75,
 5.57,
-"apo ai që u hodh nga hapësira.",
-"hapësira"
+"Shoh njerëz që ngjiten në Everest, që hidhen nga ndërtesat, apo ai që u hodh nga hapësira.",
+"ndërtesat"
 ],
 [
 5.57,
@@ -21798,39 +21264,21 @@ null
 ],
 [
 18.96,
-24.43,
-"Prandaj duhet të gjej diçka që më lodh mjaftueshëm fizikisht dhe mendërisht,",
+26.17,
+"Prandaj duhet të gjej diçka që më lodh mjaftueshëm fizikisht dhe mendërisht, që të mos dal nga binarët.",
 "mjaftueshëm"
 ],
 [
-24.43,
 26.17,
-"që të mos dal nga binarët.",
-"binarët"
-],
-[
-26.17,
-29.29,
-"Kam zgjedhur luftën, sepse pa të, kur s'stërvitem,",
+32.26,
+"Kam zgjedhur luftën, sepse pa të, kur s'stërvitem, zgjohem çdo ditë e mendoj: mirë, çfarë do të bëj sot?",
 "s'stërvitem"
 ],
 [
-29.29,
 32.26,
-"zgjohem çdo ditë e mendoj: mirë, çfarë do të bëj sot?",
-"zgjohem"
-],
-[
-32.26,
-33.93,
-"Është ora 9 e mëngjesit, e martë. Jam i mërzitur.",
-"mëngjesit"
-],
-[
-33.93,
 35.03,
-"Të gjithë janë në punë, jam i mërzitur.",
-"mërzitur"
+"Është ora 9 e mëngjesit, e martë. Jam i mërzitur. Të gjithë janë në punë, jam i mërzitur.",
+"mëngjesit"
 ],
 [
 35.03,
@@ -21846,38 +21294,20 @@ null
 ],
 [
 45.69,
-47.546,
-"E vetmja gjë që do të më ndalonte së luftuari",
-"ndalonte"
-],
-[
-47.546,
 49.91,
-"është të kisha aq para sa të argëtohesha pa pushim.",
+"E vetmja gjë që do të më ndalonte së luftuari është të kisha aq para sa të argëtohesha pa pushim.",
 "argëtohesha"
 ],
 [
 49.91,
-52.67,
-"Përveç nëse bëhem miliarder, më duhet diçka që më",
+54.34,
+"Përveç nëse bëhem miliarder, më duhet diçka që më mban të fokusuar dhe të zënë, dhe kjo është lufta.",
 "miliarder"
 ],
 [
-52.67,
 54.34,
-"mban të fokusuar dhe të zënë, dhe kjo është lufta.",
-"fokusuar"
-],
-[
-54.34,
-57.343,
-"Stërvitem dy herë në ditë dhe fort,",
-"Stërvitem"
-],
-[
-57.343,
 63.31,
-"dhe stresi që sjell e zëvendëson argëtimin, mendja më është e zënë.",
+"Stërvitem dy herë në ditë dhe fort, dhe stresi që sjell e zëvendëson argëtimin, mendja më është e zënë.",
 "zëvendëson"
 ],
 [
@@ -21888,15 +21318,9 @@ null
 ],
 [
 65.43,
-69.33,
-"Dhe s'do ta ndaloja kurrë, edhe sikur të humbisja 100 ndeshje,",
-"humbisja"
-],
-[
-69.33,
 71.29,
-"sepse s'jam i ndërtuar për një jetë normale.",
-"ndërtuar"
+"Dhe s'do ta ndaloja kurrë, edhe sikur të humbisja 100 ndeshje, sepse s'jam i ndërtuar për një jetë normale.",
+"humbisja"
 ],
 [
 71.29,
@@ -22104,7 +21528,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 76.86,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -22120,14 +21544,8 @@ null
 ],
 [
 12.95,
-16.476,
-"Çfarë burri do të isha nëse ulem në shtëpi e mendoj:",
-"shtëpi"
-],
-[
-16.476,
 18.79,
-"ndoshta duhet ta pranoj këtë sfidë.",
+"Çfarë burri do të isha nëse ulem në shtëpi e mendoj: ndoshta duhet ta pranoj këtë sfidë.",
 "ndoshta"
 ],
 [
@@ -22144,14 +21562,8 @@ null
 ],
 [
 28.49,
-30.33,
-"Po, mund të humb, dhe nëse humb,",
-"mund"
-],
-[
-30.33,
 34.65,
-"njerëzit në internet do të tallen me mua. Prandaj nuk do ta bëj.",
+"Po, mund të humb, dhe nëse humb, njerëzit në internet do të tallen me mua. Prandaj nuk do ta bëj.",
 "njerëzit"
 ],
 [
@@ -22174,15 +21586,9 @@ null
 ],
 [
 51.59,
-54.464,
-"Pse të më interesojë mendimi i njerëzve të",
-"interesojë"
-],
-[
-54.464,
 57.71,
-"papërsosur që nuk e morën rrezikun që mora unë?",
-"papërsosur"
+"Pse të më interesojë mendimi i njerëzve të papërsosur që nuk e morën rrezikun që mora unë?",
+"interesojë"
 ],
 [
 59.55,
@@ -22402,18 +21808,12 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 61.15,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.21,
-2.205,
-"Babai im ishte shumë i qartë me mua që në fillim:",
-"fillim"
-],
-[
-2.205,
 3.97,
-"absolutisht gjithçka në jetë është faji im.",
+"Babai im ishte shumë i qartë me mua që në fillim: absolutisht gjithçka në jetë është faji im.",
 "absolutisht"
 ],
 [
@@ -22430,15 +21830,9 @@ null
 ],
 [
 11.108,
-12.92,
-"kërkoj ndihmë kur ngatërrohesha me djemtë në",
-"ngatërrohesha"
-],
-[
-12.92,
 14.69,
-"shkollë dhe ata ishin më shumë se unë.",
-"shkollë"
+"kërkoj ndihmë kur ngatërrohesha me djemtë në shkollë dhe ata ishin më shumë se unë.",
+"ngatërrohesha"
 ],
 [
 14.69,
@@ -22502,14 +21896,8 @@ null
 ],
 [
 51.07,
-53.88,
-"Ata që janë të fiksuar pas humbjes janë",
-"fiksuar"
-],
-[
-53.88,
 57.23,
-"ata që mendojnë vetëm për fitoren dhe humbjen.",
+"Ata që janë të fiksuar pas humbjes janë ata që mendojnë vetëm për fitoren dhe humbjen.",
 "mendojnë"
 ],
 [
@@ -22676,7 +22064,7 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 65.4,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.21,
@@ -22728,15 +22116,9 @@ null
 ],
 [
 37.45,
-41.0,
-"Nëse je në një lojë video dhe ecën nëpër korridor e s'ka asgjë përpara,",
-"korridor"
-],
-[
-41.0,
 42.13,
-"thua: çfarë po ndodh?",
-"çfarë"
+"Nëse je në një lojë video dhe ecën nëpër korridor e s'ka asgjë përpara, thua: çfarë po ndodh?",
+"korridor"
 ],
 [
 42.13,
@@ -22932,19 +22314,13 @@ null
 "srcname": "tate",
 "page": "motiv",
 "dur": 64.44,
-"style": "punch",
+"style": "glitch",
 "units": [
 [
 0.31,
-4.25,
-"Të gjitha ditët e këqija po vijnë. Të garantuara.",
-"garantuara"
-],
-[
-4.25,
 7.29,
-"Janë të shkruara në yje, në kozmos.",
-"shkruara"
+"Të gjitha ditët e këqija po vijnë. Të garantuara. Janë të shkruara në yje, në kozmos.",
+"garantuara"
 ],
 [
 7.29,
@@ -23002,27 +22378,15 @@ null
 ],
 [
 42.99,
-44.837,
-"Po përpiqesh të shmangësh të pashmangshmen.",
+47.01,
+"Po përpiqesh të shmangësh të pashmangshmen. Është si struci që fut kokën në rërë. Është e dobët.",
 "pashmangshmen"
 ],
 [
-44.837,
-47.01,
-"Është si struci që fut kokën në rërë. Është e dobët.",
-"struci"
-],
-[
 48.37,
-50.7,
-"Ndihem i trishtuar dhe jam i mirë në këtë.",
-"trishtuar"
-],
-[
-50.7,
 52.951,
-"Mendoj se është rrugë më e mirë se ta shmangësh:",
-"shmangësh"
+"Ndihem i trishtuar dhe jam i mirë në këtë. Mendoj se është rrugë më e mirë se ta shmangësh:",
+"trishtuar"
 ],
 [
 54.14,
@@ -23038,14 +22402,8 @@ null
 ],
 [
 60.31,
-62.42,
-"Pra nuk do të thosha se kënaqem me dhimbjen.",
-"dhimbjen"
-],
-[
-62.42,
 64.09,
-"Thjesht jam shumë i qetë me realitetin e jetës.",
+"Pra nuk do të thosha se kënaqem me dhimbjen. Thjesht jam shumë i qetë me realitetin e jetës.",
 "realitetin"
 ]
 ],
