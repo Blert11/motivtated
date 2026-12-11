@@ -118,7 +118,7 @@ def build_ass(units, style, path):
     x, y = W // 2, CAP_Y
     for i, u in enumerate(units):
         key = (u[3] if len(u) > 3 else None) or ''
-        kk = key.lower()
+        kk = ''          # no highlighted words: the whole caption is one unit
         text = u[2].upper() if case == 'upper' else u[2]
         words = text.split(' ')
         big = style == 'punch' and len(words) <= 3
@@ -127,14 +127,9 @@ def build_ass(units, style, path):
             fs = ass_size(sz, style)
             lh = sz * (0.98 if case == 'upper' else 1.08)     # tight line spacing
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
-            if style == 'box':            # no box: the spoken word lights up red-orange, the text stays clean
-                pos = f'\\pos({x},{y})'
-                L = sum(len(w) + 1 for w in ws); acc = 0
-                intro = f'\\fad(150,120)\\fscx106\\fscy106\\t(0,220,\\fscx100\\fscy100)'
-                for k in range(len(ws)):
-                    a0 = t0 + (t1 - t0) * acc / L; acc += len(ws[k]) + 1; a1 = t0 + (t1 - t0) * acc / L if k < len(ws) - 1 else t1
-                    body = join([('{\\c' + BOXC + '}' + w + '{\\c&HFFFFFF&}') if j == k else w for j, w in enumerate(ws)], cuts)
-                    ev.append((lh, a0, a1, 1, 'Default', f'{{{pos}\\fs{fs}' + (intro if k == 0 else '') + '}' + arabic(body, font, fs)))
+            if style == 'box':            # whole caption fades/scales in together, no per-word lighting
+                intro = f'\\pos({x},{y})\\fad(160,120)\\fscx106\\fscy106\\blur4\\t(0,240,\\fscx100\\fscy100\\blur0.8)'
+                ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(join(ws, cuts), font, fs)))
                 continue
             if style == 'twotone':
                 c2 = lambda w: ('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w
@@ -159,7 +154,7 @@ def build_ass(units, style, path):
                 continue
             # punch
             if big:
-                body = '{\\c' + RED + '}' + join(ws, cuts)
+                body = join(ws, cuts)
             else:
                 body = join([('{\\c' + RED + '}' + w + '{\\c&HFFFFFF&}') if iskey(w) else w for w in ws], cuts)
             intro = f'\\pos({x},{y})\\fad(110,120)\\fscx125\\fscy125\\blur6\\t(0,200,0.6,\\fscx100\\fscy100\\blur0.8)'
