@@ -82,6 +82,9 @@ def fit(t0, t1, words, size, style, maxw):
     for f in (1.0, 0.92, 0.85):
         sz = int(size * f); cuts = two_lines(words, sz, style, maxw)
         if cuts is not None: return [(t0, t1, words, sz, cuts)]
+    if len(words) <= 1:                       # a single word that is too wide: just shrink it
+        sz = int(size * min(1.0, maxw / max(1, text_w(words[0] if words else '', size, style))))
+        return [(t0, t1, words, max(10, sz), [])]
     out = []
     for a, b, ws in split_caption(t0, t1, words): out += fit(a, b, ws, size, style, maxw)
     return out

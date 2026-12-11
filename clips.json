@@ -143,7 +143,8 @@
 683.1
 ]
 ],
-"name": "01. Allahu i lëviz malet për ty"
+"name": "01. Allahu i lëviz malet për ty",
+"skip": true
 },
 {
 "id": "B1",
@@ -307,7 +308,8 @@
 981.6
 ]
 ],
-"name": "02. Truri yt mund të ndryshojë"
+"name": "02. Truri yt mund të ndryshojë",
+"skip": true
 },
 {
 "id": "M1",
@@ -465,7 +467,8 @@
 693.0
 ]
 ],
-"name": "03. Qajmë që s'kemi këpucë"
+"name": "03. Qajmë që s'kemi këpucë",
+"skip": true
 },
 {
 "id": "A03",
@@ -695,7 +698,8 @@
 658.2
 ]
 ],
-"name": "04. Ishim të mjerë sepse e linim namazin"
+"name": "04. Ishim të mjerë sepse e linim namazin",
+"skip": true
 },
 {
 "id": "B2",
@@ -871,7 +875,8 @@
 1097.5
 ]
 ],
-"name": "05. Çdo zakon fillon me një mendim"
+"name": "05. Çdo zakon fillon me një mendim",
+"skip": true
 },
 {
 "id": "M2",
@@ -1041,7 +1046,8 @@
 452.4
 ]
 ],
-"name": "06. Tragjedia e kohës moderne"
+"name": "06. Tragjedia e kohës moderne",
+"skip": true
 },
 {
 "id": "A04",
@@ -1199,7 +1205,8 @@
 1078.8
 ]
 ],
-"name": "07. Vdekja e tij është në duart e tua"
+"name": "07. Vdekja e tij është në duart e tua",
+"skip": true
 },
 {
 "id": "B3",
@@ -1683,7 +1690,8 @@ null
 223.5
 ]
 ],
-"name": "09. Mirënjohja të bën të lumtur"
+"name": "09. Mirënjohja të bën të lumtur",
+"skip": true
 },
 {
 "id": "A05",
@@ -1853,7 +1861,8 @@ null
 20.5
 ]
 ],
-"name": "10. Kjo dunja të thyen zemrën"
+"name": "10. Kjo dunja të thyen zemrën",
+"skip": true
 },
 {
 "id": "B4",
@@ -2023,7 +2032,8 @@ null
 65.5
 ]
 ],
-"name": "11. Mos e diagnostikoni veten"
+"name": "11. Mos e diagnostikoni veten",
+"skip": true
 },
 {
 "id": "M4",
@@ -2233,7 +2243,8 @@ null
 117.3
 ]
 ],
-"name": "12. Je multi-trilioner"
+"name": "12. Je multi-trilioner",
+"skip": true
 },
 {
 "id": "A06",
@@ -2403,7 +2414,8 @@ null
 1055.9
 ]
 ],
-"name": "13. Musliman vetëm para njerëzve"
+"name": "13. Musliman vetëm para njerëzve",
+"skip": true
 },
 {
 "id": "B5",
@@ -2615,7 +2627,8 @@ null
 903.2
 ]
 ],
-"name": "14. Allahu nuk të lë"
+"name": "14. Allahu nuk të lë",
+"skip": true
 },
 {
 "id": "M5",
@@ -2761,7 +2774,8 @@ null
 475.2
 ]
 ],
-"name": "15. Bëje këtë çdo mëngjes"
+"name": "15. Bëje këtë çdo mëngjes",
+"skip": true
 },
 {
 "id": "A07",
@@ -2967,7 +2981,8 @@ null
 664.2
 ]
 ],
-"name": "16. Mos i ndërpre lidhjet me prindërit"
+"name": "16. Mos i ndërpre lidhjet me prindërit",
+"skip": true
 },
 {
 "id": "B6",
@@ -3155,7 +3170,8 @@ null
 725.8
 ]
 ],
-"name": "17. Mundi ankthin duke bërë të kundërtën"
+"name": "17. Mundi ankthin duke bërë të kundërtën",
+"skip": true
 },
 {
 "id": "M6",
@@ -3307,7 +3323,8 @@ null
 289.0
 ]
 ],
-"name": "18. Mos prit ta humbasësh"
+"name": "18. Mos prit ta humbasësh",
+"skip": true
 },
 {
 "id": "A08",
@@ -3471,7 +3488,8 @@ null
 119.6
 ]
 ],
-"name": "19. Droga që të çon në Xhenet"
+"name": "19. Droga që të çon në Xhenet",
+"skip": true
 },
 {
 "id": "B7",
@@ -3701,7 +3719,8 @@ null
 356.7
 ]
 ],
-"name": "20. 99 për qind e frikërave nuk ndodhin"
+"name": "20. 99 për qind e frikërave nuk ndodhin",
+"skip": true
 },
 {
 "id": "X1",
@@ -3875,7 +3894,8 @@ null
 609.8
 ]
 ],
-"name": "21. Kush është burri i vërtetë"
+"name": "21. Kush është burri i vërtetë",
+"skip": true
 },
 {
 "id": "A09",
@@ -4039,7 +4059,8 @@ null
 992.9
 ]
 ],
-"name": "22. Problemi jam unë"
+"name": "22. Problemi jam unë",
+"skip": true
 },
 {
 "id": "A10",
@@ -4197,7 +4218,8 @@ null
 710.6
 ]
 ],
-"name": "23. Ankesën ia drejtoj vetëm Allahut"
+"name": "23. Ankesën ia drejtoj vetëm Allahut",
+"skip": true
 },
 {
 "id": "A11",
@@ -4403,7 +4425,8 @@ null
 604.6
 ]
 ],
-"name": "24. Nëna ime vdiq në Mekë"
+"name": "24. Nëna ime vdiq në Mekë",
+"skip": true
 },
 {
 "id": "A12",
@@ -4555,7 +4578,8 @@ null
 683.7
 ]
 ],
-"name": "25. Pejgamberi jetoi vetëm 6 vjet me nënën"
+"name": "25. Pejgamberi jetoi vetëm 6 vjet me nënën",
+"skip": true
 },
 {
 "id": "A13",
@@ -4731,7 +4755,8 @@ null
 238.8
 ]
 ],
-"name": "26. Dija pa ahlak nuk vlen asgjë"
+"name": "26. Dija pa ahlak nuk vlen asgjë",
+"skip": true
 },
 {
 "id": "A14",
@@ -4913,7 +4938,8 @@ null
 290.6
 ]
 ],
-"name": "27. Lërini të rinjtë në xhami"
+"name": "27. Lërini të rinjtë në xhami",
+"skip": true
 },
 {
 "id": "A15",
@@ -5119,7 +5145,8 @@ null
 398.8
 ]
 ],
-"name": "28. Ti mund të jesh Selahudini i radhës"
+"name": "28. Ti mund të jesh Selahudini i radhës",
+"skip": true
 },
 {
 "id": "A16",
@@ -5289,7 +5316,8 @@ null
 433.2
 ]
 ],
-"name": "29. Allahu ta dëgjon lotin"
+"name": "29. Allahu ta dëgjon lotin",
+"skip": true
 },
 {
 "id": "A17",
@@ -5453,7 +5481,8 @@ null
 54.0
 ]
 ],
-"name": "30. Tehexhudi është arma ime"
+"name": "30. Tehexhudi është arma ime",
+"skip": true
 },
 {
 "id": "A18",
@@ -5599,7 +5628,8 @@ null
 457.6
 ]
 ],
-"name": "31. Ata kishin burra si unë"
+"name": "31. Ata kishin burra si unë",
+"skip": true
 },
 {
 "id": "A19",
@@ -5817,7 +5847,8 @@ null
 144.5
 ]
 ],
-"name": "32. Mos ia hap zemrën askujt"
+"name": "32. Mos ia hap zemrën askujt",
+"skip": true
 },
 {
 "id": "T02",
@@ -6142,7 +6173,8 @@ null
 10.92
 ]
 ],
-"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë"
+"name": "01. Nëse të intereson mendimi i tyre, të zotërojnë",
+"skip": true
 },
 {
 "id": "G1",
@@ -6497,7 +6529,8 @@ null
 2.02
 ]
 ],
-"name": "02. Nuk flija dot natën pa para"
+"name": "02. Nuk flija dot natën pa para",
+"skip": true
 },
 {
 "id": "T03",
@@ -6828,7 +6861,8 @@ null
 26.61
 ]
 ],
-"name": "03. A jam skllav i mendimeve të tyre"
+"name": "03. A jam skllav i mendimeve të tyre",
+"skip": true
 },
 {
 "id": "G2",
@@ -7225,7 +7259,8 @@ null
 5.66
 ]
 ],
-"name": "04. Askujt s'i intereson si ndihesh"
+"name": "04. Askujt s'i intereson si ndihesh",
+"skip": true
 },
 {
 "id": "T04",
@@ -7544,7 +7579,8 @@ null
 10.02
 ]
 ],
-"name": "05. Fitorja është përgjithmonë"
+"name": "05. Fitorja është përgjithmonë",
+"skip": true
 },
 {
 "id": "G3",
@@ -7923,7 +7959,8 @@ null
 1.13
 ]
 ],
-"name": "06. Disiplina, jo motivimi"
+"name": "06. Disiplina, jo motivimi",
+"skip": true
 },
 {
 "id": "T05",
@@ -8170,7 +8207,8 @@ null
 0.38
 ]
 ],
-"name": "07. Paguaji borxhet si burrë"
+"name": "07. Paguaji borxhet si burrë",
+"skip": true
 },
 {
 "id": "G4",
@@ -8427,7 +8465,8 @@ null
 17.44
 ]
 ],
-"name": "08. Mund të ishe dikush"
+"name": "08. Mund të ishe dikush",
+"skip": true
 },
 {
 "id": "T06",
@@ -8746,7 +8785,8 @@ null
 2.98
 ]
 ],
-"name": "09. Plani është më i madh se egoja"
+"name": "09. Plani është më i madh se egoja",
+"skip": true
 },
 {
 "id": "H2",
@@ -9055,7 +9095,8 @@ null
 2.77
 ]
 ],
-"name": "10. Askush s'do ta bëjë për ty"
+"name": "10. Askush s'do ta bëjë për ty",
+"skip": true
 },
 {
 "id": "T08",
@@ -9368,7 +9409,8 @@ null
 7.37
 ]
 ],
-"name": "11. Gjithçka është faji im"
+"name": "11. Gjithçka është faji im",
+"skip": true
 },
 {
 "id": "H5",
@@ -9687,7 +9729,8 @@ null
 22.21
 ]
 ],
-"name": "12. Mërzia të paralizon"
+"name": "12. Mërzia të paralizon",
+"skip": true
 },
 {
 "id": "T09",
@@ -10024,7 +10067,8 @@ null
 18.14
 ]
 ],
-"name": "13. Nuk ndiej mëshirë për veten"
+"name": "13. Nuk ndiej mëshirë për veten",
+"skip": true
 },
 {
 "id": "H6",
@@ -10445,7 +10489,8 @@ null
 0.89
 ]
 ],
-"name": "14. S'jam bërë për jetë normale"
+"name": "14. S'jam bërë për jetë normale",
+"skip": true
 },
 {
 "id": "T10",
@@ -10794,7 +10839,8 @@ null
 3.6
 ]
 ],
-"name": "15. Gjithçka është e përkohshme"
+"name": "15. Gjithçka është e përkohshme",
+"skip": true
 },
 {
 "id": "D1",
@@ -11155,7 +11201,8 @@ null
 5.3
 ]
 ],
-"name": "16. Kurrë s'je i lodhur kur fiton"
+"name": "16. Kurrë s'je i lodhur kur fiton",
+"skip": true
 },
 {
 "id": "T11",
@@ -11438,7 +11485,8 @@ null
 6.57
 ]
 ],
-"name": "17. Jam droni mbi detin me stuhi"
+"name": "17. Jam droni mbi detin me stuhi",
+"skip": true
 },
 {
 "id": "D2",
@@ -11803,7 +11851,8 @@ null
 11.93
 ]
 ],
-"name": "18. Beso që mund të arrish gjithçka"
+"name": "18. Beso që mund të arrish gjithçka",
+"skip": true
 },
 {
 "id": "T12",
@@ -12146,7 +12195,8 @@ null
 13.96
 ]
 ],
-"name": "19. Dhimbja tregon rrugën e duhur"
+"name": "19. Dhimbja tregon rrugën e duhur",
+"skip": true
 },
 {
 "id": "D3",
@@ -12445,7 +12495,8 @@ null
 4.72
 ]
 ],
-"name": "20. Burri i vërtetë kontrollon emocionet"
+"name": "20. Burri i vërtetë kontrollon emocionet",
+"skip": true
 },
 {
 "id": "T13",
@@ -12812,7 +12863,8 @@ null
 12.83
 ]
 ],
-"name": "21. Nëse lufta është përgjithmonë, mëso të luftosh"
+"name": "21. Nëse lufta është përgjithmonë, mëso të luftosh",
+"skip": true
 },
 {
 "id": "T14",
@@ -13113,7 +13165,8 @@ null
 0.51
 ]
 ],
-"name": "22. Mësohu me dhimbjen"
+"name": "22. Mësohu me dhimbjen",
+"skip": true
 },
 {
 "id": "T15",
@@ -13484,7 +13537,8 @@ null
 9.25
 ]
 ],
-"name": "23. Burrat e mëdhenj janë bërë nga dhimbja"
+"name": "23. Burrat e mëdhenj janë bërë nga dhimbja",
+"skip": true
 },
 {
 "id": "T18",
@@ -13821,7 +13875,8 @@ null
 0.67
 ]
 ],
-"name": "24. Respekt për atë që të mundi"
+"name": "24. Respekt për atë që të mundi",
+"skip": true
 },
 {
 "id": "KI1_01",
@@ -13932,7 +13987,8 @@ null
 "broll": [],
 "name": "KI1 chapter 1",
 "comp": "KI1",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI1_02",
@@ -14061,7 +14117,8 @@ null
 "broll": [],
 "name": "KI1 chapter 2",
 "comp": "KI1",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI1_03",
@@ -14160,7 +14217,8 @@ null
 "broll": [],
 "name": "KI1 chapter 3",
 "comp": "KI1",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI1_04",
@@ -14271,7 +14329,8 @@ null
 "broll": [],
 "name": "KI1 chapter 4",
 "comp": "KI1",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI1_05",
@@ -14394,7 +14453,8 @@ null
 "broll": [],
 "name": "KI1 chapter 5",
 "comp": "KI1",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI1_06",
@@ -14521,7 +14581,8 @@ null
 "broll": [],
 "name": "KI1 chapter 6",
 "comp": "KI1",
-"chapter": 6
+"chapter": 6,
+"skip": true
 },
 {
 "id": "KI1_07",
@@ -14632,7 +14693,8 @@ null
 "broll": [],
 "name": "KI1 chapter 7",
 "comp": "KI1",
-"chapter": 7
+"chapter": 7,
+"skip": true
 },
 {
 "id": "KM1_01",
@@ -14954,7 +15016,8 @@ null
 "name": "KM1 chapter 1",
 "comp": "KM1",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_02",
@@ -15216,7 +15279,8 @@ null
 "name": "KM1 chapter 2",
 "comp": "KM1",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_03",
@@ -15538,7 +15602,8 @@ null
 "name": "KM1 chapter 3",
 "comp": "KM1",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_04",
@@ -15826,7 +15891,8 @@ null
 "name": "KM1 chapter 4",
 "comp": "KM1",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_05",
@@ -16118,7 +16184,8 @@ null
 "name": "KM1 chapter 5",
 "comp": "KM1",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_06",
@@ -16476,7 +16543,8 @@ null
 "name": "KM1 chapter 6",
 "comp": "KM1",
 "chapter": 6,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM1_07",
@@ -16796,7 +16864,8 @@ null
 "name": "KM1 chapter 7",
 "comp": "KM1",
 "chapter": 7,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KI2_01",
@@ -16901,7 +16970,8 @@ null
 "broll": [],
 "name": "KI2 chapter 1",
 "comp": "KI2",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI2_02",
@@ -17006,7 +17076,8 @@ null
 "broll": [],
 "name": "KI2 chapter 2",
 "comp": "KI2",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI2_03",
@@ -17105,7 +17176,8 @@ null
 "broll": [],
 "name": "KI2 chapter 3",
 "comp": "KI2",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI2_04",
@@ -17220,7 +17292,8 @@ null
 "broll": [],
 "name": "KI2 chapter 4",
 "comp": "KI2",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI2_05",
@@ -17337,7 +17410,8 @@ null
 "broll": [],
 "name": "KI2 chapter 5",
 "comp": "KI2",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI3_01",
@@ -17448,7 +17522,8 @@ null
 "broll": [],
 "name": "KI3 chapter 1",
 "comp": "KI3",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI3_02",
@@ -17553,7 +17628,8 @@ null
 "broll": [],
 "name": "KI3 chapter 2",
 "comp": "KI3",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI3_03",
@@ -17688,7 +17764,8 @@ null
 "broll": [],
 "name": "KI3 chapter 3",
 "comp": "KI3",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI3_04",
@@ -17817,7 +17894,8 @@ null
 "broll": [],
 "name": "KI3 chapter 4",
 "comp": "KI3",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI3_05",
@@ -17940,7 +18018,8 @@ null
 "broll": [],
 "name": "KI3 chapter 5",
 "comp": "KI3",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KI4_01",
@@ -18081,7 +18160,8 @@ null
 "broll": [],
 "name": "KI4 chapter 1",
 "comp": "KI4",
-"chapter": 1
+"chapter": 1,
+"skip": true
 },
 {
 "id": "KI4_02",
@@ -18204,7 +18284,8 @@ null
 "broll": [],
 "name": "KI4 chapter 2",
 "comp": "KI4",
-"chapter": 2
+"chapter": 2,
+"skip": true
 },
 {
 "id": "KI4_03",
@@ -18363,7 +18444,8 @@ null
 "broll": [],
 "name": "KI4 chapter 3",
 "comp": "KI4",
-"chapter": 3
+"chapter": 3,
+"skip": true
 },
 {
 "id": "KI4_04",
@@ -18492,7 +18574,8 @@ null
 "broll": [],
 "name": "KI4 chapter 4",
 "comp": "KI4",
-"chapter": 4
+"chapter": 4,
+"skip": true
 },
 {
 "id": "KI4_05",
@@ -18639,7 +18722,8 @@ null
 "broll": [],
 "name": "KI4 chapter 5",
 "comp": "KI4",
-"chapter": 5
+"chapter": 5,
+"skip": true
 },
 {
 "id": "KM2_01",
@@ -18931,7 +19015,8 @@ null
 "name": "KM2 chapter 1",
 "comp": "KM2",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_02",
@@ -19193,7 +19278,8 @@ null
 "name": "KM2 chapter 2",
 "comp": "KM2",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_03",
@@ -19495,7 +19581,8 @@ null
 "name": "KM2 chapter 3",
 "comp": "KM2",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_04",
@@ -19745,7 +19832,8 @@ null
 "name": "KM2 chapter 4",
 "comp": "KM2",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM2_05",
@@ -20019,7 +20107,8 @@ null
 "name": "KM2 chapter 5",
 "comp": "KM2",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_01",
@@ -20255,7 +20344,8 @@ null
 "name": "KM3 chapter 1",
 "comp": "KM3",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_02",
@@ -20463,7 +20553,8 @@ null
 "name": "KM3 chapter 2",
 "comp": "KM3",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_03",
@@ -20711,7 +20802,8 @@ null
 "name": "KM3 chapter 3",
 "comp": "KM3",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_04",
@@ -20925,7 +21017,8 @@ null
 "name": "KM3 chapter 4",
 "comp": "KM3",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM3_05",
@@ -21223,7 +21316,8 @@ null
 "name": "KM3 chapter 5",
 "comp": "KM3",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_01",
@@ -21521,7 +21615,8 @@ null
 "name": "KM4 chapter 1",
 "comp": "KM4",
 "chapter": 1,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_02",
@@ -21801,7 +21896,8 @@ null
 "name": "KM4 chapter 2",
 "comp": "KM4",
 "chapter": 2,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_03",
@@ -22057,7 +22153,8 @@ null
 "name": "KM4 chapter 3",
 "comp": "KM4",
 "chapter": 3,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_04",
@@ -22307,7 +22404,8 @@ null
 "name": "KM4 chapter 4",
 "comp": "KM4",
 "chapter": 4,
-"stars": false
+"stars": false,
+"skip": true
 },
 {
 "id": "KM4_05",
@@ -22569,6 +22667,7 @@ null
 "name": "KM4 chapter 5",
 "comp": "KM4",
 "chapter": 5,
-"stars": false
+"stars": false,
+"skip": true
 }
 ]
