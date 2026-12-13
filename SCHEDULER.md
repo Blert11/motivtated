@@ -157,3 +157,10 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - Not on TikTok, Instagram, Facebook or Buffer. The long 16:9 videos are uploaded by Blert.
 - 2026-11-29 (authorized by Blert): @motivtated TikTok stopped on every lane (main lane `stopped_platforms`, lane 6 `stopped_platforms.motivtated`). Instagram, Facebook and YouTube keep going.
 - 2026-12-07 (authorized by Blert): TikTok, Instagram and Facebook stopped for both pages. The main lane, lane 4 and lane 6 are disabled; queued Buffer posts on those channels removed. YouTube (lane 5, Zernio) keeps going.
+
+## Lane 7: Albanian clips (2026-12-13, Claude, authorized by Blert)
+- Both pages were renamed: the imanivated channels now carry AI Muslimani (@aimuslimani), the motivtated channels AI Motivuesi (@aimotivuesi).
+- Clips from `Video Shqip\<page>\Klipe`, posts 9 onward (AI Muslimani 09-32 as SI0009-SI0032, AI Motivuesi 09-24 as SM0009-SM0024), five a day per page at 10:00, 12:30, 15:00, 18:00, 21:00 Europe/Budapest from Dec 13, on TikTok, Instagram and Facebook. The 16:9 compilations are not posted.
+- `publisher/lane7.py` (same engine and safety rules as lane 6), workflow `lane7-publisher.yml` (hourly at minute 41; push to `lane7-kick` runs it now), plan `lane7-schedule.json`, ledgers `lane7-<page>-state.json`, packages in the `albanian-inputs` release (uploaded from branch `claude-bundles-albanian`), media release `lane7-media`.
+- AI Motivuesi uses the first Buffer account (BUFFER_API_KEY), AI Muslimani the fourth (BUFFER_API_KEY_4). Captions: the clip title, one hashtag (#aimuslimani / #aimotivuesi) and one emoji.
+- Pause: set `enabled` to false in `lane7-schedule.json`.

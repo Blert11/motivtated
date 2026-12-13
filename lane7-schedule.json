@@ -1,0 +1,569 @@
+{
+ "version": 1,
+ "enabled": true,
+ "timezone": "Europe/Budapest",
+ "authorized_on": "2026-12-13",
+ "note": "Blert 2026-12-13: Albanian clips from Video Shqip, posts 9 onward, 5 a day per page on TikTok, Instagram and Facebook. AI Muslimani on the imanivated channels (fourth Buffer account), AI Motivuesi on the motivtated channels (first Buffer account). Compilations (16:9) are not posted.",
+ "rows": [
+  {
+   "key": "imanivated:SI0009",
+   "page": "imanivated",
+   "clip_id": "SI0009",
+   "asset_name": "SI0009.zip",
+   "bundle_sha256": "06934bebe14776c45ee60dfb2f6c8e1e3a634318b8427ac060a2c610e3ba1406",
+   "due_at": "2026-12-13T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mirënjohja të bën të lumtur"
+  },
+  {
+   "key": "imanivated:SI0010",
+   "page": "imanivated",
+   "clip_id": "SI0010",
+   "asset_name": "SI0010.zip",
+   "bundle_sha256": "32d593b6b530b62a4aa3b3e835d7495d98e7cf4a5eaef17067f90ba747e163d4",
+   "due_at": "2026-12-13T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Kjo dunja të thyen zemrën"
+  },
+  {
+   "key": "imanivated:SI0011",
+   "page": "imanivated",
+   "clip_id": "SI0011",
+   "asset_name": "SI0011.zip",
+   "bundle_sha256": "6ef437a3bcc9d4cf6e215886845bdd55e9410f6bb012d78dbc6357efd6654cc2",
+   "due_at": "2026-12-13T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mos e diagnostikoni veten"
+  },
+  {
+   "key": "imanivated:SI0012",
+   "page": "imanivated",
+   "clip_id": "SI0012",
+   "asset_name": "SI0012.zip",
+   "bundle_sha256": "b2249d7b48c8ad0cfac4a15ec2514817a905d66dfa8e2d0f9fbbc5ecf5f9a576",
+   "due_at": "2026-12-13T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Je multi-trilioner"
+  },
+  {
+   "key": "imanivated:SI0013",
+   "page": "imanivated",
+   "clip_id": "SI0013",
+   "asset_name": "SI0013.zip",
+   "bundle_sha256": "f9576ef5d4b68fe781bffacd2cd6a9d73bf7d85b213786b7d787de12d060d887",
+   "due_at": "2026-12-13T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Musliman vetëm para njerëzve"
+  },
+  {
+   "key": "imanivated:SI0014",
+   "page": "imanivated",
+   "clip_id": "SI0014",
+   "asset_name": "SI0014.zip",
+   "bundle_sha256": "ededef23ef39f501b5a2019e5d4bf0f0e96b8b1f39c5d1ebfc08ce1de579c412",
+   "due_at": "2026-12-14T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Allahu nuk të lë"
+  },
+  {
+   "key": "imanivated:SI0015",
+   "page": "imanivated",
+   "clip_id": "SI0015",
+   "asset_name": "SI0015.zip",
+   "bundle_sha256": "2dc7eaae2f327e5b877398f73839d9b5a3f0b7abc70c324458dcf7fdf2363c19",
+   "due_at": "2026-12-14T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Bëje këtë çdo mëngjes"
+  },
+  {
+   "key": "imanivated:SI0016",
+   "page": "imanivated",
+   "clip_id": "SI0016",
+   "asset_name": "SI0016.zip",
+   "bundle_sha256": "051c78eb27c22936e27a33c4f8b4e0f2101243593d1a9d45f3e29dec3b19da18",
+   "due_at": "2026-12-14T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mos i ndërpre lidhjet me prindërit"
+  },
+  {
+   "key": "imanivated:SI0017",
+   "page": "imanivated",
+   "clip_id": "SI0017",
+   "asset_name": "SI0017.zip",
+   "bundle_sha256": "2bd1b4ecac8f20ec82eacdde949f1351a3c2588051d320f8daaf94fe732b2df4",
+   "due_at": "2026-12-14T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mundi ankthin duke bërë të kundërtën"
+  },
+  {
+   "key": "imanivated:SI0018",
+   "page": "imanivated",
+   "clip_id": "SI0018",
+   "asset_name": "SI0018.zip",
+   "bundle_sha256": "0e9a7d9f977a94d22fae3a68a5f014b156e6615e5ca0a9c44fcd32cfd5541673",
+   "due_at": "2026-12-14T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mos prit ta humbasësh"
+  },
+  {
+   "key": "imanivated:SI0019",
+   "page": "imanivated",
+   "clip_id": "SI0019",
+   "asset_name": "SI0019.zip",
+   "bundle_sha256": "34915154b194ea2bcd726033e9c28e9bc7d9f1b93da3a42c9830b0c1fa7a71fe",
+   "due_at": "2026-12-15T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Droga që të çon në Xhenet"
+  },
+  {
+   "key": "imanivated:SI0020",
+   "page": "imanivated",
+   "clip_id": "SI0020",
+   "asset_name": "SI0020.zip",
+   "bundle_sha256": "ca92ae5c3b854f2174dc3db9703e2b9fa9bf2a68e16a313972a2530c88bd293c",
+   "due_at": "2026-12-15T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "99 për qind e frikërave nuk ndodhin"
+  },
+  {
+   "key": "imanivated:SI0021",
+   "page": "imanivated",
+   "clip_id": "SI0021",
+   "asset_name": "SI0021.zip",
+   "bundle_sha256": "826a44d58e08e25721f14b3629b71f7ecbe9770dd0cf11200fb7607aa0a1343c",
+   "due_at": "2026-12-15T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Kush është burri i vërtetë"
+  },
+  {
+   "key": "imanivated:SI0022",
+   "page": "imanivated",
+   "clip_id": "SI0022",
+   "asset_name": "SI0022.zip",
+   "bundle_sha256": "6a36042f676c365f017a2d6f6b32e04a3972c5b0d00296852d1f9e5526e64768",
+   "due_at": "2026-12-15T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Problemi jam unë"
+  },
+  {
+   "key": "imanivated:SI0023",
+   "page": "imanivated",
+   "clip_id": "SI0023",
+   "asset_name": "SI0023.zip",
+   "bundle_sha256": "0e468c4aa0a470963f174f47e38f9d6e6ad157c54f62778e4e94b7848472055a",
+   "due_at": "2026-12-15T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Ankesën ia drejtoj vetëm Allahut"
+  },
+  {
+   "key": "imanivated:SI0024",
+   "page": "imanivated",
+   "clip_id": "SI0024",
+   "asset_name": "SI0024.zip",
+   "bundle_sha256": "49a56c09cdf678bc0757bd66b3ddbb085cf63912bf81d6933f1ef9579ded3a8b",
+   "due_at": "2026-12-16T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Nëna ime vdiq në Mekë"
+  },
+  {
+   "key": "imanivated:SI0025",
+   "page": "imanivated",
+   "clip_id": "SI0025",
+   "asset_name": "SI0025.zip",
+   "bundle_sha256": "182fdc5a31d47549c787bd969c38da763cdd7072020e5bc0b4263fb0cd48ef03",
+   "due_at": "2026-12-16T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Pejgamberi jetoi vetëm 6 vjet me nënën"
+  },
+  {
+   "key": "imanivated:SI0026",
+   "page": "imanivated",
+   "clip_id": "SI0026",
+   "asset_name": "SI0026.zip",
+   "bundle_sha256": "574c124e2312a18b60ccd5e2fea5f0e15980cc342a8ccd9cbb57889cb19056c1",
+   "due_at": "2026-12-16T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Dija pa ahlak nuk vlen asgjë"
+  },
+  {
+   "key": "imanivated:SI0027",
+   "page": "imanivated",
+   "clip_id": "SI0027",
+   "asset_name": "SI0027.zip",
+   "bundle_sha256": "d632c0120b164d91ec3d132d472eba754017813a884355b8a20ab30674ea27ea",
+   "due_at": "2026-12-16T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Lërini të rinjtë në xhami"
+  },
+  {
+   "key": "imanivated:SI0028",
+   "page": "imanivated",
+   "clip_id": "SI0028",
+   "asset_name": "SI0028.zip",
+   "bundle_sha256": "9c3543fb03502eb488831223f592f12bb6a3b1844efdd76bb60d645594377a8a",
+   "due_at": "2026-12-16T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Ti mund të jesh Selahudini i radhës"
+  },
+  {
+   "key": "imanivated:SI0029",
+   "page": "imanivated",
+   "clip_id": "SI0029",
+   "asset_name": "SI0029.zip",
+   "bundle_sha256": "80671f16233ef5095d6f380174c5de75abbb5a6d1f4f1f740bb9767ffe4cf9b8",
+   "due_at": "2026-12-17T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Allahu ta dëgjon lotin"
+  },
+  {
+   "key": "imanivated:SI0030",
+   "page": "imanivated",
+   "clip_id": "SI0030",
+   "asset_name": "SI0030.zip",
+   "bundle_sha256": "b341592274aa0b3f3630d1392bdad1d3337a58204e7c096760e9c24f73076d26",
+   "due_at": "2026-12-17T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Tehexhudi është arma ime"
+  },
+  {
+   "key": "imanivated:SI0031",
+   "page": "imanivated",
+   "clip_id": "SI0031",
+   "asset_name": "SI0031.zip",
+   "bundle_sha256": "fb876765a20f5ae0b9ab4a391ccca1a4e8e3fdc8a549c758f49d4d70327da1db",
+   "due_at": "2026-12-17T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Ata kishin burra si unë"
+  },
+  {
+   "key": "imanivated:SI0032",
+   "page": "imanivated",
+   "clip_id": "SI0032",
+   "asset_name": "SI0032.zip",
+   "bundle_sha256": "c2cdb56a295db23508348631e06d79efbe9f3e326fa23733e5046c883668b02d",
+   "due_at": "2026-12-17T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mos ia hap zemrën askujt"
+  },
+  {
+   "key": "motivtated:SM0009",
+   "page": "motivtated",
+   "clip_id": "SM0009",
+   "asset_name": "SM0009.zip",
+   "bundle_sha256": "9caee6f59d8ef6dfaad01d94b5576ee97bd0c62af9d6114dca06250c21960f09",
+   "due_at": "2026-12-13T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Plani është më i madh se egoja"
+  },
+  {
+   "key": "motivtated:SM0010",
+   "page": "motivtated",
+   "clip_id": "SM0010",
+   "asset_name": "SM0010.zip",
+   "bundle_sha256": "2dd122fcf6fd75700598705c4b686e2fe20bb804d948d1ec1ff64825d277770e",
+   "due_at": "2026-12-13T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Askush s'do ta bëjë për ty"
+  },
+  {
+   "key": "motivtated:SM0011",
+   "page": "motivtated",
+   "clip_id": "SM0011",
+   "asset_name": "SM0011.zip",
+   "bundle_sha256": "c8006a676ba3f246d15e28414b9929f1e99b864423cef5584c14888b53396bb1",
+   "due_at": "2026-12-13T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Gjithçka është faji im"
+  },
+  {
+   "key": "motivtated:SM0012",
+   "page": "motivtated",
+   "clip_id": "SM0012",
+   "asset_name": "SM0012.zip",
+   "bundle_sha256": "a2f4c347720073a3475c6f598055d118a98df00b7a6a6d0c566f1e5266e52607",
+   "due_at": "2026-12-13T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mërzia të paralizon"
+  },
+  {
+   "key": "motivtated:SM0013",
+   "page": "motivtated",
+   "clip_id": "SM0013",
+   "asset_name": "SM0013.zip",
+   "bundle_sha256": "9fce2e8c63b674d1ac8f8e9fbc3f2c5f69f83c5739ccb2a617326b90a4f36a09",
+   "due_at": "2026-12-13T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Nuk ndiej mëshirë për veten"
+  },
+  {
+   "key": "motivtated:SM0014",
+   "page": "motivtated",
+   "clip_id": "SM0014",
+   "asset_name": "SM0014.zip",
+   "bundle_sha256": "56f698455c9b2003d9c5990aa027e49177151924866d5f2197516658a3563567",
+   "due_at": "2026-12-14T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "S'jam bërë për jetë normale"
+  },
+  {
+   "key": "motivtated:SM0015",
+   "page": "motivtated",
+   "clip_id": "SM0015",
+   "asset_name": "SM0015.zip",
+   "bundle_sha256": "5b8ac346e44f96025faacfcf55f7f0f937f8ebaae78de1e2c9cc589babe84c6e",
+   "due_at": "2026-12-14T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Gjithçka është e përkohshme"
+  },
+  {
+   "key": "motivtated:SM0016",
+   "page": "motivtated",
+   "clip_id": "SM0016",
+   "asset_name": "SM0016.zip",
+   "bundle_sha256": "c5f3727f119e3029b7979ba5075a92a8887240f218fcaaee763cdbf074ddfadc",
+   "due_at": "2026-12-14T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Kurrë s'je i lodhur kur fiton"
+  },
+  {
+   "key": "motivtated:SM0017",
+   "page": "motivtated",
+   "clip_id": "SM0017",
+   "asset_name": "SM0017.zip",
+   "bundle_sha256": "0846c64c9ee4fc31ffc1dff559bcdd9bf4b83bb4294dbab3761aa4791ba72e28",
+   "due_at": "2026-12-14T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Jam droni mbi detin me stuhi"
+  },
+  {
+   "key": "motivtated:SM0018",
+   "page": "motivtated",
+   "clip_id": "SM0018",
+   "asset_name": "SM0018.zip",
+   "bundle_sha256": "a3a848d77bfefa7a66629db16b3580b4740e7091f5b667f3b5055f28efbd25dc",
+   "due_at": "2026-12-14T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Beso që mund të arrish gjithçka"
+  },
+  {
+   "key": "motivtated:SM0019",
+   "page": "motivtated",
+   "clip_id": "SM0019",
+   "asset_name": "SM0019.zip",
+   "bundle_sha256": "30edcba5d91e6dcd3085f480d63c538f11bdb6d0c22f4ab2878e74a6e7d16f29",
+   "due_at": "2026-12-15T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Dhimbja tregon rrugën e duhur"
+  },
+  {
+   "key": "motivtated:SM0020",
+   "page": "motivtated",
+   "clip_id": "SM0020",
+   "asset_name": "SM0020.zip",
+   "bundle_sha256": "22cdac9afbae376e39d12fae208db65931efce8217d62b33190a13e087063079",
+   "due_at": "2026-12-15T12:30:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Burri i vërtetë kontrollon emocionet"
+  },
+  {
+   "key": "motivtated:SM0021",
+   "page": "motivtated",
+   "clip_id": "SM0021",
+   "asset_name": "SM0021.zip",
+   "bundle_sha256": "51d864b0315d31bc50784fea2114c28460fbc6ced574faa9fbfea95fbb1593ce",
+   "due_at": "2026-12-15T15:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Nëse lufta është përgjithmonë, mëso të luftosh"
+  },
+  {
+   "key": "motivtated:SM0022",
+   "page": "motivtated",
+   "clip_id": "SM0022",
+   "asset_name": "SM0022.zip",
+   "bundle_sha256": "9044e014eebb2865cc4fd3bec6c79f303d0c2a80624a0f6a1842b7e8dfaab27a",
+   "due_at": "2026-12-15T18:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Mësohu me dhimbjen"
+  },
+  {
+   "key": "motivtated:SM0023",
+   "page": "motivtated",
+   "clip_id": "SM0023",
+   "asset_name": "SM0023.zip",
+   "bundle_sha256": "87922b2b15544ed13d63fd0c8d83ec7e3fa56469352be90f41f8b448be014ade",
+   "due_at": "2026-12-15T21:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Burrat e mëdhenj janë bërë nga dhimbja"
+  },
+  {
+   "key": "motivtated:SM0024",
+   "page": "motivtated",
+   "clip_id": "SM0024",
+   "asset_name": "SM0024.zip",
+   "bundle_sha256": "2e8ae7d5b38e3fde8271ffdfa41d9063f8b3f646337a75049f9ea2df2c641bae",
+   "due_at": "2026-12-16T10:00:00+01:00",
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "facebook"
+   ],
+   "title": "Respekt për atë që të mundi"
+  }
+ ]
+}
