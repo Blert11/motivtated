@@ -25,11 +25,20 @@ def ts(t):
 STY = {
     # caption looks taken from the @muslimani.ideal references: geometric sans (Poppins), max 2 lines, centred.
     #          measure font file          em  case
+    'ig':      ('SQ Inter Bold',     'SQInterBold.ttf',        44, 'norm',  None, None, 0),   # Instagram-style: small text, own box per line
     'box':     ('Poppins SemiBold',  'Poppins-SemiBold.ttf',   68, 'norm',  None, None, 0),   # red box slides word to word
     'twotone': ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # line 1 medium, line 2 bold, red keyword
     'glitch':  ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # RGB split that settles, gold/red keyword
     'punch':   ('Montserrat Black',  'Montserrat-Black.ttf',   66, 'upper', None, None, 0),   # heavy caps, red keyword; short lines go big & red
 }
+IGC = 0
+IG_SCHEMES = [   # (line-1 text, line-2 text, box)  ASS BGR colours; boxes ~88% opaque
+    ('&H2AE0F5&', '&HFFFFFF&', '&H1E000000&'),   # yellow + white on black (the reference)
+    ('&HFFFFFF&', '&HFFFFFF&', '&H1E000000&'),   # white on black
+    ('&H111111&', '&H111111&', '&H10F4F4F4&'),   # black on white
+    ('&HC8F0A0&', '&HFFFFFF&', '&H1E2A2A12&'),   # mint + white on deep teal
+    ('&H111111&', '&H111111&', '&H1028D2F5&'),   # black on yellow
+]
 RED, GOLD, BOXC = '&H3B3BE8&', '&H4EC1F2&', '&H2E55F2&'
 SMALL = set('e i a në të në me për nga që se si do ka ky kjo ai ajo ti ne ju ata unë u po jo mos as ose por edhe dhe tek te deri pa mbi nën prej the of'.split())
 
@@ -126,7 +135,17 @@ def build_ass(units, style, path):
         for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
             fs = ass_size(sz, style)
             lh = sz * (0.98 if case == 'upper' else 1.08)     # tight line spacing
+            if style == 'ig': lh = fs + 2 * 10 + 2               # boxes sit just apart
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
+            if style == 'ig':             # small text, each line on its own box; the whole phrase fades in together
+                c1, c2, bx = IG_SCHEMES[IGC % len(IG_SCHEMES)]
+                if cuts:
+                    body = '{\\c' + c1 + '}' + ' '.join(ws[:cuts[0] + 1]) + '\\N{\\c' + c2 + '}' + ' '.join(ws[cuts[0] + 1:])
+                else:
+                    body = '{\\c' + c1 + '}' + ' '.join(ws)
+                intro = f'\\pos({x},{y})\\3c&H{bx[4:]}\\3a{bx[:4]}&\\fad(150,110)\\fscx103\\fscy103\\t(0,200,\\fscx100\\fscy100)'
+                ev.append((lh, t0, t1, 1, 'IG', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
+                continue
             if style == 'box':            # whole caption fades/scales in together, no per-word lighting
                 intro = f'\\pos({x},{y})\\fad(160,120)\\fscx106\\fscy106\\blur4\\t(0,240,\\fscx100\\fscy100\\blur0.8)'
                 ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(join(ws, cuts), font, fs)))
@@ -169,6 +188,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,{font},{ass_size(size, style)},&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,0,0,1,1.4,2,5,0,0,0,1
+Style: IG,{font},{ass_size(size, style)},&H00FFFFFF,&H00FFFFFF,&H1E000000,&HFF000000,0,0,0,0,100,100,0,0,3,10,0,5,0,0,0,1
 Style: Box,{font},{ass_size(size, style)},&HFF000000,&HFF000000,{BOXC},&HFF000000,0,0,0,0,100,100,0,0,3,9,0,5,0,0,0,1
 Style: Handle,Montserrat SemiBold,{HANDLE_SZ},&H38FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,0,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
 Style: Tag,Poppins SemiBold,44,&H00B8E4F5&,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,0,1,6,0,0,0,1
@@ -224,7 +244,8 @@ def watermark(c, lw, ly, dur):
 def layout(frame):
     """(window w, h, y-center, rounded radius)"""
     return {'full': (W, H, H // 2, 0), 'round': (1000, 1300, 860, 46), 'glow': (1000, 1300, 860, 40), 'r34': (1080, 1440, H // 2, 0),
-            'sq': (1080, 1080, 820, 0), 'band': (1080, 760, 820, 0), 'land': (1920, 1080, 540, 0), 'landv': (608, 1080, 540, 0)}[frame]
+            'sq': (1080, 1080, 820, 0), 'band': (1080, 760, 820, 0), 'land': (1920, 1080, 540, 0), 'landv': (608, 1080, 540, 0),
+            'p34': (W, H, H // 2, 0), 'p11': (W, H, H // 2, 0)}[frame]
 
 def round_mask(w, h, r):
     m = np.ones((h, w), np.float32)
@@ -278,6 +299,7 @@ GRADES = {
     'dusk':  "eq=contrast=1.11:saturation=1.12:brightness=-0.02,colorbalance=rs=0.03:bs=0.09:bm=0.03:rh=0.07:gh=0.01:bh=-0.04,vignette=PI/5",
     'rich':  "eq=contrast=1.15:saturation=1.28:brightness=-0.01:gamma=0.97,colorbalance=rm=0.03:bm=-0.02,vignette=PI/6",
 }
+DARKEN = "eq=brightness=-0.05:gamma=0.92,vignette=PI/4.2,"   # a bit darker so the captions read clearly
 CLARITY = "unsharp=7:7:0.9:5:5:0.0,hqdn3d=1.2:1.2:3:3"
 
 MINTERP = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
@@ -285,7 +307,7 @@ MINTERP = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
 def reader(path, t, d, grade, w=1280, h=720, interp=False):
     # interp: true 60 fps by motion interpolation (no doubled frames -> no judder)
     mot = f"{MINTERP}," if interp else ""
-    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{mot}{CLARITY},{GRADES[grade]},fps={FPS}"
+    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{mot}{CLARITY},{GRADES[grade]},{DARKEN}fps={FPS}"
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 
@@ -314,7 +336,7 @@ def head_track(path, dur, crop_box):
     """face centre per 1/4 s, heavily smoothed -> steady head lock"""
     casc = cv2.CascadeClassifier('haar/haarcascade_frontalface_default.xml')
     prof = cv2.CascadeClassifier('haar/haarcascade_profileface.xml')
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'fps=4,scale=640:360', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], stdout=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'fps=8,scale=640:360', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], stdout=subprocess.PIPE)
     xs, ys = [], []; lx, ly = 640, 300
     while True:
         b = p.stdout.read(640 * 360)
@@ -332,9 +354,9 @@ def head_track(path, dur, crop_box):
     def med(a, k=5):
         if len(a) <= k: return a
         p = np.pad(a, k // 2, mode='edge'); return np.array([np.median(p[i:i + k]) for i in range(len(a))])
-    xs, ys = med(xs), med(ys)
-    k = 13
-    for _ in range(2):
+    xs, ys = med(xs, 7), med(ys, 7)
+    k = 7
+    for _ in range(1):
         if len(xs) > k:
             ker = np.ones(k) / k
             xs = np.convolve(np.pad(xs, k // 2, mode='edge'), ker, 'valid'); ys = np.convolve(np.pad(ys, k // 2, mode='edge'), ker, 'valid')
@@ -376,14 +398,16 @@ def make_audio(c, path):
 def render(c):
     global W, H, CAP_Y
     land = c.get('frame') in ('land', 'landv')
-    W, H = (1920, 1080) if land else (1080, 1920)
+    W, H = (1920, 1080) if land else {'p34': (1080, 1440), 'p11': (1080, 1080)}.get(c.get('frame'), (1080, 1920))
     CAP_Y = H // 2
+    global IGC
+    IGC = c.get('igc', 0)
     cid = c['id']; os.makedirs(OUT, exist_ok=True)
     dur = c['dur']; N = int(round(dur * FPS))
     xexpr = "(W-w)/2"
     HANDLE_EVENTS.clear()
     if c.get('logo'):
-        ly = int(H * (0.9 if land else 0.865)); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
+        ly = int(H * (0.9 if land else {'p34': 0.88, 'p11': 0.89}.get(c.get('frame'), 0.865))); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
         lim = cv2.imread(f"logos/{c['logo']}", cv2.IMREAD_UNCHANGED)
         lw = int(round(lim.shape[1] * lh / lim.shape[0]))
         xexpr = watermark(c, lw, ly, dur)
@@ -449,7 +473,7 @@ def render(c):
         else:
             if cur_br: cur_br.close(); cur_br = None; cur_key = None
             img = frame_src
-            q = np.arange(len(tx)) / 4.0 + 0.125      # sample centres (4 Hz)
+            q = np.arange(len(tx)) / 8.0 + 0.0625     # sample centres (8 Hz)
             fx, fy = float(np.interp(T, q, tx)), float(np.interp(T, q, ty))   # sub-pixel, per frame: no stair-step jumps
             # head locked at ~36% from the top of the window, inside the source's clean area
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
@@ -462,20 +486,20 @@ def render(c):
             M = np.array([[s, 0, -(cx - cw / 2) * s], [0, s, -(cy - ch / 2) * s]], np.float32)
             content = cv2.warpAffine(img, M, (fw, fh), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         # whip blur around cuts
-        for ct in cuts:
+        for ct in (cuts if c.get('whip') else []):
             d = T - ct
             if abs(d) < 0.12:
                 st = 1 - abs(d) / 0.12; k = int(3 + st * 70) | 1
                 content = cv2.blur(content, (k, 1)); content = np.roll(content, int((1 if d < 0 else -1) * st * fw * 0.12), axis=1)
         # opening: blurred zoom-out
-        if T < 0.55:
+        if T < 0.55 and c.get('intro_zoom'):
             e = 1 - (1 - T / 0.55) ** 3; sc = 1.22 - 0.22 * e
             content = cv2.warpAffine(content, cv2.getRotationMatrix2D((fw / 2, fh / 2), 0, sc), (fw, fh), borderMode=cv2.BORDER_REFLECT)
             if (1 - e) * 10 > 0.5: content = cv2.GaussianBlur(content, (0, 0), (1 - e) * 10)
         if stars is not None:
             env = min(1, T / 1.0, (dur - T) / 1.0) * 0.7
             draw_stars(content, stars, T, env, 0)
-        if c['frame'] in ('full', 'land'):
+        if c['frame'] in ('full', 'land', 'p34', 'p11'):
             canvas = content
         else:
             if bg_cache is None or i % 2 == 0:
