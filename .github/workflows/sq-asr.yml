@@ -12,19 +12,21 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        s: [men]
+        s: [fall, disp, nobody, stress, khabib, take, hidayah, alb, sunnah, musa, over, love]
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /asr.py
-            /in/*.raw
+            /in/opus/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep 20; done
+      - run: ffmpeg -nostdin -loglevel error -i in/opus/${{ matrix.s }}.opus -ac 1 -ar 16000 -f s16le in/${{ matrix.s }}.raw
       - run: pip install faster-whisper
-      - run: python asr.py ${{ matrix.s }} en
+      - run: python asr.py ${{ matrix.s }} ${{ matrix.s == 'alb' && 'sq' || 'en' }}
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |

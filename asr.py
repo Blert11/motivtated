@@ -7,3 +7,4 @@ segs, info = m.transcribe(a, word_timestamps=True, vad_filter=True, beam_size=5,
 out = [{'s': g.start, 'e': g.end, 't': g.text.strip(), 'w': [[w.start, w.end, w.word.strip()] for w in g.words]} for g in segs]
 json.dump({'lang': info.language, 'prob': info.language_probability, 'segs': out}, open(f'{s}.json', 'w'))
 print(s, info.language, len(out))
+# batch 2026-12-15
