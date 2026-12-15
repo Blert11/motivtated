@@ -464,7 +464,7 @@ def render(c):
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '14M', '-bufsize', '28M', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
                             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{dur:.3f}', outp], stdin=subprocess.PIPE)
     main = None; tx = ty = None
-    if page == 'islam':
+    if page == 'islam' and not c['src'].endswith('.m4a'):     # Islamic clips without speaker video run on calm b-roll
         main = Stream(f"in/{c['src']}", 0, dur, c['grade'], interp=True)
         tx, ty = head_track(f"in/{c['src']}", dur, None)
     cur_br = None; cur_key = None
