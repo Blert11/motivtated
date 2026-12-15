@@ -307,7 +307,9 @@ MINTERP = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
 def reader(path, t, d, grade, w=1280, h=720, interp=False):
     # interp: true 60 fps by motion interpolation (no doubled frames -> no judder)
     mot = f"{MINTERP}," if interp else ""
-    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{mot}{CLARITY},{GRADES[grade]},{DARKEN}fps={FPS}"
+    dk = "eq=brightness=0.05:gamma=1.12," if grade == 'lift' else DARKEN
+    g = GRADES['warm'] if grade == 'lift' else GRADES[grade]
+    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{mot}{CLARITY},{g},{dk}fps={FPS}"
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 

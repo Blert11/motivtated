@@ -86,8 +86,8 @@
 "tag": "Musai kërkoi shi",
 "leaks": false,
 "igc": 0,
-"frame": "full",
-"grade": "teal",
+"frame": "p34",
+"grade": "lift",
 "music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
 "music_t": 15,
 "stars": false,
@@ -119,6 +119,7 @@
 876.4
 ]
 ],
+"bgrade": "teal",
 "name": "33. Musai kërkoi shi"
 },
 {
@@ -241,7 +242,8 @@
 663.1
 ]
 ],
-"name": "34. Hidhe në det dhe mos ki frikë"
+"name": "34. Hidhe në det dhe mos ki frikë",
+"skip": true
 },
 {
 "id": "L1",
@@ -363,7 +365,8 @@
 969.9
 ]
 ],
-"name": "35. Të gjitha i bëra sepse të dua"
+"name": "35. Të gjitha i bëra sepse të dua",
+"skip": true
 },
 {
 "id": "SU1",
@@ -475,7 +478,8 @@
 711.5
 ]
 ],
-"name": "36. Edhe përtacia është epsh"
+"name": "36. Edhe përtacia është epsh",
+"skip": true
 },
 {
 "id": "H1",
@@ -723,7 +727,8 @@
 680.9
 ]
 ],
-"name": "37. Kur ndihesh i humbur"
+"name": "37. Kur ndihesh i humbur",
+"skip": true
 },
 {
 "id": "U2",
@@ -806,8 +811,8 @@
 "tag": "Një mëkatar mes tyre",
 "leaks": false,
 "igc": 0,
-"frame": "full",
-"grade": "dusk",
+"frame": "p11",
+"grade": "lift",
 "music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
 "music_t": 6,
 "stars": false,
@@ -839,6 +844,7 @@
 916.7
 ]
 ],
+"bgrade": "dusk",
 "name": "38. Një mëkatar mes tyre"
 },
 {
@@ -979,7 +985,8 @@
 421.4
 ]
 ],
-"name": "39. E kemi humbur besimin te Allahu"
+"name": "39. E kemi humbur besimin te Allahu",
+"skip": true
 },
 {
 "id": "L2",
@@ -1107,7 +1114,8 @@
 1001.1
 ]
 ],
-"name": "40. Kur dashuria për Allahun dobësohet"
+"name": "40. Kur dashuria për Allahun dobësohet",
+"skip": true
 },
 {
 "id": "SU2",
@@ -1233,7 +1241,8 @@
 104.8
 ]
 ],
-"name": "41. Si do të përgjigjem për kohën time"
+"name": "41. Si do të përgjigjem për kohën time",
+"skip": true
 },
 {
 "id": "H2",
@@ -1487,7 +1496,8 @@
 1031.1
 ]
 ],
-"name": "42. Allahu na dha një hartë"
+"name": "42. Allahu na dha një hartë",
+"skip": true
 },
 {
 "id": "U3",
@@ -1570,8 +1580,8 @@
 "tag": "Luksi i fshehjes së mëkateve",
 "leaks": false,
 "igc": 0,
-"frame": "full",
-"grade": "teal",
+"frame": "p34",
+"grade": "lift",
 "music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
 "music_t": 15,
 "stars": false,
@@ -1597,6 +1607,7 @@
 52.7
 ]
 ],
+"bgrade": "teal",
 "name": "43. Luksi i fshehjes së mëkateve"
 },
 {
@@ -1725,7 +1736,8 @@
 710.6
 ]
 ],
-"name": "44. Nuk i besojmë sepse s'e njohim"
+"name": "44. Nuk i besojmë sepse s'e njohim",
+"skip": true
 },
 {
 "id": "L3",
@@ -1859,7 +1871,8 @@
 604.6
 ]
 ],
-"name": "45. Çdo pjesë e trupit është dhuratë"
+"name": "45. Çdo pjesë e trupit është dhuratë",
+"skip": true
 },
 {
 "id": "SU3",
@@ -1999,7 +2012,8 @@
 683.7
 ]
 ],
-"name": "46. Shtyp snooze dhe e humb sabahun"
+"name": "46. Shtyp snooze dhe e humb sabahun",
+"skip": true
 },
 {
 "id": "H3",
@@ -2265,7 +2279,8 @@
 127.3
 ]
 ],
-"name": "47. Vëllai që më pagoi darkën"
+"name": "47. Vëllai që më pagoi darkën",
+"skip": true
 },
 {
 "id": "U4",
@@ -2360,8 +2375,8 @@
 "tag": "Shiu ra pas pendimit",
 "leaks": false,
 "igc": 0,
-"frame": "full",
-"grade": "dusk",
+"frame": "p11",
+"grade": "lift",
 "music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
 "music_t": 9,
 "stars": false,
@@ -2393,6 +2408,7 @@
 597.6
 ]
 ],
+"bgrade": "dusk",
 "name": "48. Shiu ra pas pendimit"
 },
 {
@@ -2521,7 +2537,8 @@
 1042.6
 ]
 ],
-"name": "49. Allahu na dërgon gjarpërinj"
+"name": "49. Allahu na dërgon gjarpërinj",
+"skip": true
 },
 {
 "id": "L4",
@@ -2631,7 +2648,8 @@
 160.3
 ]
 ],
-"name": "50. Telefoni nuk të lë vetëm"
+"name": "50. Telefoni nuk të lë vetëm",
+"skip": true
 },
 {
 "id": "SU4",
@@ -2735,7 +2753,8 @@
 799.7
 ]
 ],
-"name": "51. Zbute nefsin si kalin e egër"
+"name": "51. Zbute nefsin si kalin e egër",
+"skip": true
 },
 {
 "id": "H4",
@@ -2945,7 +2964,8 @@
 238.3
 ]
 ],
-"name": "52. Kurani të lexon ty"
+"name": "52. Kurani të lexon ty",
+"skip": true
 },
 {
 "id": "U5",
@@ -3052,8 +3072,8 @@
 "tag": "Aq burrë sa ta pranosh gabimin",
 "leaks": false,
 "igc": 0,
-"frame": "full",
-"grade": "teal",
+"frame": "p34",
+"grade": "lift",
 "music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
 "music_t": 15,
 "stars": false,
@@ -3085,6 +3105,7 @@
 50.0
 ]
 ],
+"bgrade": "teal",
 "name": "53. Aq burrë sa ta pranosh gabimin"
 },
 {
@@ -3195,7 +3216,8 @@
 200.1
 ]
 ],
-"name": "54. Ikim drejt telefonave"
+"name": "54. Ikim drejt telefonave",
+"skip": true
 },
 {
 "id": "L5",
@@ -3317,7 +3339,8 @@
 993.0
 ]
 ],
-"name": "55. Kurani është letër nga Allahu"
+"name": "55. Kurani është letër nga Allahu",
+"skip": true
 },
 {
 "id": "SU6",
@@ -3439,7 +3462,8 @@
 778.3
 ]
 ],
-"name": "56. Kopshti që lihet pas dore"
+"name": "56. Kopshti që lihet pas dore",
+"skip": true
 },
 {
 "id": "H5",
@@ -3663,7 +3687,8 @@
 794.6
 ]
 ],
-"name": "57. Mos shiko atë që s'e ke"
+"name": "57. Mos shiko atë që s'e ke",
+"skip": true
 },
 {
 "id": "O6",
@@ -3773,7 +3798,8 @@
 410.2
 ]
 ],
-"name": "58. Sekreti i fitores"
+"name": "58. Sekreti i fitores",
+"skip": true
 },
 {
 "id": "SU7",
@@ -3883,7 +3909,8 @@
 576.0
 ]
 ],
-"name": "59. Pesë namazet janë orari yt"
+"name": "59. Pesë namazet janë orari yt",
+"skip": true
 },
 {
 "id": "H7",
@@ -4101,7 +4128,8 @@
 919.3
 ]
 ],
-"name": "60. Fillo nga pesë namazet"
+"name": "60. Fillo nga pesë namazet",
+"skip": true
 },
 {
 "id": "H6",
@@ -4301,7 +4329,8 @@
 720.9
 ]
 ],
-"name": "61. Çelësi i qiejve: dy, dy, dy, dy"
+"name": "61. Çelësi i qiejve: dy, dy, dy, dy",
+"skip": true
 },
 {
 "id": "F1",
@@ -4566,7 +4595,8 @@
 5.98
 ]
 ],
-"name": "25. Jeta godet më fort se kushdo"
+"name": "25. Jeta godet më fort se kushdo",
+"skip": true
 },
 {
 "id": "K1",
@@ -4861,7 +4891,8 @@
 9.44
 ]
 ],
-"name": "26. Disiplina është varësia më e mirë"
+"name": "26. Disiplina është varësia më e mirë",
+"skip": true
 },
 {
 "id": "S1",
@@ -5154,7 +5185,8 @@
 1.27
 ]
 ],
-"name": "27. Kurrë s'është vonë"
+"name": "27. Kurrë s'është vonë",
+"skip": true
 },
 {
 "id": "N1",
@@ -5395,7 +5427,8 @@
 1.96
 ]
 ],
-"name": "28. Ndrysho veten, ndryshon gjithçka"
+"name": "28. Ndrysho veten, ndryshon gjithçka",
+"skip": true
 },
 {
 "id": "TK2",
@@ -5684,7 +5717,8 @@
 8.02
 ]
 ],
-"name": "29. Ndalo shpërqendrimin"
+"name": "29. Ndalo shpërqendrimin",
+"skip": true
 },
 {
 "id": "DJ1",
@@ -5917,7 +5951,8 @@
 0.79
 ]
 ],
-"name": "30. Pse lind varësia"
+"name": "30. Pse lind varësia",
+"skip": true
 },
 {
 "id": "F2",
@@ -6158,7 +6193,8 @@
 5.17
 ]
 ],
-"name": "31. Thjesht vendos kush do të jesh"
+"name": "31. Thjesht vendos kush do të jesh",
+"skip": true
 },
 {
 "id": "K2",
@@ -6459,7 +6495,8 @@
 16.59
 ]
 ],
-"name": "32. Kurrë s'hoqa dorë"
+"name": "32. Kurrë s'hoqa dorë",
+"skip": true
 },
 {
 "id": "S2",
@@ -6718,7 +6755,8 @@
 7.19
 ]
 ],
-"name": "33. Shkëputu nga qëllimi"
+"name": "33. Shkëputu nga qëllimi",
+"skip": true
 },
 {
 "id": "N2",
@@ -6933,7 +6971,8 @@
 0.22
 ]
 ],
-"name": "34. Pusho në fund, jo në mes"
+"name": "34. Pusho në fund, jo në mes",
+"skip": true
 },
 {
 "id": "TK3",
@@ -7204,7 +7243,8 @@
 9.57
 ]
 ],
-"name": "35. Mos hiq kurrë dorë nga vetja"
+"name": "35. Mos hiq kurrë dorë nga vetja",
+"skip": true
 },
 {
 "id": "DJ2",
@@ -7475,7 +7515,8 @@
 3.02
 ]
 ],
-"name": "36. Si të rrëmben dopamina"
+"name": "36. Si të rrëmben dopamina",
+"skip": true
 },
 {
 "id": "F3",
@@ -7740,7 +7781,8 @@
 11.21
 ]
 ],
-"name": "37. Mos qaj që të heqësh dorë"
+"name": "37. Mos qaj që të heqësh dorë",
+"skip": true
 },
 {
 "id": "N3",
@@ -7969,7 +8011,8 @@
 3.53
 ]
 ],
-"name": "38. Kur do të heqësh dorë, mos e bëj"
+"name": "38. Kur do të heqësh dorë, mos e bëj",
+"skip": true
 },
 {
 "id": "TK4",
@@ -8234,7 +8277,8 @@
 0.0
 ]
 ],
-"name": "39. Jeta të ka çuar pas litarëve"
+"name": "39. Jeta të ka çuar pas litarëve",
+"skip": true
 },
 {
 "id": "DJ3",
@@ -8475,7 +8519,8 @@
 3.97
 ]
 ],
-"name": "40. Kush ta kap vëmendjen, ta kap energjinë"
+"name": "40. Kush ta kap vëmendjen, ta kap energjinë",
+"skip": true
 },
 {
 "id": "N5",
@@ -8776,7 +8821,8 @@
 17.43
 ]
 ],
-"name": "41. Ti meriton një jetë më të mirë"
+"name": "41. Ti meriton një jetë më të mirë",
+"skip": true
 },
 {
 "id": "TK5",
@@ -8999,7 +9045,8 @@
 2.64
 ]
 ],
-"name": "42. Jam bërë i pathyeshëm"
+"name": "42. Jam bërë i pathyeshëm",
+"skip": true
 },
 {
 "id": "DJ4",
@@ -9258,7 +9305,8 @@
 2.67
 ]
 ],
-"name": "43. Pse s'fillon nesër?"
+"name": "43. Pse s'fillon nesër?",
+"skip": true
 },
 {
 "id": "N7",
@@ -9517,7 +9565,8 @@
 0.37
 ]
 ],
-"name": "44. Lavdia ime ndodh në errësirë"
+"name": "44. Lavdia ime ndodh në errësirë",
+"skip": true
 },
 {
 "id": "TK6",
@@ -9758,7 +9807,8 @@
 3.24
 ]
 ],
-"name": "45. Dështimi të thyen apo të bën"
+"name": "45. Dështimi të thyen apo të bën",
+"skip": true
 },
 {
 "id": "N8",
@@ -9975,6 +10025,7 @@
 1.44
 ]
 ],
-"name": "46. Puna e vërtetë është kur askush s'të sheh"
+"name": "46. Puna e vërtetë është kur askush s'të sheh",
+"skip": true
 }
 ]
