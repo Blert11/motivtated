@@ -332,6 +332,8 @@ def cover(img, cx, cy, z, fw, fh):
     return cv2.warpAffine(img, M, (fw, fh), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
 
 # ---------------------------------------------------------------- head lock (islam)
+STATIC_LOCK = True
+
 def head_track(path, dur, crop_box):
     """face centre per 1/4 s, heavily smoothed -> steady head lock"""
     casc = cv2.CascadeClassifier('haar/haarcascade_frontalface_default.xml')
@@ -354,6 +356,19 @@ def head_track(path, dur, crop_box):
     def med(a, k=5):
         if len(a) <= k: return a
         p = np.pad(a, k // 2, mode='edge'); return np.array([np.median(p[i:i + k]) for i in range(len(a))])
+    if STATIC_LOCK:
+        # locked-off camera per shot: no drifting or wobbling crop. A new shot starts where the face
+        # position jumps and stays there; inside a shot the crop sits on the median face position.
+        mx, my = med(xs, 9), med(ys, 9)
+        seg = [0]
+        for i in range(1, len(mx)):
+            if abs(mx[i] - mx[seg[-1]]) > 140 or abs(my[i] - my[seg[-1]]) > 110:
+                if i - seg[-1] >= 6: seg.append(i)
+        seg.append(len(mx))
+        ox, oy = np.empty_like(mx), np.empty_like(my)
+        for a, b in zip(seg, seg[1:]):
+            ox[a:b] = np.median(mx[a:b]); oy[a:b] = np.median(my[a:b])
+        return ox, oy
     xs, ys = med(xs, 7), med(ys, 7)
     k = 7
     for _ in range(1):
@@ -474,7 +489,7 @@ def render(c):
             if cur_br: cur_br.close(); cur_br = None; cur_key = None
             img = frame_src
             q = np.arange(len(tx)) / 8.0 + 0.0625     # sample centres (8 Hz)
-            fx, fy = float(np.interp(T, q, tx)), float(np.interp(T, q, ty))   # sub-pixel, per frame: no stair-step jumps
+            fx, fy = (float(tx[min(len(tx) - 1, int(T * 8))]), float(ty[min(len(ty) - 1, int(T * 8))])) if STATIC_LOCK else (float(np.interp(T, q, tx)), float(np.interp(T, q, ty)))   # sub-pixel, per frame: no stair-step jumps
             # head locked at ~36% from the top of the window, inside the source's clean area
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
             bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, 1280, 720])
