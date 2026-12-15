@@ -4,7 +4,7 @@
 "srcname": "musa",
 "page": "islam",
 "dur": 59.06,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.43,
@@ -14,20 +14,38 @@
 ],
 [
 2.594,
+4.845,
+"pejgamberi që pati nderin të",
+"pejgamberi"
+],
+[
+4.845,
 8.14,
-"pejgamberi që pati nderin të fliste drejtpërdrejt me Allahun xh.sh.",
+"fliste drejtpërdrejt me Allahun xh.sh.",
 "drejtpërdrejt"
 ],
 [
 8.14,
-16.94,
-"Imagjino, populli i tij po kalonte një thatësirë. Pa ujë. E di çfarë do të thotë kjo? Të gjithë vuanin.",
+13.091,
+"Imagjino, populli i tij po kalonte një thatësirë. Pa ujë.",
 "thatësirë"
 ],
 [
+13.091,
+16.94,
+"E di çfarë do të thotë kjo? Të gjithë vuanin.",
+"gjithë"
+],
+[
 18.52,
+21.62,
+"Pa ujë, pa ushqim, pa të korra,",
+"ushqim"
+],
+[
+21.62,
 26.316,
-"Pa ujë, pa ushqim, pa të korra, bimët thaheshin, asgjë s'rritej, kafshët ngordhnin.",
+"bimët thaheshin, asgjë s'rritej, kafshët ngordhnin.",
 "thaheshin"
 ],
 [
@@ -38,14 +56,26 @@
 ],
 [
 33.54,
-37.77,
-"Njerëzit erdhën te Musai e i thanë: o Musa, çfarë po ndodh?",
+36.089,
+"Njerëzit erdhën te Musai e i thanë:",
 "Njerëzit"
 ],
 [
+36.089,
 37.77,
+"o Musa, çfarë po ndodh?",
+"çfarë"
+],
+[
+37.77,
+38.959,
+"Ta shkurtoj historinë:",
+"historinë"
+],
+[
+38.959,
 41.63,
-"Ta shkurtoj historinë: Musai dhe populli i tij dolën në shkretëtirë.",
+"Musai dhe populli i tij dolën në shkretëtirë.",
 "shkretëtirë"
 ],
 [
@@ -62,8 +92,14 @@
 ],
 [
 49.58,
+53.05,
+"Natyrisht, kur lutet një pejgamber,",
+"Natyrisht"
+],
+[
+53.05,
 55.592,
-"Natyrisht, kur lutet një pejgamber, Allahu përgjigjet. Musai kërkoi shi,",
+"Allahu përgjigjet. Musai kërkoi shi,",
 "përgjigjet"
 ],
 [
@@ -127,73 +163,163 @@
 "srcname": "over",
 "page": "islam",
 "dur": 89.11,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.27,
-8.198,
-"Pikërisht në këtë moment, Allahu e frymëzon këtë grua, këtë nënë të nderuar.",
+2.923,
+"Pikërisht në këtë moment,",
 "Pikërisht"
 ],
 [
+2.923,
+6.51,
+"Allahu e frymëzon këtë grua,",
+"frymëzon"
+],
+[
+6.51,
 8.198,
-12.65,
-"I thotë: mbaje foshnjën në gjoks e ushqeje, që të mos ia",
+"këtë nënë të nderuar.",
+"nderuar"
+],
+[
+8.198,
+11.652,
+"I thotë: mbaje foshnjën në gjoks e ushqeje,",
 "foshnjën"
 ],
 [
+11.652,
 12.65,
-16.75,
-"dëgjojnë të qarën. Të mos e dinë që e fsheh në shtëpi.",
+"që të mos ia",
+null
+],
+[
+12.65,
+14.04,
+"dëgjojnë të qarën.",
 "dëgjojnë"
 ],
 [
+14.04,
+16.75,
+"Të mos e dinë që e fsheh në shtëpi.",
+"shtëpi"
+],
+[
 21.35,
-30.054,
-"Pastaj vjen një urdhër i çuditshëm, që asnjë nënë me mend në kokë s'do ta zbatonte.",
+25.065,
+"Pastaj vjen një urdhër i çuditshëm,",
 "çuditshëm"
 ],
 [
+25.065,
 30.054,
-35.952,
-"Allahu i thotë nënës së Musait: merre këtë fëmijë që e do aq",
+"që asnjë nënë me mend në kokë s'do ta zbatonte.",
+"zbatonte"
+],
+[
+30.054,
+33.153,
+"Allahu i thotë nënës së Musait:",
 "Allahu"
 ],
 [
+33.153,
 35.952,
+"merre këtë fëmijë që e do aq",
+"fëmijë"
+],
+[
+35.952,
+39.608,
+"shumë e për të cilin dridhesh,",
+"dridhesh"
+],
+[
+40.48,
 44.81,
-"shumë e për të cilin dridhesh, dhe hidhe në det. Hidhe plotësisht në det.",
+"dhe hidhe në det. Hidhe plotësisht në det.",
 "plotësisht"
 ],
 [
 47.15,
+49.818,
+"Dhe do të të kërkoj edhe një gjë:",
+"kërkoj"
+],
+[
+49.818,
 52.784,
-"Dhe do të të kërkoj edhe një gjë: mos ki frikë dhe mos u pikëllo,",
+"mos ki frikë dhe mos u pikëllo,",
 "pikëllo"
 ],
 [
 52.784,
-61.8,
-"sepse po të jap një premtim. Të premtoj se kjo foshnjë do të kthehet në krahët e tu shumë shpejt.",
+55.6,
+"sepse po të jap një premtim.",
 "premtim"
 ],
 [
+55.6,
+57.133,
+"Të premtoj se kjo",
+"premtoj"
+],
+[
+57.133,
+59.448,
+"foshnjë do të kthehet në",
+"foshnjë"
+],
+[
+59.448,
+61.8,
+"krahët e tu shumë shpejt.",
+"krahët"
+],
+[
 64.14,
-74.09,
-"Nëna e Musait është e tmerruar. E pasigurt. E dyshimtë. Dridhet ndërsa i afrohet lumit, Nilit.",
+68.569,
+"Nëna e Musait është e tmerruar. E pasigurt.",
 "tmerruar"
 ],
 [
+68.569,
+69.726,
+"E dyshimtë.",
+"dyshimtë"
+],
+[
+69.726,
 74.09,
+"Dridhet ndërsa i afrohet lumit, Nilit.",
+"Dridhet"
+],
+[
+74.09,
+76.461,
+"Mendon: si është e mundur?",
+"Mendon"
+],
+[
+77.86,
 80.815,
-"Mendon: si është e mundur? Si do ma kthejë Allahu këtë foshnjë në krahë?",
+"Si do ma kthejë Allahu këtë foshnjë në krahë?",
 "foshnjë"
 ],
 [
 80.815,
-88.76,
-"Po i them lamtumirë më të dashurit tim. E vendos në Nil, dhe foshnja largohet me ujë.",
+84.51,
+"Po i them lamtumirë më të dashurit tim.",
 "lamtumirë"
+],
+[
+84.51,
+88.76,
+"E vendos në Nil, dhe foshnja largohet me ujë.",
+"largohet"
 ]
 ],
 "zooms": [
@@ -242,8 +368,7 @@
 663.1
 ]
 ],
-"name": "34. Hidhe në det dhe mos ki frikë",
-"skip": true
+"name": "34. Hidhe në det dhe mos ki frikë"
 },
 {
 "id": "L1",
@@ -365,44 +490,73 @@
 969.9
 ]
 ],
-"name": "35. Të gjitha i bëra sepse të dua",
-"skip": true
+"name": "35. Të gjitha i bëra sepse të dua"
 },
 {
 "id": "SU1",
 "srcname": "sunnah",
 "page": "islam",
 "dur": 50.97,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
+2.65,
+"Gjëja që zakonisht e",
+"zakonisht"
+],
+[
+2.65,
 7.28,
-"Gjëja që zakonisht e shkatërron disiplinën tonë janë epshet.",
+"shkatërron disiplinën tonë janë epshet.",
 "shkatërron"
 ],
 [
 7.28,
+9.94,
+"Por nuk janë vetëm ato që mendojmë.",
+"mendojmë"
+],
+[
+9.94,
 10.934,
-"Por nuk janë vetëm ato që mendojmë. Përtacia, përgjumja,",
+"Përtacia, përgjumja,",
 "përgjumja"
 ],
 [
 10.934,
+12.261,
+"thjesht do të flesh.",
+"thjesht"
+],
+[
+12.261,
 14.92,
-"thjesht do të flesh. Edhe përtacia është epsh, vjen nga nefsi.",
+"Edhe përtacia është epsh, vjen nga nefsi.",
 "përtacia"
 ],
 [
 16.02,
-26.42,
-"Prandaj Pejgamberi a.s. lutej: O Allah, kërkoj mbrojtje te Ti nga përtacia.",
+21.238,
+"Prandaj Pejgamberi a.s. lutej: O Allah,",
 "Pejgamberi"
 ],
 [
+21.238,
 26.42,
+"kërkoj mbrojtje te Ti nga përtacia.",
+"mbrojtje"
+],
+[
+26.42,
+28.24,
+"Allahu xh.sh. thotë:",
+"Allahu"
+],
+[
+28.24,
 32.232,
-"Allahu xh.sh. thotë: për atë që i frikësohet qëndrimit para Zotit të tij.",
+"për atë që i frikësohet qëndrimit para Zotit të tij.",
 "frikësohet"
 ],
 [
@@ -413,15 +567,27 @@
 ],
 [
 35.018,
-39.7,
-"Do të jesh i disiplinuar, s'do të jesh dembel, s'do ta humbasësh kohën.",
+36.626,
+"Do të jesh i disiplinuar,",
 "disiplinuar"
 ],
 [
+36.626,
 39.7,
-47.229,
-"Gjëja e parë: frikësoju Allahut. Kuptoje që do të qëndrosh para Allahut.",
+"s'do të jesh dembel, s'do ta humbasësh kohën.",
+"humbasësh"
+],
+[
+39.7,
+43.093,
+"Gjëja e parë: frikësoju Allahut.",
 "frikësoju"
+],
+[
+43.093,
+47.229,
+"Kuptoje që do të qëndrosh para Allahut.",
+"qëndrosh"
 ],
 [
 47.229,
@@ -478,75 +644,152 @@
 711.5
 ]
 ],
-"name": "36. Edhe përtacia është epsh",
-"skip": true
+"name": "36. Edhe përtacia është epsh"
 },
 {
 "id": "H1",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 85.0,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.27,
-9.327,
-"Vëllezër e motra, herë pas here është normale të ndihemi të humbur në këtë botë.",
+4.48,
+"Vëllezër e motra, herë pas here është",
 "Vëllezër"
 ],
 [
+4.48,
 9.327,
-20.063,
-"Ndonjëherë humbur shpirtërisht, ndonjëherë mendërisht. Ndonjëherë s'dimë ku po shkojmë",
+"normale të ndihemi të humbur në këtë botë.",
+"normale"
+],
+[
+9.327,
+13.316,
+"Ndonjëherë humbur shpirtërisht,",
 "shpirtërisht"
 ],
 [
+13.316,
+16.148,
+"ndonjëherë mendërisht.",
+"ndonjëherë"
+],
+[
+16.148,
 20.063,
+"Ndonjëherë s'dimë ku po shkojmë",
+"Ndonjëherë"
+],
+[
+20.063,
+21.875,
+"e çfarë po bëjmë.",
+"çfarë"
+],
+[
+21.875,
+24.15,
+"Ndihemi të humbur nga",
+"Ndihemi"
+],
+[
+24.15,
 28.27,
-"e çfarë po bëjmë. Ndihemi të humbur nga fatkeqësitë e problemet e jetës.",
+"fatkeqësitë e problemet e jetës.",
 "fatkeqësitë"
 ],
 [
 28.27,
-34.484,
-"Edhe pse ndjenja e humbjes është e rëndë, të paktën kur e",
+32.82,
+"Edhe pse ndjenja e humbjes është e rëndë,",
 "ndjenja"
 ],
 [
+32.82,
 34.484,
-41.8,
-"kupton që je i humbur, është më pak dëm se dikush që",
+"të paktën kur e",
+"paktën"
+],
+[
+34.484,
+37.527,
+"kupton që je i humbur,",
 "kupton"
 ],
 [
+37.527,
 41.8,
-47.94,
-"mendon se është i udhëzuar, por në të vërtetë është i humbur.",
+"është më pak dëm se dikush që",
+"dikush"
+],
+[
+41.8,
+44.446,
+"mendon se është i udhëzuar,",
 "udhëzuar"
 ],
 [
+44.446,
+47.94,
+"por në të vërtetë është i humbur.",
+"vërtetë"
+],
+[
 48.79,
-57.842,
-"Allahu thotë në Kuran: a t'ju tregoj për ata që janë më të",
+52.284,
+"Allahu thotë në Kuran:",
 "Allahu"
 ],
 [
+52.284,
 57.842,
-68.657,
-"humburit në veprat e tyre? Ata që mundi i tyre në këtë jetë shkoi kot,",
+"a t'ju tregoj për ata që janë më të",
+"tregoj"
+],
+[
+57.842,
+61.917,
+"humburit në veprat e tyre?",
 "humburit"
 ],
 [
+61.917,
 68.657,
-79.39,
-"ndërsa mendonin se po bënin mirë. Allahu mos na bëftë prej tyre.",
+"Ata që mundi i tyre në këtë jetë shkoi kot,",
+"mundi"
+],
+[
+68.657,
+74.017,
+"ndërsa mendonin se po bënin mirë.",
 "mendonin"
 ],
 [
+74.017,
 79.39,
-84.65,
-"Pra nëse e njeh problemin, ky është fillimi për ta gjetur rrugën, inshallah.",
+"Allahu mos na bëftë prej tyre.",
+"Allahu"
+],
+[
+79.39,
+81.234,
+"Pra nëse e njeh problemin,",
 "problemin"
+],
+[
+81.234,
+83.986,
+"ky është fillimi për ta gjetur rrugën,",
+"fillimi"
+],
+[
+83.986,
+84.65,
+"inshallah.",
+"inshallah"
 ]
 ],
 "zooms": [
@@ -727,20 +970,25 @@
 680.9
 ]
 ],
-"name": "37. Kur ndihesh i humbur",
-"skip": true
+"name": "37. Kur ndihesh i humbur"
 },
 {
 "id": "U2",
 "srcname": "musa",
 "page": "islam",
 "dur": 81.83,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.42,
+3.16,
+"Ai thotë: o Allah, çfarë po ndodh?",
+"thotë"
+],
+[
+3.16,
 7.88,
-"Ai thotë: o Allah, çfarë po ndodh? Kërkova shi e nuk ra shi. Tani dëgjo çfarë thotë Allahu.",
+"Kërkova shi e nuk ra shi. Tani dëgjo çfarë thotë Allahu.",
 "Kërkova"
 ],
 [
@@ -751,21 +999,39 @@
 ],
 [
 18.18,
+25.548,
+"Një! Sa mëkatarë ka në qytetet tona?",
+"mëkatarë"
+],
+[
+26.74,
 30.68,
-"Një! Sa mëkatarë ka në qytetet tona? Sa muslimanë nuk falen?",
+"Sa muslimanë nuk falen?",
 "muslimanë"
 ],
 [
 30.68,
-37.67,
-"Sa motra ende nuk mbulohen? Sa të moshuar ende s'e lexojnë Fatihan si duhet?",
+33.009,
+"Sa motra ende nuk mbulohen?",
 "mbulohen"
 ],
 [
+33.009,
+37.67,
+"Sa të moshuar ende s'e lexojnë Fatihan si duhet?",
+"moshuar"
+],
+[
 41.43,
-50.53,
-"O Musa, mes popullit tënd ka një mëkatar, dhe vetëm për shkak të tij e kam ndaluar shiun.",
+45.698,
+"O Musa, mes popullit tënd ka një mëkatar,",
 "popullit"
+],
+[
+45.698,
+50.53,
+"dhe vetëm për shkak të tij e kam ndaluar shiun.",
+"ndaluar"
 ],
 [
 53.15,
@@ -775,8 +1041,14 @@
 ],
 [
 56.767,
+58.884,
+"Nuk e ndryshon faktin që Allahu",
+"ndryshon"
+],
+[
+58.884,
 61.29,
-"Nuk e ndryshon faktin që Allahu e ndaloi shiun për një pejgamber,",
+"e ndaloi shiun për një pejgamber,",
 "pejgamber"
 ],
 [
@@ -793,9 +1065,15 @@
 ],
 [
 67.54,
-81.48,
-"Musai u kthehet njerëzve e thotë: o populli im, mes jush ka një mëkatar, dil e tregohu.",
+75.191,
+"Musai u kthehet njerëzve e thotë: o populli im,",
 "njerëzve"
+],
+[
+75.191,
+81.48,
+"mes jush ka një mëkatar, dil e tregohu.",
+"mëkatar"
 ]
 ],
 "zooms": [
@@ -852,12 +1130,18 @@
 "srcname": "over",
 "page": "islam",
 "dur": 91.96,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.2,
+2.73,
+"Shumë prej nesh e kemi",
+"Shumë"
+],
+[
+2.73,
 6.05,
-"Shumë prej nesh e kemi humbur krejt besimin te Allahu.",
+"humbur krejt besimin te Allahu.",
 "besimin"
 ],
 [
@@ -874,9 +1158,15 @@
 ],
 [
 17.164,
-24.79,
-"Ndoshta dikush ta theu besimin, e tani thua: s'mund t'i besoj më askujt.",
+21.791,
+"Ndoshta dikush ta theu besimin, e tani thua:",
 "Ndoshta"
+],
+[
+21.791,
+24.79,
+"s'mund t'i besoj më askujt.",
+"s'mund"
 ],
 [
 24.79,
@@ -886,50 +1176,98 @@
 ],
 [
 30.609,
+33.84,
+"ku është Zoti im për atë që po ndodh në Gaza?",
+"ndodh"
+],
+[
+33.84,
 35.923,
-"ku është Zoti im për atë që po ndodh në Gaza? Ku është Zoti im për ujgurët?",
+"Ku është Zoti im për ujgurët?",
 "ujgurët"
 ],
 [
 35.923,
-42.05,
-"Pse nuk ndërhyn? Pse vetëm shikon? Pse nuk vepron siç dua unë?",
+39.41,
+"Pse nuk ndërhyn? Pse vetëm shikon?",
 "ndërhyn"
 ],
 [
+39.41,
 42.05,
-49.868,
-"Shumë prej nesh jemi mpirë ndaj gjakderdhjes. Kemi hequr dorë. Kemi humbur shpresën,",
+"Pse nuk vepron siç dua unë?",
+"vepron"
+],
+[
+42.05,
+46.289,
+"Shumë prej nesh jemi mpirë ndaj gjakderdhjes.",
 "gjakderdhjes"
 ],
 [
+46.289,
 49.868,
+"Kemi hequr dorë. Kemi humbur shpresën,",
+"shpresën"
+],
+[
+49.868,
+54.293,
+"rrimë e mendojmë që s'mund të bëhet asgjë.",
+"mendojmë"
+],
+[
+54.293,
 58.11,
-"rrimë e mendojmë që s'mund të bëhet asgjë. Jemi të pavlerë. S'ka rrugëdalje.",
+"Jemi të pavlerë. S'ka rrugëdalje.",
 "rrugëdalje"
 ],
 [
 58.11,
+62.065,
+"Shumë prej nesh e kemi humbur besimin",
+"besimin"
+],
+[
+62.065,
 66.1,
-"Shumë prej nesh e kemi humbur besimin te Allahu edhe në jetën e përditshme.",
+"te Allahu edhe në jetën e përditshme.",
 "përditshme"
 ],
 [
 66.1,
-75.229,
-"Po ngas në autostradë, një kamion të përplaset, ta gërvisht dritaren. Shpëton.",
+71.641,
+"Po ngas në autostradë, një kamion të përplaset,",
 "autostradë"
 ],
 [
+71.641,
 75.229,
+"ta gërvisht dritaren. Shpëton.",
+"gërvisht"
+],
+[
+75.229,
+80.605,
+"Ishte për një qime, e në atë moment mendon:",
+"moment"
+],
+[
+80.605,
 84.67,
-"Ishte për një qime, e në atë moment mendon: ndoshta Allahu xh.sh. më shpëtoi.",
+"ndoshta Allahu xh.sh. më shpëtoi.",
 "ndoshta"
 ],
 [
 85.45,
+87.016,
+"Në gjërat e vogla të jetës",
+"gjërat"
+],
+[
+87.016,
 89.58,
-"Në gjërat e vogla të jetës sonë e kuptojmë që Allahu na mbron.",
+"sonë e kuptojmë që Allahu na mbron.",
 "kuptojmë"
 ],
 [
@@ -985,32 +1323,55 @@
 421.4
 ]
 ],
-"name": "39. E kemi humbur besimin te Allahu",
-"skip": true
+"name": "39. E kemi humbur besimin te Allahu"
 },
 {
 "id": "L2",
 "srcname": "love",
 "page": "islam",
 "dur": 89.14,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.23,
+2.795,
+"Si shfaqet dashuria për Allahun?",
+"dashuria"
+],
+[
+2.795,
+4.69,
+"Nëse diçka në këtë botë",
+"diçka"
+],
+[
+4.69,
 6.915,
-"Si shfaqet dashuria për Allahun? Nëse diçka në këtë botë hyn mes tyre dhe Krijuesit,",
+"hyn mes tyre dhe Krijuesit,",
 "Krijuesit"
 ],
 [
 6.915,
-14.17,
-"e lënë mënjanë. Qoftë bashkëshorti, puna apo një ide biznesi.",
+10.937,
+"e lënë mënjanë. Qoftë bashkëshorti,",
 "bashkëshorti"
 ],
 [
+10.937,
 14.17,
+"puna apo një ide biznesi.",
+"biznesi"
+],
+[
+14.17,
+16.943,
+"Po ne çfarë bëjmë? Joshemi.",
+"Joshemi"
+],
+[
+16.943,
 20.846,
-"Po ne çfarë bëjmë? Joshemi. Dashuria për pasurinë na shpërqendron.",
+"Dashuria për pasurinë na shpërqendron.",
 "shpërqendron"
 ],
 [
@@ -1021,33 +1382,63 @@
 ],
 [
 24.69,
+27.92,
+"e dimë që mund të jetë haram.",
+"haram"
+],
+[
+27.92,
 29.856,
-"e dimë që mund të jetë haram. Por lakmia për paranë",
+"Por lakmia për paranë",
 "lakmia"
 ],
 [
 29.856,
-38.87,
-"është më e madhe se dëshira për Krijuesin, e kështu i shtyjmë vlerat mënjanë.",
+35.38,
+"është më e madhe se dëshira për Krijuesin,",
 "Krijuesin"
 ],
 [
+35.38,
+38.87,
+"e kështu i shtyjmë vlerat mënjanë.",
+"shtyjmë"
+],
+[
 40.04,
-46.828,
-"Njeh dikë në punë, në shkollë, në universitet. Filloni të shkruani e të flisni,",
+44.13,
+"Njeh dikë në punë, në shkollë, në universitet.",
 "universitet"
 ],
 [
+44.13,
 46.828,
-57.65,
-"e pëlqeni njëri-tjetrin. Por dëshira për këtë person bëhet më e",
+"Filloni të shkruani e të flisni,",
+"shkruani"
+],
+[
+46.828,
+51.41,
+"e pëlqeni njëri-tjetrin.",
 "njëri-tjetrin"
 ],
 [
+51.41,
 57.65,
-65.48,
-"madhe se dashuria për Allahun, dhe je gati ta kalosh vijën e kuqe.",
+"Por dëshira për këtë person bëhet më e",
+"dëshira"
+],
+[
+57.65,
+60.941,
+"madhe se dashuria për Allahun,",
 "dashuria"
+],
+[
+60.941,
+65.48,
+"dhe je gati ta kalosh vijën e kuqe.",
+"kalosh"
 ],
 [
 65.48,
@@ -1057,14 +1448,32 @@
 ],
 [
 71.42,
-80.212,
-"është më e madhe se të qenët në shoqërinë e Allahut. Dhe shumë prej nesh biem në këtë:",
+73.424,
+"është më e madhe se",
+"madhe"
+],
+[
+73.424,
+76.799,
+"të qenët në shoqërinë e Allahut.",
 "shoqërinë"
 ],
 [
+76.799,
 80.212,
+"Dhe shumë prej nesh biem në këtë:",
+"shumë"
+],
+[
+80.212,
+82.737,
+"duam gjëra, njerëz,",
+"njerëz"
+],
+[
+82.737,
 88.79,
-"duam gjëra, njerëz, ide e karriera njësoj ose më shumë se Allahun.",
+"ide e karriera njësoj ose më shumë se Allahun.",
 "karriera"
 ]
 ],
@@ -1114,8 +1523,7 @@
 1001.1
 ]
 ],
-"name": "40. Kur dashuria për Allahun dobësohet",
-"skip": true
+"name": "40. Kur dashuria për Allahun dobësohet"
 },
 {
 "id": "SU2",
@@ -1241,69 +1649,122 @@
 104.8
 ]
 ],
-"name": "41. Si do të përgjigjem për kohën time",
-"skip": true
+"name": "41. Si do të përgjigjem për kohën time"
 },
 {
 "id": "H2",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 84.19,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
-3.864,
-"Udhëzimi i Allahut është i hapur për këdo, në çdo kohë që e do.",
+2.685,
+"Udhëzimi i Allahut është i hapur për këdo,",
 "Udhëzimi"
 ],
 [
+2.685,
 3.864,
+"në çdo kohë që e do.",
+"kohë"
+],
+[
+3.864,
+7.23,
+"Allahu i ka hapur dyert deri",
+"Allahu"
+],
+[
+7.23,
 11.219,
-"Allahu i ka hapur dyert deri në momentin që largohesh nga kjo botë.",
+"në momentin që largohesh nga kjo botë.",
 "largohesh"
 ],
 [
 11.219,
-20.74,
-"Allahu të thërret: nëse ndihesh i humbur, kthehu tek Unë, jam këtu.",
+17.111,
+"Allahu të thërret: nëse ndihesh i humbur,",
 "thërret"
 ],
 [
+17.82,
+20.74,
+"kthehu tek Unë, jam këtu.",
+"kthehu"
+],
+[
 21.78,
+24.772,
+"Por Allahu nuk hyn në zemrën e mendjen",
+"mendjen"
+],
+[
+24.772,
 28.551,
-"Por Allahu nuk hyn në zemrën e mendjen tënde për të të programuar që të udhëzohesh. Jo,",
+"tënde për të të programuar që të udhëzohesh. Jo,",
 "programuar"
 ],
 [
 28.551,
-34.48,
-"nuk funksionon kështu. Është nga të dyja anët. Allahu të jep, e ti udhëzohesh.",
+32.06,
+"nuk funksionon kështu. Është nga të dyja anët.",
 "funksionon"
 ],
 [
+32.06,
 34.48,
-45.507,
-"Shembulli që dhanë dijetarët: je në një vend të huaj, s'di nga të shkosh.",
+"Allahu të jep, e ti udhëzohesh.",
+"udhëzohesh"
+],
+[
+34.48,
+42.537,
+"Shembulli që dhanë dijetarët: je në një vend të huaj,",
 "Shembulli"
 ],
 [
+43.27,
 45.507,
-56.059,
-"Pyet një polic apo një udhërrëfyes, e ai të jep një hartë:",
+"s'di nga të shkosh.",
+"shkosh"
+],
+[
+45.507,
+51.986,
+"Pyet një polic apo një udhërrëfyes,",
 "udhërrëfyes"
 ],
 [
+51.986,
 56.059,
-63.82,
-"nëse ndjek këtë hartë, do të arrish. E merr hartën dhe nisesh.",
+"e ai të jep një hartë:",
+"hartë"
+],
+[
+56.059,
+60.615,
+"nëse ndjek këtë hartë, do të arrish.",
 "arrish"
 ],
 [
+61.54,
+63.82,
+"E merr hartën dhe nisesh.",
+"hartën"
+],
+[
 64.74,
-71.38,
-"Por nëse refuzon ta ndjekësh e merr një drejtim tjetër, do të humbësh sërish.",
+69.545,
+"Por nëse refuzon ta ndjekësh e merr një drejtim tjetër,",
 "ndjekësh"
+],
+[
+69.545,
+71.38,
+"do të humbësh sërish.",
+"humbësh"
 ],
 [
 71.38,
@@ -1496,57 +1957,116 @@
 1031.1
 ]
 ],
-"name": "42. Allahu na dha një hartë",
-"skip": true
+"name": "42. Allahu na dha një hartë"
 },
 {
 "id": "U3",
 "srcname": "musa",
 "page": "islam",
 "dur": 70.85,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.23,
+2.18,
+"E mendoj shpesh këtë histori.",
+"histori"
+],
+[
+2.18,
 4.15,
-"E mendoj shpesh këtë histori. Imagjino të jesh ai njeri në atë moment.",
+"Imagjino të jesh ai njeri në atë moment.",
 "Imagjino"
 ],
 [
 7.25,
+9.351,
+"Me gjithë respekt,",
+"respekt"
+],
+[
+9.351,
+14.72,
+"e di që çdo njeri në këtë dhomë është mëkatar,",
+"mëkatar"
+],
+[
+14.72,
 17.134,
-"Me gjithë respekt, e di që çdo njeri në këtë dhomë është mëkatar, përfshirë veten time.",
+"përfshirë veten time.",
 "përfshirë"
 ],
 [
 17.134,
-26.78,
-"Secili prej jush është mëkatar, sepse Pejgamberi i Allahut nuk gënjen kurrë. Çdo njeri është mëkatar.",
+20.143,
+"Secili prej jush është mëkatar,",
+"mëkatar"
+],
+[
+20.143,
+21.957,
+"sepse Pejgamberi i",
 "Pejgamberi"
 ],
 [
+21.957,
+24.476,
+"Allahut nuk gënjen kurrë.",
+"Allahut"
+],
+[
+24.476,
+26.78,
+"Çdo njeri është mëkatar.",
+"mëkatar"
+],
+[
 28.92,
+31.24,
+"Por ne kemi luksin t'i fshehim mëkatet.",
+"fshehim"
+],
+[
+31.24,
 33.227,
-"Por ne kemi luksin t'i fshehim mëkatet. Ndonjëherë themi: elhamdulilah,",
+"Ndonjëherë themi: elhamdulilah,",
 "elhamdulilah"
 ],
 [
 33.227,
-36.86,
-"të paktën askush s'e di. Është fshehtas, vetëm mes meje. Askush s'e di.",
+35.337,
+"të paktën askush s'e di. Është fshehtas,",
 "fshehtas"
 ],
 [
+35.337,
+36.86,
+"vetëm mes meje. Askush s'e di.",
+"Askush"
+],
+[
 38.14,
-46.706,
-"Imagjino, këtij njeriu i flet një pejgamber, e ai kupton se për shkak të mëkatit tim,",
+42.627,
+"Imagjino, këtij njeriu i flet një pejgamber,",
 "pejgamber"
 ],
 [
+42.627,
 46.706,
-54.316,
-"për shkak të gabimit që mendoja se s'e dinte askush përveç meje dhe Allahut,",
+"e ai kupton se për shkak të mëkatit tim,",
+"mëkatit"
+],
+[
+46.706,
+50.156,
+"për shkak të gabimit që mendoja se",
 "gabimit"
+],
+[
+50.156,
+54.316,
+"s'e dinte askush përveç meje dhe Allahut,",
+"Allahut"
 ],
 [
 54.316,
@@ -1556,15 +2076,27 @@
 ],
 [
 57.2,
-64.294,
-"Imagjino atë ndjenjë. Sinqerisht, sa prej jush ndjeni se për",
+61.108,
+"Imagjino atë ndjenjë. Sinqerisht,",
 "Sinqerisht"
 ],
 [
+62.48,
 64.294,
-70.5,
-"shkak të mëkateve tuaja po vuan ummeti? Sa prej nesh?",
+"sa prej jush ndjeni se për",
+"ndjeni"
+],
+[
+64.294,
+68.933,
+"shkak të mëkateve tuaja po vuan ummeti?",
 "mëkateve"
+],
+[
+69.71,
+70.5,
+"Sa prej nesh?",
+"nesh"
 ]
 ],
 "zooms": [
@@ -1615,42 +2147,78 @@
 "srcname": "over",
 "page": "islam",
 "dur": 76.6,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.32,
-7.76,
-"Pse Allahu ia prezanton veten sërish Musait? Sepse flaka që do ta shtyjë Musain t'i rrëzojë tiranët,",
+3.58,
+"Pse Allahu ia prezanton veten sërish Musait?",
 "prezanton"
 ],
 [
+3.58,
 7.76,
-14.75,
-"të kalojë shkretëtirën, të përballet me ushtritë, është vetëm një gjë.",
+"Sepse flaka që do ta shtyjë Musain t'i rrëzojë tiranët,",
+"rrëzojë"
+],
+[
+7.76,
+12.57,
+"të kalojë shkretëtirën, të përballet me ushtritë,",
 "shkretëtirën"
 ],
 [
+12.57,
 14.75,
-24.051,
-"Ka vetëm një sekret, vetëm një karburant. Musai dyshonte te vetja, i tmerruar nga misioni,",
+"është vetëm një gjë.",
+"vetëm"
+],
+[
+14.75,
+19.024,
+"Ka vetëm një sekret, vetëm një karburant.",
 "karburant"
 ],
 [
+19.024,
 24.051,
-32.53,
-"e kishte vetëm një rrugë për të gjetur forcën e brendshme: ta njihte Allahun xh.sh.",
+"Musai dyshonte te vetja, i tmerruar nga misioni,",
+"dyshonte"
+],
+[
+24.051,
+29.88,
+"e kishte vetëm një rrugë për të gjetur forcën e brendshme:",
 "brendshme"
 ],
 [
+29.88,
 32.53,
+"ta njihte Allahun xh.sh.",
+"Allahun"
+],
+[
+32.53,
+34.201,
+"Shumë prej nesh,",
+"Shumë"
+],
+[
+34.201,
 39.109,
-"Shumë prej nesh, nëse do të na kërkohej ta përshkruajmë Allahun,",
+"nëse do të na kërkohej ta përshkruajmë Allahun,",
 "përshkruajmë"
 ],
 [
 39.109,
+42.072,
+"s'do të dinim nga t'ia fillonim.",
+"fillonim"
+],
+[
+42.98,
 45.91,
-"s'do të dinim nga t'ia fillonim. S'do të dinim ta përshkruanim Krijuesin,",
+"S'do të dinim ta përshkruanim Krijuesin,",
 "përshkruanim"
 ],
 [
@@ -1667,15 +2235,27 @@
 ],
 [
 54.07,
-60.875,
-"Atë që shkrin akullnajat, që krijoi dunat e rërës deri në horizont,",
+56.648,
+"Atë që shkrin akullnajat,",
 "akullnajat"
 ],
 [
+56.648,
 60.875,
-67.93,
-"kodrat e valëzuara, malet e larta, Atë që krijoi qiejt dhe tokën.",
+"që krijoi dunat e rërës deri në horizont,",
+"horizont"
+],
+[
+60.875,
+64.442,
+"kodrat e valëzuara, malet e larta,",
 "valëzuara"
+],
+[
+64.442,
+67.93,
+"Atë që krijoi qiejt dhe tokën.",
+"krijoi"
 ],
 [
 67.93,
@@ -1685,9 +2265,15 @@
 ],
 [
 70.67,
-76.25,
-"Nuk i besojmë Allahut sepse kurrë s'e kemi kuptuar vërtet se kush është.",
+73.44,
+"Nuk i besojmë Allahut sepse kurrë",
 "besojmë"
+],
+[
+73.44,
+76.25,
+"s'e kemi kuptuar vërtet se kush është.",
+"kuptuar"
 ]
 ],
 "zooms": [
@@ -1736,33 +2322,50 @@
 710.6
 ]
 ],
-"name": "44. Nuk i besojmë sepse s'e njohim",
-"skip": true
+"name": "44. Nuk i besojmë sepse s'e njohim"
 },
 {
 "id": "L3",
 "srcname": "love",
 "page": "islam",
 "dur": 85.68,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.26,
-7.514,
-"Nga oksigjeni që thith, te zemra që rreh në gjoks, te qelizat që luftojnë sëmundjet,",
+4.61,
+"Nga oksigjeni që thith, te zemra që rreh në gjoks,",
 "oksigjeni"
 ],
 [
+4.61,
 7.514,
+"te qelizat që luftojnë sëmundjet,",
+"sëmundjet"
+],
+[
+7.514,
+10.372,
+"te sytë që të tregojnë ngjyrat.",
+"tregojnë"
+],
+[
+10.372,
 15.29,
-"te sytë që të tregojnë ngjyrat. Çdo centimetër i trupit tënd është dhuratë nga Allahu.",
+"Çdo centimetër i trupit tënd është dhuratë nga Allahu.",
 "centimetër"
 ],
 [
 16.77,
-24.37,
-"Por nuk e kuptojmë që na është dhuruar, sepse mpihemi,",
+22.3,
+"Por nuk e kuptojmë që na është dhuruar,",
 "kuptojmë"
+],
+[
+22.3,
+24.37,
+"sepse mpihemi,",
+"mpihemi"
 ],
 [
 24.37,
@@ -1778,21 +2381,39 @@
 ],
 [
 36.874,
-44.192,
-"Allahu zbriti shiun nga qielli, retë u formuan, uji ra, shkoi në digë,",
+41.859,
+"Allahu zbriti shiun nga qielli, retë u formuan,",
 "formuan"
 ],
 [
+41.859,
 44.192,
+"uji ra, shkoi në digë,",
+"shkoi"
+],
+[
+44.192,
+46.715,
+"u filtrua e arriti këtu.",
+"filtrua"
+],
+[
+46.715,
 51.91,
-"u filtrua e arriti këtu. Ne thjesht e pimë, dhe kurrë s'themi elhamdulilah.",
+"Ne thjesht e pimë, dhe kurrë s'themi elhamdulilah.",
 "elhamdulilah"
 ],
 [
 52.83,
-58.207,
-"Për ta zhvilluar dashurinë për Allahun, duhet t'i duam begatitë",
+56.2,
+"Për ta zhvilluar dashurinë për Allahun,",
 "zhvilluar"
+],
+[
+56.2,
+58.207,
+"duhet t'i duam begatitë",
+"begatitë"
 ],
 [
 58.207,
@@ -1802,14 +2423,26 @@
 ],
 [
 61.706,
-68.97,
-"Përndryshe s'do ta duam kurrë Allahun. Do të jetojmë si zombi, me autopilot.",
+65.417,
+"Përndryshe s'do ta duam kurrë Allahun.",
 "Përndryshe"
 ],
 [
+65.417,
+68.97,
+"Do të jetojmë si zombi, me autopilot.",
+"autopilot"
+],
+[
 70.29,
+76.37,
+"I dashuruari i vërtetë i Allahut është ai që çdo moment thotë:",
+"dashuruari"
+],
+[
+76.37,
 77.46,
-"I dashuruari i vërtetë i Allahut është ai që çdo moment thotë: e mrekullueshme.",
+"e mrekullueshme.",
 "mrekullueshme"
 ],
 [
@@ -1820,8 +2453,14 @@
 ],
 [
 80.429,
+82.398,
+"i madh është Krijuesi im.",
+"Krijuesi"
+],
+[
+82.398,
 85.33,
-"i madh është Krijuesi im. Dhe këto fjalë i ka gjithmonë në buzë.",
+"Dhe këto fjalë i ka gjithmonë në buzë.",
 "gjithmonë"
 ]
 ],
@@ -1871,87 +2510,170 @@
 604.6
 ]
 ],
-"name": "45. Çdo pjesë e trupit është dhuratë",
-"skip": true
+"name": "45. Çdo pjesë e trupit është dhuratë"
 },
 {
 "id": "SU3",
 "srcname": "sunnah",
 "page": "islam",
 "dur": 73.28,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.21,
+4.77,
+"Le të themi se s'do të ngrihesh për sabah.",
+"ngrihesh"
+],
+[
+4.77,
 6.905,
-"Le të themi se s'do të ngrihesh për sabah. Je dembel, i padisiplinuar.",
+"Je dembel, i padisiplinuar.",
 "padisiplinuar"
 ],
 [
 6.905,
-10.3,
-"Bie alarmi, shtyp snooze. E di që s'duhet, por prapë e bën.",
+9.127,
+"Bie alarmi, shtyp snooze. E di që s'duhet,",
 "s'duhet"
 ],
 [
+9.127,
 10.3,
-12.61,
-"E di që është koha e namazit, por e shtyn, e shtyn.",
+"por prapë e bën.",
+"prapë"
+],
+[
+10.3,
+11.503,
+"E di që është koha e namazit,",
 "namazit"
 ],
 [
+11.503,
 12.61,
+"por e shtyn, e shtyn.",
+"shtyn"
+],
+[
+12.61,
+14.89,
+"Tani je në fund të kohës së tij.",
+"kohës"
+],
+[
+14.89,
 15.927,
-"Tani je në fund të kohës së tij. Do të qëndroj para Allahut,",
+"Do të qëndroj para Allahut,",
 "qëndroj"
 ],
 [
 15.927,
+17.685,
+"e Allahu do të më pyesë:",
+"Allahu"
+],
+[
+17.685,
 19.736,
-"e Allahu do të më pyesë: çfarë ishte aq e rëndësishme",
+"çfarë ishte aq e rëndësishme",
 "rëndësishme"
 ],
 [
 19.736,
-25.13,
-"sa e humbe ibadetin që ta caktova vetëm pesë herë në ditë?",
+22.005,
+"sa e humbe ibadetin që ta",
 "ibadetin"
 ],
 [
+22.005,
 25.13,
-28.951,
-"Pesë namaze në ditë. Jo pesëdhjetë, siç do të ishte fillimisht,",
+"caktova vetëm pesë herë në ditë?",
+"caktova"
+],
+[
+25.13,
+27.287,
+"Pesë namaze në ditë. Jo pesëdhjetë,",
 "pesëdhjetë"
 ],
 [
+27.287,
 28.951,
+"siç do të ishte fillimisht,",
+"fillimisht"
+],
+[
+28.951,
+30.279,
+"që do të ishte sfidë.",
+"ishte"
+],
+[
+30.279,
 33.063,
-"që do të ishte sfidë. Por as pesë s'i fal dot? Disa minuta secili.",
+"Por as pesë s'i fal dot? Disa minuta secili.",
 "minuta"
 ],
 [
 33.063,
-38.25,
-"E dëgjon ezanin nga xhamia afër, e prapë je dembel.",
+36.037,
+"E dëgjon ezanin nga xhamia afër,",
 "dëgjon"
 ],
 [
+36.037,
 38.25,
-46.853,
-"Frikësoju qëndrimit para Allahut. Si do të përgjigjem para Tij? Po shikon diçka që s'duhet ta shikosh?",
+"e prapë je dembel.",
+"dembel"
+],
+[
+38.25,
+41.106,
+"Frikësoju qëndrimit para Allahut.",
+"Frikësoju"
+],
+[
+41.106,
+44.01,
+"Si do të përgjigjem para Tij?",
 "përgjigjem"
 ],
 [
+44.01,
 46.853,
-53.71,
-"S'ka rëndësi a je në incognito. Allahu të sheh, dhe do të japësh llogari Ditën e Gjykimit.",
+"Po shikon diçka që s'duhet ta shikosh?",
+"s'duhet"
+],
+[
+46.853,
+49.243,
+"S'ka rëndësi a je në incognito.",
 "incognito"
 ],
 [
+49.243,
+50.43,
+"Allahu të sheh,",
+"Allahu"
+],
+[
+50.43,
 53.71,
-62.127,
-"Disiplinohu. Kjo është gjëja e parë: frikësoju Allahut. Mbaje gjithmonë në mend",
+"dhe do të japësh llogari Ditën e Gjykimit.",
+"Gjykimit"
+],
+[
+53.71,
+57.76,
+"Disiplinohu. Kjo është gjëja e parë:",
 "Disiplinohu"
+],
+[
+57.76,
+62.127,
+"frikësoju Allahut. Mbaje gjithmonë në mend",
+"frikësoju"
 ],
 [
 62.127,
@@ -1961,8 +2683,14 @@
 ],
 [
 66.541,
+70.5,
+"pyesë për këtë kohë: çfarë po bëje?",
+"pyesë"
+],
+[
+70.5,
 72.93,
-"pyesë për këtë kohë: çfarë po bëje? Çfarë ishte më e rëndësishme?",
+"Çfarë ishte më e rëndësishme?",
 "rëndësishme"
 ]
 ],
@@ -2012,8 +2740,7 @@
 683.7
 ]
 ],
-"name": "46. Shtyp snooze dhe e humb sabahun",
-"skip": true
+"name": "46. Shtyp snooze dhe e humb sabahun"
 },
 {
 "id": "H3",
@@ -2279,33 +3006,50 @@
 127.3
 ]
 ],
-"name": "47. Vëllai që më pagoi darkën",
-"skip": true
+"name": "47. Vëllai që më pagoi darkën"
 },
 {
 "id": "U4",
 "srcname": "musa",
 "page": "islam",
 "dur": 80.85,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.2,
-10.678,
-"Musai thotë: tregohu, dil përpara. Turpi! Ky njeri kupton se fajtori jam unë.",
+5.857,
+"Musai thotë: tregohu, dil përpara. Turpi!",
 "tregohu"
 ],
 [
+5.857,
 10.678,
+"Ky njeri kupton se fajtori jam unë.",
+"fajtori"
+],
+[
+10.678,
+12.064,
+"Për fat të keq,",
+null
+],
+[
+12.064,
 16.44,
-"Për fat të keq, diçka që shumica prej nesh s'jemi gati ta bëjmë.",
+"diçka që shumica prej nesh s'jemi gati ta bëjmë.",
 "shumica"
 ],
 [
 19.74,
-25.064,
-"Njeriu pendohet, i bën teube Allahut, por nuk i tregohet Musait.",
+22.99,
+"Njeriu pendohet, i bën teube Allahut,",
 "pendohet"
+],
+[
+22.99,
+25.064,
+"por nuk i tregohet Musait.",
+"tregohet"
 ],
 [
 25.064,
@@ -2333,8 +3077,14 @@
 ],
 [
 49.41,
+50.505,
+"Më the që ka një mëkatar.",
+"mëkatar"
+],
+[
+50.505,
 52.91,
-"Më the që ka një mëkatar. Kërkova që mëkatari të dalë, askush s'doli.",
+"Kërkova që mëkatari të dalë, askush s'doli.",
 "mëkatari"
 ],
 [
@@ -2345,14 +3095,26 @@
 ],
 [
 58.53,
+61.938,
+"Tani dëgjo çfarë i thotë Allahu: o Musa,",
+"Allahu"
+],
+[
+61.938,
 65.26,
-"Tani dëgjo çfarë i thotë Allahu: o Musa, e ndalova shiun vetëm për shkak të tij.",
+"e ndalova shiun vetëm për shkak të tij.",
 "ndalova"
 ],
 [
 65.26,
+69.75,
+"Por ai njeri u kthye tek Unë e më kërkoi falje.",
+"kërkoi"
+],
+[
+69.75,
 71.364,
-"Por ai njeri u kthye tek Unë e më kërkoi falje. Ia pranova teuben,",
+"Ia pranova teuben,",
 "pranova"
 ],
 [
@@ -2416,13 +3178,25 @@
 "srcname": "over",
 "page": "islam",
 "dur": 85.14,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.2,
-6.84,
-"Musai i beson Allahut dhe e hedh shkopin. Por çfarë ndodh? Allahu më tha ta hedh shkopin,",
+3.299,
+"Musai i beson Allahut dhe e hedh shkopin.",
 "Allahut"
+],
+[
+3.299,
+4.531,
+"Por çfarë ndodh?",
+"çfarë"
+],
+[
+4.531,
+6.84,
+"Allahu më tha ta hedh shkopin,",
+"shkopin"
 ],
 [
 6.84,
@@ -2432,15 +3206,33 @@
 ],
 [
 11.301,
-15.75,
-"Allahu ma urdhëroi, me siguri fundi do të jetë i ëmbël e i bukur.",
+13.812,
+"Allahu ma urdhëroi, me siguri fundi do",
 "urdhëroi"
 ],
 [
+13.812,
 15.75,
-25.13,
-"Jo, kthehet në gjarpër. Sepse ndonjëherë Allahu na cakton gjëra që na frikësojnë.",
+"të jetë i ëmbël e i bukur.",
+"ëmbël"
+],
+[
+15.75,
+18.45,
+"Jo, kthehet në gjarpër.",
+"kthehet"
+],
+[
+18.45,
+21.328,
+"Sepse ndonjëherë Allahu na",
 "ndonjëherë"
+],
+[
+21.328,
+25.13,
+"cakton gjëra që na frikësojnë.",
+"frikësojnë"
 ],
 [
 25.13,
@@ -2450,15 +3242,33 @@
 ],
 [
 28.001,
+30.326,
+"një divorc që s'e prisnim,",
+"prisnim"
+],
+[
+30.326,
+33.143,
+"një borxh që duhet ta paguajmë.",
+"paguajmë"
+],
+[
+33.143,
 36.37,
-"një divorc që s'e prisnim, një borxh që duhet ta paguajmë. Sprova, vështirësi, fatkeqësi.",
+"Sprova, vështirësi, fatkeqësi.",
 "vështirësi"
 ],
 [
 36.37,
-40.81,
-"Dhe ndërsa gjarpri të shikon në sy, ndërsa sprova të shikon në sy,",
+38.761,
+"Dhe ndërsa gjarpri të shikon në sy,",
 "gjarpri"
+],
+[
+38.761,
+40.81,
+"ndërsa sprova të shikon në sy,",
+"ndërsa"
 ],
 [
 40.81,
@@ -2468,33 +3278,75 @@
 ],
 [
 44.56,
+45.87,
+"besoje Mua e të mos i",
+"besoje"
+],
+[
+45.87,
 48.57,
-"besoje Mua e të mos i besoje asgjë tjetër në këtë botë.",
+"besoje asgjë tjetër në këtë botë.",
 "besoje"
 ],
 [
 48.57,
-55.81,
-"Mësimi i dytë. Kur të dërgoj vështirësi, kur të dërgoj fatkeqësi, kur e shikon vdekjen në sy,",
+52.01,
+"Mësimi i dytë. Kur të dërgoj vështirësi,",
 "vështirësi"
 ],
 [
+52.01,
+53.644,
+"kur të dërgoj fatkeqësi,",
+"fatkeqësi"
+],
+[
+53.644,
 55.81,
-67.49,
-"kur e shikon gjarprin me gjuhën që fërshëllen, dua ta kapësh gjarprin. Kape dhe mos ki frikë.",
+"kur e shikon vdekjen në sy,",
+"vdekjen"
+],
+[
+55.81,
+61.68,
+"kur e shikon gjarprin me gjuhën që fërshëllen,",
 "fërshëllen"
 ],
 [
+61.68,
+67.49,
+"dua ta kapësh gjarprin. Kape dhe mos ki frikë.",
+"gjarprin"
+],
+[
 71.99,
+75.811,
+"Më beso. Do ta largoj helmin, do ta largoj.",
+"largoj"
+],
+[
+75.811,
 79.454,
-"Më beso. Do ta largoj helmin, do ta largoj. Por duhet t'i përqafosh sfidat, dhimbjen,",
+"Por duhet t'i përqafosh sfidat, dhimbjen,",
 "përqafosh"
 ],
 [
 79.454,
-84.79,
-"armiqtë. Sepse duhet ta kuptosh që kontrollin e kam Unë, jo ti.",
+82.201,
+"armiqtë. Sepse duhet ta kuptosh",
+"armiqtë"
+],
+[
+82.201,
+84.328,
+"që kontrollin e kam Unë,",
 "kontrollin"
+],
+[
+84.328,
+84.828,
+"jo ti.",
+null
 ]
 ],
 "zooms": [
@@ -2537,39 +3389,62 @@
 1042.6
 ]
 ],
-"name": "49. Allahu na dërgon gjarpërinj",
-"skip": true
+"name": "49. Allahu na dërgon gjarpërinj"
 },
 {
 "id": "L4",
 "srcname": "love",
 "page": "islam",
 "dur": 65.9,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.21,
-6.92,
-"Për ta vlerësuar këtë, të duhet pak kohë vetëm. Është e vështirë,",
+2.492,
+"Për ta vlerësuar këtë,",
 "vlerësuar"
 ],
 [
+2.492,
 6.92,
-14.29,
-"për shkak të telefonave. Nuk na lënë rehat. Nuk je kurrë vetëm.",
+"të duhet pak kohë vetëm. Është e vështirë,",
+"vështirë"
+],
+[
+6.92,
+11.746,
+"për shkak të telefonave. Nuk na lënë rehat.",
 "telefonave"
 ],
 [
+11.746,
 14.29,
-20.367,
-"Më parë rrije në një dhomë pritjeje gjysmë ore vetëm. Udhëtoje me deve 10,",
+"Nuk je kurrë vetëm.",
+"kurrë"
+],
+[
+14.29,
+18.702,
+"Më parë rrije në një dhomë pritjeje gjysmë ore vetëm.",
 "pritjeje"
 ],
 [
+18.702,
 20.367,
-28.226,
-"15, 20 ditë vetëm. Askush s'të shqetësonte, pa njoftime. Sot s'kemi kohë për veten,",
+"Udhëtoje me deve 10,",
+"Udhëtoje"
+],
+[
+20.367,
+24.488,
+"15, 20 ditë vetëm. Askush s'të shqetësonte,",
 "shqetësonte"
+],
+[
+24.488,
+28.226,
+"pa njoftime. Sot s'kemi kohë për veten,",
+"njoftime"
 ],
 [
 28.226,
@@ -2579,20 +3454,44 @@
 ],
 [
 34.45,
-43.219,
-"Madje sapo hapim telefonin, Facebook, Instagram, TikTok, çfarë shohim? Atë që Allahu s'na e dha ne,",
+37.821,
+"Madje sapo hapim telefonin, Facebook,",
 "telefonin"
 ],
 [
+37.821,
+40.719,
+"Instagram, TikTok, çfarë shohim?",
+"Instagram"
+],
+[
+40.719,
 43.219,
+"Atë që Allahu s'na e dha ne,",
+"Allahu"
+],
+[
+43.219,
+47.287,
+"por ia dha dikujt tjetër. Shiko atë makinë,",
+"dikujt"
+],
+[
+47.287,
 51.39,
-"por ia dha dikujt tjetër. Shiko atë makinë, atë ëmbëltore. Shiko ku janë. Marok, Spanjë.",
+"atë ëmbëltore. Shiko ku janë. Marok, Spanjë.",
 "ëmbëltore"
 ],
 [
 52.22,
+56.005,
+"Je vazhdimisht i ekspozuar ndaj asaj që s'e ke.",
+"vazhdimisht"
+],
+[
+56.005,
 59.386,
-"Je vazhdimisht i ekspozuar ndaj asaj që s'e ke. Kështu rritet mosmirënjohja ndaj Allahut.",
+"Kështu rritet mosmirënjohja ndaj Allahut.",
 "mosmirënjohja"
 ],
 [
@@ -2648,20 +3547,25 @@
 160.3
 ]
 ],
-"name": "50. Telefoni nuk të lë vetëm",
-"skip": true
+"name": "50. Telefoni nuk të lë vetëm"
 },
 {
 "id": "SU4",
 "srcname": "sunnah",
 "page": "islam",
 "dur": 60.22,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
+5.899,
+"E dyta: e ndalon nefsin nga epshet.",
+"ndalon"
+],
+[
+5.899,
 14.515,
-"E dyta: e ndalon nefsin nga epshet. Kjo është e rëndësishme. Kur vërtet s'do të ngrihesh,",
+"Kjo është e rëndësishme. Kur vërtet s'do të ngrihesh,",
 "rëndësishme"
 ],
 [
@@ -2678,8 +3582,14 @@
 ],
 [
 28.043,
+31.426,
+"që s'do ta hipë njeri? Zbute atë epsh.",
+"njeri"
+],
+[
+31.426,
 34.186,
-"që s'do ta hipë njeri? Zbute atë epsh. Merre nën kontroll. Ule poshtë.",
+"Merre nën kontroll. Ule poshtë.",
 "kontroll"
 ],
 [
@@ -2690,20 +3600,38 @@
 ],
 [
 40.67,
+43.71,
+"Shtyje veten, njësoj si me kalin.",
+"Shtyje"
+],
+[
+43.71,
 47.211,
-"Shtyje veten, njësoj si me kalin. Kur je në palestër e fillon të dhembë,",
+"Kur je në palestër e fillon të dhembë,",
 "palestër"
 ],
 [
 47.211,
+49.82,
+"çfarë bën? Shtyn veten.",
+"çfarë"
+],
+[
+49.82,
 53.95,
-"çfarë bën? Shtyn veten. I thyen muskujt që të kthehen më të fortë.",
+"I thyen muskujt që të kthehen më të fortë.",
 "muskujt"
 ],
 [
 53.95,
+57.635,
+"Kështu vendos. Nefsi do të thotë: jo, sot jam dembel.",
+"Kështu"
+],
+[
+57.635,
 59.87,
-"Kështu vendos. Nefsi do të thotë: jo, sot jam dembel. Jo, atëherë sot do të bëj dyfish.",
+"Jo, atëherë sot do të bëj dyfish.",
 "atëherë"
 ]
 ],
@@ -2753,63 +3681,140 @@
 799.7
 ]
 ],
-"name": "51. Zbute nefsin si kalin e egër",
-"skip": true
+"name": "51. Zbute nefsin si kalin e egër"
 },
 {
 "id": "H4",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 68.74,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.57,
-10.04,
-"Shumë nga ata që e kanë pranuar Islamin më thonë: vallahi,",
+3.379,
+"Shumë nga ata që e",
+"Shumë"
+],
+[
+3.379,
+8.66,
+"kanë pranuar Islamin më thonë:",
 "pranuar"
 ],
 [
+8.66,
 10.04,
-20.79,
-"kur e lexova Kuranin për herë të parë pa paragjykime, me zemër të hapur,",
+"vallahi,",
+"vallahi"
+],
+[
+10.04,
+13.764,
+"kur e lexova Kuranin për",
+"Kuranin"
+],
+[
+13.764,
+18.109,
+"herë të parë pa paragjykime,",
 "paragjykime"
 ],
 [
+18.109,
+20.79,
+"me zemër të hapur,",
+"zemër"
+],
+[
 23.16,
-33.81,
-"pas disa faqesh filluam të ndjenim sikur Kurani po na lexonte ne. Kurani të lexon ty. Kurani të lexon ty.",
+26.537,
+"pas disa faqesh filluam të ndjenim",
 "filluam"
 ],
 [
+26.537,
+29.89,
+"sikur Kurani po na lexonte ne.",
+"lexonte"
+],
+[
+29.89,
 33.81,
-43.57,
-"Ky Kuran është udhëzuesi. Është shërim për ata që e pranojnë, që besojnë në të, që e lënë t'u flasë.",
+"Kurani të lexon ty. Kurani të lexon ty.",
+"Kurani"
+],
+[
+33.81,
+36.271,
+"Ky Kuran është udhëzuesi.",
 "udhëzuesi"
 ],
 [
+36.99,
+39.861,
+"Është shërim për ata që e pranojnë,",
+"pranojnë"
+],
+[
+39.861,
+43.57,
+"që besojnë në të, që e lënë t'u flasë.",
+"besojnë"
+],
+[
 44.51,
-51.729,
-"Por nëse i afrohesh Kuranit për ta kritikuar, sikur di më mirë,",
+49.7,
+"Por nëse i afrohesh Kuranit për ta kritikuar,",
 "kritikuar"
 ],
 [
+49.7,
 51.729,
+"sikur di më mirë,",
+"sikur"
+],
+[
+51.729,
+54.17,
+"Kurani nuk do të hapet para teje.",
+"Kurani"
+],
+[
+54.17,
 56.89,
-"Kurani nuk do të hapet para teje. Do të sfidojë. Do të zemërojë.",
+"Do të sfidojë. Do të zemërojë.",
 "zemërojë"
 ],
 [
 56.89,
-60.172,
-"Kurani mund të jetë dëshmitar për ty ose kundër teje.",
+58.72,
+"Kurani mund të jetë dëshmitar",
 "dëshmitar"
 ],
 [
+58.72,
 60.172,
-68.39,
-"Por nuk do të negociojë me ty. Kurani është për zemrën, prandaj zemra duhet të hapet.",
+"për ty ose kundër teje.",
+"kundër"
+],
+[
+60.172,
+63.128,
+"Por nuk do të negociojë me ty.",
 "negociojë"
+],
+[
+63.128,
+65.538,
+"Kurani është për zemrën,",
+"Kurani"
+],
+[
+65.538,
+68.39,
+"prandaj zemra duhet të hapet.",
+"prandaj"
 ]
 ],
 "zooms": [
@@ -2964,8 +3969,7 @@
 238.3
 ]
 ],
-"name": "52. Kurani të lexon ty",
-"skip": true
+"name": "52. Kurani të lexon ty"
 },
 {
 "id": "U5",
@@ -3113,54 +4117,102 @@
 "srcname": "over",
 "page": "islam",
 "dur": 79.22,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
-9.73,
-"Çfarë bëri Musai? E kapi gjarprin? Jo. U kthye dhe iku. U kthye e vrapoi.",
+5.4,
+"Çfarë bëri Musai? E kapi gjarprin? Jo.",
 "gjarprin"
 ],
 [
+5.4,
+9.73,
+"U kthye dhe iku. U kthye e vrapoi.",
+"vrapoi"
+],
+[
 10.9,
-17.167,
-"Kështu bëjmë edhe ne kur përballemi me fatkeqësi. E kemi aq të vështirë t'i besojmë Allahut,",
+14.251,
+"Kështu bëjmë edhe ne kur përballemi me fatkeqësi.",
 "përballemi"
 ],
 [
+14.251,
 17.167,
+"E kemi aq të vështirë t'i besojmë Allahut,",
+"vështirë"
+],
+[
+17.167,
+18.918,
+"saqë kur vjen një sprovë,",
+"sprovë"
+],
+[
+18.918,
 21.73,
-"saqë kur vjen një sprovë, kur shohim padrejtësi e vështirësi, ikim.",
+"kur shohim padrejtësi e vështirësi, ikim.",
 "padrejtësi"
 ],
 [
 22.45,
+27.913,
+"Si ikin njerëzit e shekullit 21 nga sprovat e tyre?",
+"shekullit"
+],
+[
+27.913,
 33.161,
-"Si ikin njerëzit e shekullit 21 nga sprovat e tyre? Cila është forma më e zakonshme e arratisjes sot?",
+"Cila është forma më e zakonshme e arratisjes sot?",
 "arratisjes"
 ],
 [
 33.161,
-45.7,
-"Argëtimi. Një i ri mesatarisht kalon tri orë në ditë para ekranit.",
+39.89,
+"Argëtimi. Një i ri mesatarisht kalon",
 "mesatarisht"
 ],
 [
+39.89,
 45.7,
-55.063,
-"Pse? Pse e kanë mendjen të mjegulluar? Pse bëjnë scroll pa fund? Pse kalojnë nga video në video,",
+"tri orë në ditë para ekranit.",
+"ekranit"
+],
+[
+45.7,
+49.391,
+"Pse? Pse e kanë mendjen të mjegulluar?",
 "mjegulluar"
 ],
 [
+49.391,
 55.063,
+"Pse bëjnë scroll pa fund? Pse kalojnë nga video në video,",
+"kalojnë"
+],
+[
+55.063,
+56.77,
+"episod pas episodi?",
+"episodi"
+],
+[
+56.77,
 61.16,
-"episod pas episodi? Sepse është e frikshme ta shikosh jetën në sy.",
+"Sepse është e frikshme ta shikosh jetën në sy.",
 "frikshme"
 ],
 [
 61.16,
+63.801,
+"Pra çfarë është më e lehtë?",
+"çfarë"
+],
+[
+64.82,
 67.863,
-"Pra çfarë është më e lehtë? Le të arratisem në një botë imagjinare,",
+"Le të arratisem në një botë imagjinare,",
 "imagjinare"
 ],
 [
@@ -3171,8 +4223,14 @@
 ],
 [
 71.94,
+75.029,
+"ndoshta dhimbjet e mia do të largohen.",
+"dhimbjet"
+],
+[
+75.029,
 78.87,
-"ndoshta dhimbjet e mia do të largohen. Kështu ikim drejt maleve. Ikim drejt telefonave.",
+"Kështu ikim drejt maleve. Ikim drejt telefonave.",
 "telefonave"
 ]
 ],
@@ -3216,38 +4274,67 @@
 200.1
 ]
 ],
-"name": "54. Ikim drejt telefonave",
-"skip": true
+"name": "54. Ikim drejt telefonave"
 },
 {
 "id": "L5",
 "srcname": "love",
 "page": "islam",
 "dur": 79.32,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.21,
+3.301,
+"Imagjino që të ka vdekur babai apo nëna.",
+"Imagjino"
+],
+[
+3.301,
 6.856,
-"Imagjino që të ka vdekur babai apo nëna. Allahu ua dhëntë jetë të gjatë prindërve tuaj.",
+"Allahu ua dhëntë jetë të gjatë prindërve tuaj.",
 "prindërve"
 ],
 [
 6.856,
+8.273,
+"Dhe kur vdesin,",
+"vdesin"
+],
+[
+8.273,
+11.956,
+"gjen disa letra në një kuti të mbyllur.",
+"mbyllur"
+],
+[
+11.956,
 13.625,
-"Dhe kur vdesin, gjen disa letra në një kuti të mbyllur. Letra drejtuar ty:",
+"Letra drejtuar ty:",
 "drejtuar"
 ],
 [
 13.625,
+15.38,
+"biri im, bija ime.",
+"biri"
+],
+[
+15.38,
 18.61,
-"biri im, bija ime. Në to kanë lënë këshillat e gjithë jetës.",
+"Në to kanë lënë këshillat e gjithë jetës.",
 "këshillat"
 ],
 [
 19.99,
+21.494,
+"Çfarë do të bësh me ato letra?",
+"Çfarë"
+],
+[
+21.494,
 22.748,
-"Çfarë do të bësh me ato letra? Do t'i hedhësh në plehra?",
+"Do t'i hedhësh në plehra?",
 "hedhësh"
 ],
 [
@@ -3258,39 +4345,87 @@
 ],
 [
 25.818,
-29.65,
-"vend të sigurt. Sa herë të kujtosh prindërit, do t'i lexosh sërish.",
+28.472,
+"vend të sigurt. Sa herë të kujtosh prindërit,",
 "prindërit"
 ],
 [
+28.472,
+29.65,
+"do t'i lexosh sërish.",
+"lexosh"
+],
+[
 30.69,
-46.272,
-"A e di çfarë është Kurani? Është një letër nga Allahu për ty.",
+37.442,
+"A e di çfarë është Kurani?",
 "Kurani"
 ],
 [
+37.442,
 46.272,
-56.0,
-"Allahu të ka lënë një letër. Një letër drejtuar ty e mua. Ato janë fjalët e Tij.",
+"Është një letër nga Allahu për ty.",
+"Allahu"
+],
+[
+46.272,
+49.667,
+"Allahu të ka lënë një letër.",
+"Allahu"
+],
+[
+49.667,
+53.129,
+"Një letër drejtuar ty e mua.",
 "drejtuar"
 ],
 [
+53.129,
 56.0,
-64.77,
-"Gjëja më e afërt me shoqërinë e Allahut është shoqëria e Kuranit. Sepse kur lexon Kuran,",
+"Ato janë fjalët e Tij.",
+"fjalët"
+],
+[
+56.0,
+58.792,
+"Gjëja më e afërt me shoqërinë",
 "shoqërinë"
 ],
 [
+58.792,
+62.15,
+"e Allahut është shoqëria e Kuranit.",
+"shoqëria"
+],
+[
+62.15,
 64.77,
-72.887,
-"Allahu të flet ty. Nëse do ta duash Allahun, mësohu t'i duash fjalët e Tij.",
+"Sepse kur lexon Kuran,",
+"Sepse"
+],
+[
+64.77,
+69.317,
+"Allahu të flet ty. Nëse do ta duash Allahun,",
 "Allahun"
 ],
 [
+70.14,
 72.887,
-78.97,
-"Kush s'ka lidhje me fjalët e Allahut, si mund të ketë lidhje me Allahun?",
+"mësohu t'i duash fjalët e Tij.",
+"mësohu"
+],
+[
+72.887,
+76.088,
+"Kush s'ka lidhje me fjalët e Allahut,",
 "Allahut"
+],
+[
+76.088,
+78.97,
+"si mund të ketë lidhje me Allahun?",
+"Allahun"
 ]
 ],
 "zooms": [
@@ -3339,15 +4474,14 @@
 993.0
 ]
 ],
-"name": "55. Kurani është letër nga Allahu",
-"skip": true
+"name": "55. Kurani është letër nga Allahu"
 },
 {
 "id": "SU6",
 "srcname": "sunnah",
 "page": "islam",
 "dur": 84.24,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.21,
@@ -3363,8 +4497,14 @@
 ],
 [
 22.09,
+26.519,
+"Më thanë: nëse e lë bimën pa kujdes,",
+"kujdes"
+],
+[
+26.519,
 33.64,
-"Më thanë: nëse e lë bimën pa kujdes, rezultati natyral është që do të rriten barërat e këqija,",
+"rezultati natyral është që do të rriten barërat e këqija,",
 "rezultati"
 ],
 [
@@ -3375,15 +4515,27 @@
 ],
 [
 38.19,
+39.854,
+"Kjo është e natyrshme.",
+"natyrshme"
+],
+[
+39.854,
 43.75,
-"Kjo është e natyrshme. Prandaj duhet të punosh vazhdimisht.",
+"Prandaj duhet të punosh vazhdimisht.",
 "vazhdimisht"
 ],
 [
 43.75,
-49.75,
-"E mbjell bimën, kthehesh, sheh barërat e këqija dhe i heq. E ujit,",
+46.006,
+"E mbjell bimën, kthehesh,",
 "kthehesh"
+],
+[
+46.006,
+49.75,
+"sheh barërat e këqija dhe i heq. E ujit,",
+"barërat"
 ],
 [
 49.75,
@@ -3393,9 +4545,15 @@
 ],
 [
 55.4,
-61.306,
-"Është e natyrshme të jesh dembel, të zgjedhësh gjënë më të lehtë,",
+58.285,
+"Është e natyrshme të jesh dembel,",
 "natyrshme"
+],
+[
+58.285,
+61.306,
+"të zgjedhësh gjënë më të lehtë,",
+"zgjedhësh"
 ],
 [
 61.306,
@@ -3405,8 +4563,14 @@
 ],
 [
 67.242,
+72.048,
+"Nëse s'ushtrohesh e s'kujdesesh për veten,",
+"s'ushtrohesh"
+],
+[
+72.048,
 76.45,
-"Nëse s'ushtrohesh e s'kujdesesh për veten, vetëm ha, do të bëhesh i pashëndetshëm.",
+"vetëm ha, do të bëhesh i pashëndetshëm.",
 "pashëndetshëm"
 ],
 [
@@ -3462,15 +4626,14 @@
 778.3
 ]
 ],
-"name": "56. Kopshti që lihet pas dore",
-"skip": true
+"name": "56. Kopshti që lihet pas dore"
 },
 {
 "id": "H5",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 69.34,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -3480,39 +4643,75 @@
 ],
 [
 3.131,
+6.28,
+"në fillim të Kuranit, Allahu të kujton:",
+"Kuranit"
+],
+[
+6.28,
 8.99,
-"në fillim të Kuranit, Allahu të kujton: Elhamdu, falënderim e mirënjohje.",
+"Elhamdu, falënderim e mirënjohje.",
 "falënderim"
 ],
 [
 8.99,
+12.63,
+"Elhamdu për babain që Allahu ma dha.",
+"Elhamdu"
+],
+[
+12.63,
 16.535,
-"Elhamdu për babain që Allahu ma dha. Po, nuk është i përsosur, por elhamdu.",
+"Po, nuk është i përsosur, por elhamdu.",
 "përsosur"
 ],
 [
 16.535,
-27.27,
-"Jam mirënjohës për nënën time, që është nëna ime. Për fëmijët, gruan, shokët, pamjen, makinën, paratë.",
+21.52,
+"Jam mirënjohës për nënën time, që është nëna ime.",
 "mirënjohës"
 ],
 [
+21.52,
 27.27,
-34.692,
-"Papritur pa mirënjohje në gjithçka rreth tij. Filloi të shihte gjithë begatitë që i merrte si të mirëqena.",
+"Për fëmijët, gruan, shokët, pamjen, makinën, paratë.",
+"fëmijët"
+],
+[
+27.27,
+30.451,
+"Papritur pa mirënjohje në gjithçka rreth tij.",
 "mirënjohje"
 ],
 [
+30.451,
 34.692,
-46.37,
-"Allahu kurrë s'e kishte lënë. Elhamdulilah. Falënderim jo për atë që bëre ti, por për Allahun.",
+"Filloi të shihte gjithë begatitë që i merrte si të mirëqena.",
+"begatitë"
+],
+[
+34.692,
+40.02,
+"Allahu kurrë s'e kishte lënë. Elhamdulilah.",
 "Elhamdulilah"
 ],
 [
+40.02,
 46.37,
-51.694,
-"Vëllezër e motra, a e dini çfarë po bën Allahu këtu? Po ju lidh me Veten.",
+"Falënderim jo për atë që bëre ti, por për Allahun.",
+"Falënderim"
+],
+[
+46.37,
+50.215,
+"Vëllezër e motra, a e dini çfarë po bën Allahu këtu?",
 "Vëllezër"
+],
+[
+50.215,
+51.694,
+"Po ju lidh me Veten.",
+"Veten"
 ],
 [
 51.694,
@@ -3534,9 +4733,15 @@
 ],
 [
 64.11,
-68.99,
-"Është me qëllim. Ti je i rëndësishëm. Thjesht duhet ta kuptosh.",
+67.058,
+"Është me qëllim. Ti je i rëndësishëm.",
 "rëndësishëm"
+],
+[
+67.058,
+68.99,
+"Thjesht duhet ta kuptosh.",
+"Thjesht"
 ]
 ],
 "zooms": [
@@ -3687,32 +4892,55 @@
 794.6
 ]
 ],
-"name": "57. Mos shiko atë që s'e ke",
-"skip": true
+"name": "57. Mos shiko atë që s'e ke"
 },
 {
 "id": "O6",
 "srcname": "over",
 "page": "islam",
 "dur": 66.64,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.88,
-7.435,
-"O Musa, do ta dish sekretin e fitores? Sekretin për ta rrëzuar tiranin,",
+4.132,
+"O Musa, do ta dish sekretin e fitores?",
 "sekretin"
 ],
 [
+4.132,
 7.435,
-14.84,
-"për t'i dhënë fund shtypjes së viteve e shekujve? Do ta dish sekretin, o Musa?",
+"Sekretin për ta rrëzuar tiranin,",
+"Sekretin"
+],
+[
+7.435,
+9.123,
+"për t'i dhënë fund",
+"dhënë"
+],
+[
+9.123,
+11.937,
+"shtypjes së viteve e shekujve?",
 "shtypjes"
 ],
 [
+11.937,
 14.84,
+"Do ta dish sekretin, o Musa?",
+"sekretin"
+],
+[
+14.84,
+18.006,
+"Nuk është te mjetet. Nuk është te armët.",
+"mjetet"
+],
+[
+18.006,
 20.004,
-"Nuk është te mjetet. Nuk është te armët. Nuk është te strategjitë.",
+"Nuk është te strategjitë.",
 "strategjitë"
 ],
 [
@@ -3723,33 +4951,69 @@
 ],
 [
 24.29,
+28.543,
+"Mbaji ajetet e Mia me vete kudo që shkon,",
+"ajetet"
+],
+[
+28.543,
 33.14,
-"Mbaji ajetet e Mia me vete kudo që shkon, dhe mos e lër kurrë përmendjen e emrit Tim.",
+"dhe mos e lër kurrë përmendjen e emrit Tim.",
 "përmendjen"
 ],
 [
 33.14,
+35.439,
+"Do të të çoj përtej çdo hapi.",
+"përtej"
+],
+[
+36.72,
 38.71,
-"Do të të çoj përtej çdo hapi. Ky ishte kampi stërvitor i Musait a.s.",
+"Ky ishte kampi stërvitor i Musait a.s.",
 "stërvitor"
 ],
 [
 39.66,
-50.391,
-"Dhe ishte kjo stërvitje që, ditën kur qëndroi para detit me ushtrinë e Faraonit pas shpine,",
+42.648,
+"Dhe ishte kjo stërvitje që,",
 "stërvitje"
 ],
 [
+42.648,
+46.145,
+"ditën kur qëndroi para detit",
+"qëndroi"
+],
+[
+46.145,
 50.391,
-56.869,
-"pavarësisht gjithçkaje, edukata e nënës dhe besimi te Allahu",
+"me ushtrinë e Faraonit pas shpine,",
+"ushtrinë"
+],
+[
+50.391,
+52.916,
+"pavarësisht gjithçkaje,",
 "pavarësisht"
 ],
 [
+52.916,
 56.869,
-66.29,
-"e bënë të thërrasë: Allahu është me mua. Ai do të më udhëzojë.",
+"edukata e nënës dhe besimi te Allahu",
+"edukata"
+],
+[
+56.869,
+63.086,
+"e bënë të thërrasë: Allahu është me mua.",
 "thërrasë"
+],
+[
+63.086,
+66.29,
+"Ai do të më udhëzojë.",
+"udhëzojë"
 ]
 ],
 "zooms": [
@@ -3798,8 +5062,7 @@
 410.2
 ]
 ],
-"name": "58. Sekreti i fitores",
-"skip": true
+"name": "58. Sekreti i fitores"
 },
 {
 "id": "SU7",
@@ -3909,44 +5172,79 @@
 576.0
 ]
 ],
-"name": "59. Pesë namazet janë orari yt",
-"skip": true
+"name": "59. Pesë namazet janë orari yt"
 },
 {
 "id": "H7",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 68.52,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
-10.536,
-"E dyta: bindja në besim. Nëse ndihesh i humbur, kthehu e mëso për besimin tënd.",
+6.66,
+"E dyta: bindja në besim. Nëse ndihesh i humbur,",
 "ndihesh"
 ],
 [
+6.66,
 10.536,
+"kthehu e mëso për besimin tënd.",
+"besimin"
+],
+[
+10.536,
+11.965,
+"Mëso kush është Allahu,",
+"Allahu"
+],
+[
+11.965,
 14.513,
-"Mëso kush është Allahu, kush janë melekët, kush janë pejgamberët,",
+"kush janë melekët, kush janë pejgamberët,",
 "pejgamberët"
 ],
 [
 14.513,
+17.357,
+"çfarë thotë Kurani. Pse falem?",
+"Kurani"
+],
+[
+17.357,
 20.81,
-"çfarë thotë Kurani. Pse falem? Çfarë është agjërimi? Kthehu e lexo.",
+"Çfarë është agjërimi? Kthehu e lexo.",
 "agjërimi"
 ],
 [
 20.81,
+23.706,
+"Kërko dije që t'i largosh dyshimet.",
+"dyshimet"
+],
+[
+24.75,
+25.709,
+"Pa kërkuar e pa pyetur,",
+"kërkuar"
+],
+[
+25.709,
 29.63,
-"Kërko dije që t'i largosh dyshimet. Pa kërkuar e pa pyetur, dyshimet s'largohen, e mbetesh i humbur.",
+"dyshimet s'largohen, e mbetesh i humbur.",
 "s'largohen"
 ],
 [
 29.63,
+32.823,
+"E treta: kthehu te detyrimet,",
+"detyrimet"
+],
+[
+32.823,
 36.346,
-"E treta: kthehu te detyrimet, pastaj shto ngadalë vullnetaret.",
+"pastaj shto ngadalë vullnetaret.",
 "vullnetaret"
 ],
 [
@@ -3957,8 +5255,14 @@
 ],
 [
 42.79,
+46.1,
+"Një motër më pyeti: ndihem e humbur.",
+"ndihem"
+],
+[
+46.1,
 49.172,
-"Një motër më pyeti: ndihem e humbur. Sa herë bëj mëkate, kthehem e ndihem fajtore.",
+"Sa herë bëj mëkate, kthehem e ndihem fajtore.",
 "kthehem"
 ],
 [
@@ -3975,8 +5279,14 @@
 ],
 [
 60.018,
+63.76,
+"Pastaj shto vullnetaret, sunetet.",
+"vullnetaret"
+],
+[
+63.76,
 68.17,
-"Pastaj shto vullnetaret, sunetet. Merr abdes vullnetarisht e fal dy rekate.",
+"Merr abdes vullnetarisht e fal dy rekate.",
 "vullnetarisht"
 ]
 ],
@@ -4128,50 +5438,103 @@
 919.3
 ]
 ],
-"name": "60. Fillo nga pesë namazet",
-"skip": true
+"name": "60. Fillo nga pesë namazet"
 },
 {
 "id": "H6",
 "srcname": "hidayah",
 "page": "islam",
 "dur": 64.51,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.2,
+3.794,
+"A doni ta dini çelësin e qiejve,",
+"çelësin"
+],
+[
+3.794,
 8.609,
-"A doni ta dini çelësin e qiejve, vëllezër e motra? Dera e qiejve ka një kod:",
+"vëllezër e motra? Dera e qiejve ka një kod:",
 "vëllezër"
 ],
 [
 8.609,
+12.77,
+"dy, katër, katër, tre, katër.",
+"katër"
+],
+[
+12.77,
 16.2,
-"dy, katër, katër, tre, katër. Këto janë pesë namazet e ditës.",
+"Këto janë pesë namazet e ditës.",
 "namazet"
 ],
 [
 16.2,
-21.66,
-"Dy rekate sabahu, katër dreka, katër ikindia, tre akshami e katër jacia.",
+19.699,
+"Dy rekate sabahu, katër dreka, katër ikindia,",
 "ikindia"
 ],
 [
+19.699,
+21.66,
+"tre akshami e katër jacia.",
+"akshami"
+],
+[
 22.56,
-31.341,
-"Por do t'ju tregoj çelësin mes teje dhe qiejve. Unë e quaj dy, dy, dy, dy. Dy rekate.",
+24.498,
+"Por do t'ju tregoj",
+"tregoj"
+],
+[
+24.498,
+27.482,
+"çelësin mes teje dhe qiejve.",
 "çelësin"
 ],
 [
+27.482,
 31.341,
+"Unë e quaj dy, dy, dy, dy. Dy rekate.",
+"rekate"
+],
+[
+31.341,
+37.35,
+"Dy pika lot. Në orën dy të natës.",
+"natës"
+],
+[
+37.35,
 43.96,
-"Dy pika lot. Në orën dy të natës. Për dy minuta. Ky është çelësi i qiejve.",
+"Për dy minuta. Ky është çelësi i qiejve.",
 "minuta"
 ],
 [
 43.96,
+46.756,
+"Bëjeni këtë herë pas here natën,",
+"Bëjeni"
+],
+[
+46.756,
+48.838,
+"dhe shikoni si ju hapen",
+"shikoni"
+],
+[
+48.838,
+51.372,
+"dyert e si ju vjen udhëzimi,",
+"udhëzimi"
+],
+[
+51.372,
 52.2,
-"Bëjeni këtë herë pas here natën, dhe shikoni si ju hapen dyert e si ju vjen udhëzimi, inshallah.",
+"inshallah.",
 "inshallah"
 ],
 [
@@ -4182,9 +5545,15 @@
 ],
 [
 58.474,
-64.16,
-"të thotë sinqeritet. Në orën dy të natës. Për dy minuta.",
+63.22,
+"të thotë sinqeritet. Në orën dy të natës.",
 "sinqeritet"
+],
+[
+63.22,
+64.16,
+"Për dy minuta.",
+"minuta"
 ]
 ],
 "zooms": [
@@ -4329,8 +5698,7 @@
 720.9
 ]
 ],
-"name": "61. Çelësi i qiejve: dy, dy, dy, dy",
-"skip": true
+"name": "61. Çelësi i qiejve: dy, dy, dy, dy"
 },
 {
 "id": "F1",
@@ -4595,26 +5963,37 @@
 5.98
 ]
 ],
-"name": "25. Jeta godet më fort se kushdo",
-"skip": true
+"name": "25. Jeta godet më fort se kushdo"
 },
 {
 "id": "K1",
 "srcname": "khabib",
 "page": "motiv",
 "dur": 79.5,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.24,
+2.12,
+"Çdo burrë është i varur nga diçka:",
+"burrë"
+],
+[
+2.12,
 4.496,
-"Çdo burrë është i varur nga diçka: dikush nga duhani, dikush nga pija, dikush nga vajzat,",
+"dikush nga duhani, dikush nga pija, dikush nga vajzat,",
 "dikush"
 ],
 [
 4.496,
+5.615,
+"dikush humb kohë.",
+"dikush"
+],
+[
+5.615,
 8.773,
-"dikush humb kohë. Por burri i vërtetë është i varur nga disiplina:",
+"Por burri i vërtetë është i varur nga disiplina:",
 "disiplina"
 ],
 [
@@ -4625,27 +6004,51 @@
 ],
 [
 11.97,
-18.05,
-"Disiplinës s'i duhet motivim, disiplina lëviz pa ndjenja. Disiplina thotë: shkoj gjithsesi,",
+15.73,
+"Disiplinës s'i duhet motivim, disiplina lëviz pa ndjenja.",
 "Disiplinës"
 ],
 [
+15.73,
 18.05,
+"Disiplina thotë: shkoj gjithsesi,",
+"Disiplina"
+],
+[
+18.05,
+19.769,
+"edhe i lodhur, edhe i vetëm.",
+"lodhur"
+],
+[
+19.769,
 22.53,
-"edhe i lodhur, edhe i vetëm. Disiplina është varësia më e mirë.",
+"Disiplina është varësia më e mirë.",
 "Disiplina"
 ],
 [
 22.53,
+26.98,
+"Do jetë të fortë? Disiplina e ndërton. Do qetësi?",
+"Disiplina"
+],
+[
+26.98,
 31.33,
-"Do jetë të fortë? Disiplina e ndërton. Do qetësi? Disiplina e mbron. Do respekt? Disiplina e fiton.",
+"Disiplina e mbron. Do respekt? Disiplina e fiton.",
 "Disiplina"
 ],
 [
 31.33,
-34.694,
-"Nuk ka rrugë të shkurtër, vetëm punë. Bëhu burrë me kontroll,",
+32.93,
+"Nuk ka rrugë të shkurtër,",
 "shkurtër"
+],
+[
+32.93,
+34.694,
+"vetëm punë. Bëhu burrë me kontroll,",
+"kontroll"
 ],
 [
 34.694,
@@ -4655,33 +6058,63 @@
 ],
 [
 37.59,
+40.488,
+"Do jetë më të mirë? Fillo me zakone më të mira.",
+"zakone"
+],
+[
+40.488,
 43.45,
-"Do jetë më të mirë? Fillo me zakone më të mira. Disiplinë çdo ditë, derisa disiplina të bëhet ti.",
+"Disiplinë çdo ditë, derisa disiplina të bëhet ti.",
 "Disiplinë"
 ],
 [
 44.31,
-49.47,
-"Nëse lufton në UFC, duhet të mendosh se je më i miri. Nëse mendon: oh, jam numri 10,",
+47.59,
+"Nëse lufton në UFC, duhet të mendosh se je më i miri.",
 "mendosh"
 ],
 [
+47.59,
 49.47,
+"Nëse mendon: oh, jam numri 10,",
+"mendon"
+],
+[
+49.47,
+52.811,
+"jam numri 15, atëherë shko në shtëpi,",
+"atëherë"
+],
+[
+52.811,
 55.69,
-"jam numri 15, atëherë shko në shtëpi, ulu dhe shiko UFC në televizor.",
+"ulu dhe shiko UFC në televizor.",
 "televizor"
 ],
 [
 55.69,
+58.847,
+"Askush s'të detyron. Nëse s'do, mund të ikësh,",
+"detyron"
+],
+[
+58.847,
 61.181,
-"Askush s'të detyron. Nëse s'do, mund të ikësh, kthehu në Dagestan e rri me nënën.",
+"kthehu në Dagestan e rri me nënën.",
 "Dagestan"
 ],
 [
 61.181,
-65.97,
-"Ajo do të të japë mëngjes të mirë çdo ditë, e ti s'bën asgjë. Rri aty.",
+64.203,
+"Ajo do të të japë mëngjes të mirë çdo ditë,",
 "mëngjes"
+],
+[
+64.203,
+65.97,
+"e ti s'bën asgjë. Rri aty.",
+"s'bën"
 ],
 [
 66.71,
@@ -4891,27 +6324,44 @@
 9.44
 ]
 ],
-"name": "26. Disiplina është varësia më e mirë",
-"skip": true
+"name": "26. Disiplina është varësia më e mirë"
 },
 {
 "id": "S1",
 "srcname": "stress",
 "page": "motiv",
 "dur": 83.41,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.16,
+2.97,
+"Jeta ka të bëjë me ta gjetur rrugën,",
+"gjetur"
+],
+[
+2.97,
 4.846,
-"Jeta ka të bëjë me ta gjetur rrugën, s'ka rëndësi sa kohë të merr.",
+"s'ka rëndësi sa kohë të merr.",
 "rëndësi"
 ],
 [
 4.846,
-14.441,
-"Njoh njerëz që në 40, 42, 43 vjeç po derdhnin paratë e fundit në një biznes,",
+8.044,
+"Njoh njerëz që në 40, 42,",
+"njerëz"
+],
+[
+8.044,
+11.438,
+"43 vjeç po derdhnin paratë",
 "derdhnin"
+],
+[
+11.438,
+14.441,
+"e fundit në një biznes,",
+"fundit"
 ],
 [
 14.441,
@@ -4921,32 +6371,74 @@
 ],
 [
 19.75,
-27.016,
-"Thjesht duhet ta gjesh rrugën. Nuk është enigmë e lehtë, nuk është rrugë e lehtë.",
+22.56,
+"Thjesht duhet ta gjesh rrugën.",
 "Thjesht"
 ],
 [
+22.56,
+24.8,
+"Nuk është enigmë e lehtë,",
+"enigmë"
+],
+[
+24.8,
 27.016,
-34.86,
-"Ka ferra në rrugë, duhet t'i presësh vetë. Mund të të përdridhet këmba, duhet ta lidhësh vetë.",
+"nuk është rrugë e lehtë.",
+"rrugë"
+],
+[
+27.016,
+30.49,
+"Ka ferra në rrugë, duhet t'i presësh vetë.",
+"presësh"
+],
+[
+30.49,
+32.785,
+"Mund të të përdridhet këmba,",
 "përdridhet"
 ],
 [
+32.785,
 34.86,
+"duhet ta lidhësh vetë.",
+"lidhësh"
+],
+[
+34.86,
+36.78,
+"Por kjo është jeta: ta gjesh rrugën.",
+"rrugën"
+],
+[
+36.78,
 38.64,
-"Por kjo është jeta: ta gjesh rrugën. Thjesht gjeje, për sa kohë je i",
+"Thjesht gjeje, për sa kohë je i",
 "Thjesht"
 ],
 [
 38.64,
-42.07,
-"pasionuar për atë që bën e beson në veten. Kjo është këshilla ime.",
+40.566,
+"pasionuar për atë që bën e beson në veten.",
 "pasionuar"
 ],
 [
+40.566,
 42.07,
+"Kjo është këshilla ime.",
+"këshilla"
+],
+[
+42.07,
+44.35,
+"Mos thuaj: jam 25, jam 28,",
+"thuaj"
+],
+[
+44.35,
 47.97,
-"Mos thuaj: jam 25, jam 28, më duhet fëmijë, më duhet të vendosem,",
+"më duhet fëmijë, më duhet të vendosem,",
 "vendosem"
 ],
 [
@@ -4957,33 +6449,63 @@
 ],
 [
 51.9,
-56.8,
-"shkruajë më historinë e jetës së askujt. Je mirë. Merr kohën tënde.",
+55.08,
+"shkruajë më historinë e jetës së askujt.",
 "historinë"
 ],
 [
+55.08,
+56.8,
+"Je mirë. Merr kohën tënde.",
+"kohën"
+],
+[
 57.57,
+60.013,
+"Do të vijë një kohë kur është",
+"vijë"
+],
+[
+60.013,
 62.848,
-"Do të vijë një kohë kur është më lehtë të bësh gjënë e vogël,",
+"më lehtë të bësh gjënë e vogël,",
 "lehtë"
 ],
 [
 62.848,
+66.79,
+"gjënë meskine, ndoshta edhe gjënë e gabuar.",
+"meskine"
+],
+[
+66.79,
 68.899,
-"gjënë meskine, ndoshta edhe gjënë e gabuar. Por shumë më e vlefshme",
+"Por shumë më e vlefshme",
 "vlefshme"
 ],
 [
 68.899,
+73.39,
+"është të jesh njeriu më i madh,",
+"njeriu"
+],
+[
+73.39,
 77.878,
-"është të jesh njeriu më i madh, ta shërosh atë që ke kaluar dhe",
+"ta shërosh atë që ke kaluar dhe",
 "shërosh"
 ],
 [
 77.878,
-83.06,
-"të rindërtosh lidhjen me dikë që e di se e ke në zemër.",
+80.984,
+"të rindërtosh lidhjen me dikë që",
 "rindërtosh"
+],
+[
+80.984,
+83.06,
+"e di se e ke në zemër.",
+"zemër"
 ]
 ],
 "zooms": [
@@ -5185,27 +6707,38 @@
 1.27
 ]
 ],
-"name": "27. Kurrë s'është vonë",
-"skip": true
+"name": "27. Kurrë s'është vonë"
 },
 {
 "id": "N1",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 69.16,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.6,
-6.41,
-"Nëse ndryshon ti, gjithçka do të ndryshojë për ty. S'ke nevojë të ndryshosh atë që është jashtë.",
+3.3,
+"Nëse ndryshon ti, gjithçka do të ndryshojë për ty.",
 "ndryshojë"
 ],
 [
+3.3,
 6.41,
-11.43,
-"Mjafton të ndryshosh atë që është brenda. Për të pasur më shumë, duhet të bëhesh më shumë.",
+"S'ke nevojë të ndryshosh atë që është jashtë.",
 "ndryshosh"
+],
+[
+6.41,
+8.573,
+"Mjafton të ndryshosh atë që është brenda.",
+"ndryshosh"
+],
+[
+8.573,
+11.43,
+"Për të pasur më shumë, duhet të bëhesh më shumë.",
+"bëhesh"
 ],
 [
 12.25,
@@ -5215,9 +6748,21 @@
 ],
 [
 14.425,
-21.078,
-"dëshiro të ishe më i mirë. Mos dëshiro më pak probleme, dëshiro më shumë aftësi.",
+16.615,
+"dëshiro të ishe më i mirë.",
+"dëshiro"
+],
+[
+16.615,
+19.42,
+"Mos dëshiro më pak probleme,",
 "probleme"
+],
+[
+19.42,
+21.078,
+"dëshiro më shumë aftësi.",
+"dëshiro"
 ],
 [
 21.078,
@@ -5227,21 +6772,39 @@
 ],
 [
 24.39,
+29.875,
+"E di pse? S'ke guxim të jesh ai që do të jesh.",
+"guxim"
+],
+[
+29.875,
 33.69,
-"E di pse? S'ke guxim të jesh ai që do të jesh. Vetëm ata që rrezikojnë fitojnë.",
+"Vetëm ata që rrezikojnë fitojnë.",
 "rrezikojnë"
 ],
 [
 33.69,
+36.786,
+"Nëse je njësoj si gjithë të tjerët,",
+"njësoj"
+],
+[
+36.786,
 41.15,
-"Nëse je njësoj si gjithë të tjerët, nëse s'rrezikon më shumë se ata, s'mund të fitosh.",
+"nëse s'rrezikon më shumë se ata, s'mund të fitosh.",
 "s'rrezikon"
 ],
 [
 41.87,
-46.547,
-"Nëse bën saktësisht atë që bëjnë të gjithë, si mund të fitosh?",
+45.6,
+"Nëse bën saktësisht atë që bëjnë të gjithë,",
 "saktësisht"
+],
+[
+45.6,
+46.547,
+"si mund të fitosh?",
+"fitosh"
 ],
 [
 46.547,
@@ -5251,15 +6814,33 @@
 ],
 [
 52.1,
-59.193,
-"Kudo që të jesh, puno fort. Në podcast, punoj fort. Me ekipin, punoj fort.",
+56.11,
+"Kudo që të jesh, puno fort. Në podcast,",
 "podcast"
 ],
 [
+56.11,
 59.193,
-68.81,
-"Nuk njoh asnjë multimilioner të bërë vetë që s'ka punuar fort. Merr atë për të cilën punon.",
+"punoj fort. Me ekipin, punoj fort.",
+"ekipin"
+],
+[
+59.193,
+62.581,
+"Nuk njoh asnjë multimilioner të",
 "multimilioner"
+],
+[
+62.581,
+65.859,
+"bërë vetë që s'ka punuar fort.",
+"punuar"
+],
+[
+65.859,
+68.81,
+"Merr atë për të cilën punon.",
+"cilën"
 ]
 ],
 "zooms": [
@@ -5427,45 +7008,74 @@
 1.96
 ]
 ],
-"name": "28. Ndrysho veten, ndryshon gjithçka",
-"skip": true
+"name": "28. Ndrysho veten, ndryshon gjithçka"
 },
 {
 "id": "TK2",
 "srcname": "take",
 "page": "motiv",
 "dur": 84.34,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
-5.03,
-"E doje aq shumë sa e lëshove gjithë dëshirën. U bëre i fiksuar pas saj.",
+3.303,
+"E doje aq shumë sa e lëshove gjithë dëshirën.",
 "dëshirën"
 ],
 [
+3.303,
 5.03,
-12.612,
-"Nuk e imagjinove thjesht, i dhe aq shumë emocion, sa tani është në jetën tënde. Ishte një ëndërr,",
+"U bëre i fiksuar pas saj.",
+"fiksuar"
+],
+[
+5.03,
+9.06,
+"Nuk e imagjinove thjesht, i dhe aq shumë emocion,",
 "imagjinove"
 ],
 [
+9.06,
 12.612,
-19.04,
-"ishte një qëllim, e tani është realitet. Dukej e pamundur dikur. Si ia dole?",
+"sa tani është në jetën tënde. Ishte një ëndërr,",
+"ëndërr"
+],
+[
+12.612,
+15.896,
+"ishte një qëllim, e tani është realitet.",
 "realitet"
 ],
 [
+15.896,
 19.04,
+"Dukej e pamundur dikur. Si ia dole?",
+"pamundur"
+],
+[
+19.04,
+21.22,
+"Fillove me një vizion të qartë të asaj",
+"Fillove"
+],
+[
+21.22,
 23.65,
-"Fillove me një vizion të qartë të asaj që doje dhe u fokusove vazhdimisht te ai.",
+"që doje dhe u fokusove vazhdimisht te ai.",
 "vazhdimisht"
 ],
 [
 23.65,
-30.43,
-"Apo jo? Ku shkon fokusi, aty rrjedh energjia. Pra pse mos ta përdorim atë fuqi tani?",
+27.51,
+"Apo jo? Ku shkon fokusi, aty rrjedh energjia.",
 "energjia"
+],
+[
+27.51,
+30.43,
+"Pra pse mos ta përdorim atë fuqi tani?",
+"përdorim"
 ],
 [
 32.6,
@@ -5481,9 +7091,15 @@
 ],
 [
 42.23,
-49.063,
-"Çfarë duhet të ndalosh menjëherë së bëri? Rrjetet sociale? Shtatë sezone serialesh në javë?",
+45.28,
+"Çfarë duhet të ndalosh menjëherë së bëri?",
 "menjëherë"
+],
+[
+45.28,
+49.063,
+"Rrjetet sociale? Shtatë sezone serialesh në javë?",
+"serialesh"
 ],
 [
 49.063,
@@ -5493,9 +7109,15 @@
 ],
 [
 54.51,
-61.693,
-"Dhe çfarë duhet të fillosh të bësh çdo ditë, çdo javë, çdo muaj, që të jesh në formën më të mirë?",
+58.55,
+"Dhe çfarë duhet të fillosh të bësh çdo ditë, çdo javë,",
 "fillosh"
+],
+[
+58.55,
+61.693,
+"çdo muaj, që të jesh në formën më të mirë?",
+"formën"
 ],
 [
 61.693,
@@ -5511,9 +7133,15 @@
 ],
 [
 76.287,
-83.99,
-"të duket hapi, bëje. Realizoje. Sepse qëllimi nuk do të arrihet vetë.",
+79.826,
+"të duket hapi, bëje. Realizoje.",
 "Realizoje"
+],
+[
+79.826,
+83.99,
+"Sepse qëllimi nuk do të arrihet vetë.",
+"qëllimi"
 ]
 ],
 "zooms": [
@@ -5717,68 +7345,151 @@
 8.02
 ]
 ],
-"name": "29. Ndalo shpërqendrimin",
-"skip": true
+"name": "29. Ndalo shpërqendrimin"
 },
 {
 "id": "DJ1",
 "srcname": "disp",
 "page": "motiv",
 "dur": 72.15,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.33,
-6.926,
-"Atëherë njeriu thotë: ndihem bosh. Ndihem në ankth. Ndihem i pavlerë. Ndiej inat.",
+3.16,
+"Atëherë njeriu thotë: ndihem bosh.",
 "Atëherë"
 ],
 [
+3.16,
+4.62,
+"Ndihem në ankth.",
+"Ndihem"
+],
+[
+4.62,
 6.926,
-16.55,
-"Jam i frustruar dhe s'di si ta ndryshoj. Kështu kërkon diçka jashtë vetes që ta largojë këtë ndjenjë.",
+"Ndihem i pavlerë. Ndiej inat.",
+"pavlerë"
+],
+[
+6.926,
+10.76,
+"Jam i frustruar dhe s'di si ta ndryshoj.",
 "frustruar"
 ],
 [
+10.76,
+13.53,
+"Kështu kërkon diçka jashtë vetes",
+"Kështu"
+],
+[
+13.53,
 16.55,
+"që ta largojë këtë ndjenjë.",
+"largojë"
+],
+[
+16.55,
+20.966,
+"Le të marrim si shembull një drogë.",
+"shembull"
+],
+[
+20.966,
+23.419,
+"Sapo njeriu e merr,",
+"njeriu"
+],
+[
+23.419,
 28.842,
-"Le të marrim si shembull një drogë. Sapo njeriu e merr, vëren një ndryshim në gjendjen emocionale.",
+"vëren një ndryshim në gjendjen emocionale.",
 "emocionale"
 ],
 [
 28.842,
-39.34,
-"Dhe atë ndryshim e lidh me atë që e shkaktoi, e mban mend. Kështu fillon varësia.",
+34.5,
+"Dhe atë ndryshim e lidh me atë që e shkaktoi,",
 "ndryshim"
 ],
 [
+34.5,
 39.34,
+"e mban mend. Kështu fillon varësia.",
+"varësia"
+],
+[
+39.34,
+42.38,
+"Ka shkallë të ndryshme varësie,",
+"ndryshme"
+],
+[
+42.38,
 45.617,
-"Ka shkallë të ndryshme varësie, disa janë shumë fiziologjike. Por",
+"disa janë shumë fiziologjike. Por",
 "fiziologjike"
 ],
 [
 45.617,
+46.487,
+"në thelb,",
+"thelb"
+],
+[
+46.487,
+48.9,
+"varësia është kur trupi",
+"varësia"
+],
+[
+48.9,
 52.54,
-"në thelb, varësia është kur trupi është kushtëzuar të bëhet mendja.",
+"është kushtëzuar të bëhet mendja.",
 "kushtëzuar"
 ],
 [
 52.54,
+55.875,
+"Kështu, sa herë që ndien boshllëkun,",
+"boshllëkun"
+],
+[
+55.875,
 59.005,
-"Kështu, sa herë që ndien boshllëkun, pavlerësinë, frustrimin, ankthin,",
+"pavlerësinë, frustrimin, ankthin,",
 "pavlerësinë"
 ],
 [
 59.005,
-64.615,
-"truri krijon imazhin e asaj që duhet bërë që ndjenja të ikë.",
+61.858,
+"truri krijon imazhin e asaj që",
 "imazhin"
 ],
 [
+61.858,
 64.615,
+"duhet bërë që ndjenja të ikë.",
+"ndjenja"
+],
+[
+64.615,
+66.582,
+"Dhe herët e fundit,",
+"fundit"
+],
+[
+66.582,
+69.01,
+"ishte ajo substancë apo",
+"substancë"
+],
+[
+69.01,
 71.8,
-"Dhe herët e fundit, ishte ajo substancë apo ajo veprimtari që e largoi.",
+"ajo veprimtari që e largoi.",
 "veprimtari"
 ]
 ],
@@ -5951,8 +7662,7 @@
 0.79
 ]
 ],
-"name": "30. Pse lind varësia",
-"skip": true
+"name": "30. Pse lind varësia"
 },
 {
 "id": "F2",
@@ -6193,15 +7903,14 @@
 5.17
 ]
 ],
-"name": "31. Thjesht vendos kush do të jesh",
-"skip": true
+"name": "31. Thjesht vendos kush do të jesh"
 },
 {
 "id": "K2",
 "srcname": "khabib",
 "page": "motiv",
 "dur": 80.7,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -6217,39 +7926,75 @@
 ],
 [
 6.49,
+8.508,
+"Pastaj u përpoqa të kthehem,",
+"përpoqa"
+],
+[
+8.508,
 12.185,
-"Pastaj u përpoqa të kthehem, gati një vit u shërova. E këputa sërish ligamentin,",
+"gati një vit u shërova. E këputa sërish ligamentin,",
 "ligamentin"
 ],
 [
 12.185,
-16.51,
-"edhe një vit. Pastaj u përpoqa prapë, theva brinjët, gjysmë viti.",
+14.616,
+"edhe një vit. Pastaj u përpoqa prapë,",
 "përpoqa"
 ],
 [
+14.616,
 16.51,
-20.652,
-"Ishte kohë shumë e vështirë për mua. Më kujtohet kur fola me babain tim:",
+"theva brinjët, gjysmë viti.",
+"brinjët"
+],
+[
+16.51,
+18.61,
+"Ishte kohë shumë e vështirë për mua.",
 "vështirë"
 ],
 [
+18.61,
 20.652,
+"Më kujtohet kur fola me babain tim:",
+"kujtohet"
+],
+[
+20.652,
+23.78,
+"ndoshta duhet të tërhiqem, sepse jam lodhur,",
+"tërhiqem"
+],
+[
+23.78,
 25.81,
-"ndoshta duhet të tërhiqem, sepse jam lodhur, sërish e sërish operacione.",
+"sërish e sërish operacione.",
 "operacione"
 ],
 [
 25.81,
+27.85,
+"Dhe ai më tha: nëse do të heqësh dorë,",
+"heqësh"
+],
+[
+27.85,
 28.958,
-"Dhe ai më tha: nëse do të heqësh dorë, mund të heqësh dorë.",
+"mund të heqësh dorë.",
 "heqësh"
 ],
 [
 28.958,
-33.12,
-"Është zgjedhja jote, bëj çfarë të duash. Por si do të heqësh dorë?",
+31.51,
+"Është zgjedhja jote, bëj çfarë të duash.",
 "zgjedhja"
+],
+[
+31.51,
+33.12,
+"Por si do të heqësh dorë?",
+"heqësh"
 ],
 [
 33.12,
@@ -6259,9 +8004,15 @@
 ],
 [
 35.806,
-42.906,
-"Më kujtohem veten në 26 dhe në 33, krejt ndryshe. Koha ime më e mirë ishte 32,",
+38.941,
+"Më kujtohem veten në 26 dhe në 33,",
 "kujtohem"
+],
+[
+38.941,
+42.906,
+"krejt ndryshe. Koha ime më e mirë ishte 32,",
+"ndryshe"
 ],
 [
 42.906,
@@ -6271,38 +8022,74 @@
 ],
 [
 47.61,
-51.415,
-"Dhe kjo më dha një motivim të çmendur. Shumë njerëz më pyesin:",
+49.98,
+"Dhe kjo më dha një motivim të çmendur.",
 "motivim"
 ],
 [
+49.98,
 51.415,
+"Shumë njerëz më pyesin:",
+"njerëz"
+],
+[
+51.415,
+52.93,
+"a je krenar për diçka?",
+"krenar"
+],
+[
+52.93,
 55.57,
-"a je krenar për diçka? Jam shumë krenar që kurrë s'hoqa dorë.",
+"Jam shumë krenar që kurrë s'hoqa dorë.",
 "krenar"
 ],
 [
 55.57,
+58.2,
+"Nëse do të bëhesh më i miri, s'ka ndjenja.",
+"ndjenja"
+],
+[
+58.2,
 60.57,
-"Nëse do të bëhesh më i miri, s'ka ndjenja. Nëse do të kalosh kohë me familjen, me fëmijët,",
+"Nëse do të kalosh kohë me familjen, me fëmijët,",
 "familjen"
 ],
 [
 60.57,
+62.548,
+"në rregull, rri me ta.",
+"rregull"
+],
+[
+62.548,
 67.31,
-"në rregull, rri me ta. Do të bëhesh babai më i mirë. Nuk jam kundër familjes.",
+"Do të bëhesh babai më i mirë. Nuk jam kundër familjes.",
 "familjes"
 ],
 [
 68.04,
+72.473,
+"Thjesht them: nëse do të bëhesh më i miri në këtë punë,",
+"Thjesht"
+],
+[
+73.36,
 74.306,
-"Thjesht them: nëse do të bëhesh më i miri në këtë punë, duhet të sakrifikosh.",
+"duhet të sakrifikosh.",
 "sakrifikosh"
 ],
 [
 74.306,
+78.18,
+"Sakrifiko kohën, shëndetin, gjithçka që ke.",
+"Sakrifiko"
+],
+[
+78.18,
 80.35,
-"Sakrifiko kohën, shëndetin, gjithçka që ke. Elhamdulilah, Zoti më dha gjithçka.",
+"Elhamdulilah, Zoti më dha gjithçka.",
 "Elhamdulilah"
 ]
 ],
@@ -6495,33 +8282,50 @@
 16.59
 ]
 ],
-"name": "32. Kurrë s'hoqa dorë",
-"skip": true
+"name": "32. Kurrë s'hoqa dorë"
 },
 {
 "id": "S2",
 "srcname": "stress",
 "page": "motiv",
 "dur": 71.36,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.21,
-3.52,
-"Xhaxhai im më tha diçka herët në jetë, që më mbeti në mendje:",
+2.306,
+"Xhaxhai im më tha diçka herët në jetë,",
 "Xhaxhai"
 ],
 [
+2.306,
 3.52,
+"që më mbeti në mendje:",
+"mendje"
+],
+[
+3.52,
+4.574,
+"ndërsa je në rrugëtim,",
+"rrugëtim"
+],
+[
+4.574,
 6.82,
-"ndërsa je në rrugëtim, duhet të shkëputesh nga qëllimi përfundimtar.",
+"duhet të shkëputesh nga qëllimi përfundimtar.",
 "përfundimtar"
 ],
 [
 6.82,
-11.49,
-"Sepse nëse fokusohesh vetëm te qëllimi, ndoshta do të arrish aty,",
+9.79,
+"Sepse nëse fokusohesh vetëm te qëllimi,",
 "fokusohesh"
+],
+[
+9.79,
+11.49,
+"ndoshta do të arrish aty,",
+"ndoshta"
 ],
 [
 11.49,
@@ -6531,63 +8335,147 @@
 ],
 [
 14.897,
-20.35,
-"sepse ke harruar gjithçka në mes. Mund të kishe bërë më shumë gjatë rrugës.",
+17.31,
+"sepse ke harruar gjithçka në mes.",
 "gjithçka"
 ],
 [
+17.31,
 20.35,
-25.074,
-"Më thoshte gjithmonë: ji këtu, jeto tani dhe bëj më të mirën tani.",
+"Mund të kishe bërë më shumë gjatë rrugës.",
+"rrugës"
+],
+[
+20.35,
+22.52,
+"Më thoshte gjithmonë: ji këtu,",
 "gjithmonë"
 ],
 [
+22.52,
 25.074,
-29.159,
-"Mos u shqetëso për qëllimin. Është mirë të kesh qëllime e ëndrra,",
+"jeto tani dhe bëj më të mirën tani.",
+"mirën"
+],
+[
+25.074,
+26.861,
+"Mos u shqetëso për qëllimin.",
 "shqetëso"
 ],
 [
+26.861,
 29.159,
+"Është mirë të kesh qëllime e ëndrra,",
+"qëllime"
+],
+[
+29.159,
+31.397,
+"por kur lidhesh shumë pas tyre,",
+"lidhesh"
+],
+[
+31.397,
 33.07,
-"por kur lidhesh shumë pas tyre, mund të të shkatërrojnë.",
+"mund të të shkatërrojnë.",
 "shkatërrojnë"
 ],
 [
 33.96,
+36.49,
+"Jam shumë kritik me punën time.",
+"kritik"
+],
+[
+36.49,
+38.296,
+"Edhe kur e bëj mirë,",
+"mirë"
+],
+[
+38.296,
 41.75,
-"Jam shumë kritik me punën time. Edhe kur e bëj mirë, gjithmonë pyes si mund ta bëja më mirë.",
+"gjithmonë pyes si mund ta bëja më mirë.",
 "gjithmonë"
 ],
 [
 41.75,
-49.483,
-"Rrallë festoj. Për këdo që pyet si ndodhi kjo: kjo është përgjigjja. Vazhdon pa e ditur formulën,",
+45.49,
+"Rrallë festoj. Për këdo që pyet si ndodhi kjo:",
+"Rrallë"
+],
+[
+45.49,
+47.182,
+"kjo është përgjigjja.",
 "përgjigjja"
 ],
 [
+47.182,
 49.483,
+"Vazhdon pa e ditur formulën,",
+"formulën"
+],
+[
+49.483,
+51.411,
+"aq me fat sa frika se",
+"frika"
+],
+[
+51.411,
 54.51,
-"aq me fat sa frika se mos e humb të mban zgjuar natën.",
+"mos e humb të mban zgjuar natën.",
 "zgjuar"
 ],
 [
 54.51,
+56.596,
+"Nuk shkrova ndonjë fjalim të",
+"shkrova"
+],
+[
+56.596,
+58.441,
+"madh për atë që u desh,",
+"madh"
+],
+[
+58.441,
 60.329,
-"Nuk shkrova ndonjë fjalim të madh për atë që u desh, sepse të jem i sinqertë,",
+"sepse të jem i sinqertë,",
 "sinqertë"
 ],
 [
 60.329,
-64.849,
-"as unë s'e kuptoj plotësisht. E di që kam kaluar orë të panumërta",
+62.377,
+"as unë s'e kuptoj plotësisht.",
 "plotësisht"
 ],
 [
+62.377,
 64.849,
-71.01,
-"duke analizuar gjithçka që bëra gabim. Por sonte, për një herë, bëmë diçka mirë.",
+"E di që kam kaluar orë të panumërta",
+"panumërta"
+],
+[
+64.849,
+67.904,
+"duke analizuar gjithçka që bëra gabim.",
 "analizuar"
+],
+[
+67.904,
+68.72,
+"Por sonte,",
+"sonte"
+],
+[
+68.72,
+71.01,
+"për një herë, bëmë diçka mirë.",
+"diçka"
 ]
 ],
 "zooms": [
@@ -6755,33 +8643,50 @@
 7.19
 ]
 ],
-"name": "33. Shkëputu nga qëllimi",
-"skip": true
+"name": "33. Shkëputu nga qëllimi"
 },
 {
 "id": "N2",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 58.85,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.21,
-10.014,
-"Shumica e njerëzve me talent janë dembelë. Kur s'ke talent, duhet të punosh shumë fort.",
+4.998,
+"Shumica e njerëzve me talent janë dembelë.",
 "njerëzve"
 ],
 [
+4.998,
 10.014,
+"Kur s'ke talent, duhet të punosh shumë fort.",
+"talent"
+],
+[
+10.014,
+15.233,
+"Dhe kur punon fort e sakrifikon kohën,",
+"sakrifikon"
+],
+[
+15.233,
 18.79,
-"Dhe kur punon fort e sakrifikon kohën, bëhesh më i disiplinuar.",
+"bëhesh më i disiplinuar.",
 "disiplinuar"
 ],
 [
 18.79,
-23.247,
-"Fituesit sakrifikojnë edhe fundjavat. Fituesit i hedhin justifikimet.",
+21.19,
+"Fituesit sakrifikojnë edhe fundjavat.",
 "sakrifikojnë"
+],
+[
+21.19,
+23.247,
+"Fituesit i hedhin justifikimet.",
+"justifikimet"
 ],
 [
 23.247,
@@ -6791,27 +8696,51 @@
 ],
 [
 25.61,
-30.78,
-"edhe të lodhur, edhe të pasigurt, edhe nëse humbën dje. Sot dalin prapë.",
+27.753,
+"edhe të lodhur, edhe të pasigurt,",
 "pasigurt"
 ],
 [
+27.753,
 30.78,
+"edhe nëse humbën dje. Sot dalin prapë.",
+"humbën"
+],
+[
+30.78,
+34.71,
+"Puno si i çmendur. Punë, punë, punë.",
+"çmendur"
+],
+[
+34.71,
 39.23,
-"Puno si i çmendur. Punë, punë, punë. S'ka rezultate, por jam pak më i mirë.",
+"S'ka rezultate, por jam pak më i mirë.",
 "rezultate"
 ],
 [
 39.23,
-45.29,
-"Punë, punë, punë. S'ka rezultate, por jam pak më i mirë. Punë.",
+42.385,
+"Punë, punë, punë. S'ka rezultate,",
 "rezultate"
+],
+[
+42.385,
+45.29,
+"por jam pak më i mirë. Punë.",
+"mirë"
 ],
 [
 46.24,
-50.32,
-"Bum! Sapo u pagova. Sapo u pagova. Dhe duket si sukses brenda natës.",
+48.108,
+"Bum! Sapo u pagova. Sapo u pagova.",
 "pagova"
+],
+[
+48.108,
+50.32,
+"Dhe duket si sukses brenda natës.",
+"sukses"
 ],
 [
 50.32,
@@ -6971,15 +8900,14 @@
 0.22
 ]
 ],
-"name": "34. Pusho në fund, jo në mes",
-"skip": true
+"name": "34. Pusho në fund, jo në mes"
 },
 {
 "id": "TK3",
 "srcname": "take",
 "page": "motiv",
 "dur": 81.86,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
@@ -6995,57 +8923,111 @@
 ],
 [
 11.256,
-19.239,
-"jo rrethanat. Unë zgjedh ku po shkoj, dhe me mendimet e mia do ta bëj",
+15.6,
+"jo rrethanat. Unë zgjedh ku po shkoj,",
 "rrethanat"
 ],
 [
+15.6,
 19.239,
+"dhe me mendimet e mia do ta bëj",
+"mendimet"
+],
+[
+19.239,
+24.729,
+"pjesën tjetër të jetës pjesën më të mirë të saj.",
+"pjesën"
+],
+[
+24.729,
 29.99,
-"pjesën tjetër të jetës pjesën më të mirë të saj. Shumë njerëz dështojnë jo sepse s'kanë aftësi,",
+"Shumë njerëz dështojnë jo sepse s'kanë aftësi,",
 "dështojnë"
 ],
 [
 29.99,
-39.406,
-"por sepse s'kanë zemër të kalojnë vështirësitë. Bota nuk është vetëm diell e ylbere,",
+35.4,
+"por sepse s'kanë zemër të kalojnë vështirësitë.",
 "vështirësitë"
 ],
 [
+35.4,
 39.406,
-46.604,
-"do të të gjunjëzojë nëse e lejon. Do të kalosh dështime. Kur je në errësirë,",
+"Bota nuk është vetëm diell e ylbere,",
+"ylbere"
+],
+[
+39.406,
+42.573,
+"do të të gjunjëzojë nëse e lejon.",
 "gjunjëzojë"
 ],
 [
+42.573,
 46.604,
+"Do të kalosh dështime. Kur je në errësirë,",
+"dështime"
+],
+[
+46.604,
+51.84,
+"do të presësh dritën. Por s'mund të presësh.",
+"presësh"
+],
+[
+51.84,
 54.81,
-"do të presësh dritën. Por s'mund të presësh. E vetmja rrugëdalje është",
+"E vetmja rrugëdalje është",
 "rrugëdalje"
 ],
 [
 54.81,
-60.974,
-"të ecësh përpara, të përballesh me frikën, të bëhesh drita jote.",
+59.27,
+"të ecësh përpara, të përballesh me frikën,",
 "përballesh"
 ],
 [
+59.27,
 60.974,
-66.738,
-"Do të ketë herë kur je gati të dështosh. Të gjithë jemi punë në progres.",
+"të bëhesh drita jote.",
+"bëhesh"
+],
+[
+60.974,
+64.23,
+"Do të ketë herë kur je gati të dështosh.",
 "dështosh"
 ],
 [
+64.23,
 66.738,
+"Të gjithë jemi punë në progres.",
+"progres"
+],
+[
+66.738,
+72.01,
+"Por në atë moment, kujto fuqinë tënde.",
+"moment"
+],
+[
+72.01,
 75.478,
-"Por në atë moment, kujto fuqinë tënde. Edhe kur je i dekurajuar,",
+"Edhe kur je i dekurajuar,",
 "dekurajuar"
 ],
 [
 75.478,
-81.51,
-"edhe kur të tjerët hoqën dorë nga ti, mos hiq kurrë dorë nga vetja.",
+78.893,
+"edhe kur të tjerët hoqën dorë nga ti,",
 "tjerët"
+],
+[
+78.893,
+81.51,
+"mos hiq kurrë dorë nga vetja.",
+"kurrë"
 ]
 ],
 "zooms": [
@@ -7243,74 +9225,157 @@
 9.57
 ]
 ],
-"name": "35. Mos hiq kurrë dorë nga vetja",
-"skip": true
+"name": "35. Mos hiq kurrë dorë nga vetja"
 },
 {
 "id": "DJ2",
 "srcname": "disp",
 "page": "motiv",
 "dur": 86.4,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.38,
-10.53,
-"Le ta marrim lojën si shembull. Kur kalon një nivel apo fiton pikë në lojë,",
+4.533,
+"Le ta marrim lojën si shembull.",
 "shembull"
 ],
 [
+4.533,
 10.53,
+"Kur kalon një nivel apo fiton pikë në lojë,",
+"kalon"
+],
+[
+10.53,
+12.86,
+"truri lëshon dopaminë.",
+"dopaminë"
+],
+[
+12.86,
 17.35,
-"truri lëshon dopaminë. Dopamina është kimikati i shpërblimit, i kënaqësisë.",
+"Dopamina është kimikati i shpërblimit, i kënaqësisë.",
 "shpërblimit"
 ],
 [
 18.19,
-29.251,
-"Problemi është që sasia e dopaminës që lëshohet në një kohë kaq të shkurtër është jashtë normales.",
+23.549,
+"Problemi është që sasia e dopaminës që lëshohet",
 "dopaminës"
 ],
 [
+23.549,
+25.295,
+"në një kohë kaq",
+"kohë"
+],
+[
+25.295,
 29.251,
-39.18,
-"Receptorët e qelizave thonë: kjo është shumë më tepër se sa jam mësuar. Dhe mbyllen.",
+"të shkurtër është jashtë normales.",
+"shkurtër"
+],
+[
+29.251,
+32.455,
+"Receptorët e qelizave thonë:",
 "Receptorët"
 ],
 [
+32.455,
+37.351,
+"kjo është shumë më tepër se sa jam mësuar.",
+"mësuar"
+],
+[
+37.351,
 39.18,
-49.28,
-"Tani, që të ndiejë të njëjtën gjë, njeriu duhet të luajë më shumë. Stimuli duhet të jetë më i madh.",
+"Dhe mbyllen.",
+"mbyllen"
+],
+[
+39.18,
+42.71,
+"Tani, që të ndiejë të njëjtën gjë,",
 "njëjtën"
 ],
 [
+42.71,
+45.938,
+"njeriu duhet të luajë më shumë.",
+"njeriu"
+],
+[
+45.938,
 49.28,
-55.53,
-"Me kohë, qendrat e kënaqësisë kalibrohen në një nivel më të lartë.",
+"Stimuli duhet të jetë më i madh.",
+"Stimuli"
+],
+[
+49.28,
+53.078,
+"Me kohë, qendrat e kënaqësisë kalibrohen",
 "kënaqësisë"
 ],
 [
+53.078,
 55.53,
+"në një nivel më të lartë.",
+"nivel"
+],
+[
+55.53,
+58.963,
+"Çfarë do të thotë kjo?",
+"Çfarë"
+],
+[
+58.963,
 65.206,
-"Çfarë do të thotë kjo? Pa atë stimul, qendrat e kënaqësisë janë",
+"Pa atë stimul, qendrat e kënaqësisë janë",
 "kënaqësisë"
 ],
 [
 65.206,
+69.851,
+"rrëmbyer aq lart sa s'gjen kënaqësi në asgjë.",
+"rrëmbyer"
+],
+[
+69.851,
 73.98,
-"rrëmbyer aq lart sa s'gjen kënaqësi në asgjë. S'gjen kënaqësi në perëndimin e diellit,",
+"S'gjen kënaqësi në perëndimin e diellit,",
 "perëndimin"
 ],
 [
 73.98,
+76.61,
+"në një darkë me familjen,",
+"familjen"
+],
+[
+76.61,
 79.32,
-"në një darkë me familjen, te gjyshërit. Sidomos te fëmijët,",
+"te gjyshërit. Sidomos te fëmijët,",
 "gjyshërit"
 ],
 [
 79.32,
+81.671,
+"e sheh që u ka ndodhur diçka,",
+"ndodhur"
+],
+[
+81.671,
+83.15,
+"sytë u janë fikur.",
+"fikur"
+],
+[
+83.15,
 86.05,
-"e sheh që u ka ndodhur diçka, sytë u janë fikur. Sepse janë rrëmbyer nga teknologjia.",
+"Sepse janë rrëmbyer nga teknologjia.",
 "teknologjia"
 ]
 ],
@@ -7515,8 +9580,7 @@
 3.02
 ]
 ],
-"name": "36. Si të rrëmben dopamina",
-"skip": true
+"name": "36. Si të rrëmben dopamina"
 },
 {
 "id": "F3",
@@ -7781,38 +9845,61 @@
 11.21
 ]
 ],
-"name": "37. Mos qaj që të heqësh dorë",
-"skip": true
+"name": "37. Mos qaj që të heqësh dorë"
 },
 {
 "id": "N3",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 71.73,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.19,
+6.117,
+"Më pyesin shpesh: cili është sekreti i arritjes së qëllimeve?",
+"qëllimeve"
+],
+[
+6.117,
 9.83,
-"Më pyesin shpesh: cili është sekreti i arritjes së qëllimeve? A është gjenetika? A është potenciali?",
+"A është gjenetika? A është potenciali?",
 "potenciali"
 ],
 [
 9.83,
+16.175,
+"Kur vjen puna, suksesi s'ka të bëjë fare me potencialin.",
+"potencialin"
+],
+[
+16.175,
 19.19,
-"Kur vjen puna, suksesi s'ka të bëjë fare me potencialin. Ka të bëjë me këmbënguljen.",
+"Ka të bëjë me këmbënguljen.",
 "këmbënguljen"
 ],
 [
 22.19,
+27.933,
+"Kur do të heqësh dorë, mos e bëj.",
+"heqësh"
+],
+[
+27.933,
 34.199,
-"Kur do të heqësh dorë, mos e bëj. Kur mendon të dorëzohesh, mos e bëj.",
+"Kur mendon të dorëzohesh, mos e bëj.",
 "dorëzohesh"
 ],
 [
 34.199,
+38.682,
+"Kur duket se s'do t'ia dalësh,",
+"dalësh"
+],
+[
+38.682,
 43.92,
-"Kur duket se s'do t'ia dalësh, vazhdo. Kur të thonë që s'mundesh,",
+"vazhdo. Kur të thonë që s'mundesh,",
 "s'mundesh"
 ],
 [
@@ -7823,9 +9910,15 @@
 ],
 [
 51.14,
-61.746,
-"Duhet të jesh i pandalshëm. Dorëzimi e garanton dështimin. Sapo heq dorë,",
+55.64,
+"Duhet të jesh i pandalshëm.",
 "pandalshëm"
+],
+[
+55.64,
+61.746,
+"Dorëzimi e garanton dështimin. Sapo heq dorë,",
+"dështimin"
 ],
 [
 61.746,
@@ -8011,81 +10104,170 @@
 3.53
 ]
 ],
-"name": "38. Kur do të heqësh dorë, mos e bëj",
-"skip": true
+"name": "38. Kur do të heqësh dorë, mos e bëj"
 },
 {
 "id": "TK4",
 "srcname": "take",
 "page": "motiv",
 "dur": 76.72,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.23,
-9.996,
-"Ishte gati në numërimin e dhjetë, po lëkundej. Katër, tre, dy, një, dhe e shpëtoi zilja.",
+5.384,
+"Ishte gati në numërimin e dhjetë, po lëkundej.",
 "numërimin"
 ],
 [
+5.384,
 9.996,
-18.599,
-"Gjithë bota mendonte: mbaroi, Majku do ta shtypë. Dhe Tajsoni doli e e çoi pas litarëve.",
+"Katër, tre, dy, një, dhe e shpëtoi zilja.",
+"shpëtoi"
+],
+[
+9.996,
+12.923,
+"Gjithë bota mendonte: mbaroi,",
 "mendonte"
 ],
 [
+12.923,
+14.841,
+"Majku do ta shtypë.",
+"shtypë"
+],
+[
+14.841,
 18.599,
+"Dhe Tajsoni doli e e çoi pas litarëve.",
+"litarëve"
+],
+[
+18.599,
+22.081,
+"Shumë prej jush, jeta ju ka çuar pas litarëve.",
+"litarëve"
+],
+[
+22.081,
 23.79,
-"Shumë prej jush, jeta ju ka çuar pas litarëve. S'mund të dorëzoheni,",
+"S'mund të dorëzoheni,",
 "dorëzoheni"
 ],
 [
 23.79,
-29.836,
-"s'mund të ulni kokën. Po të ishte e lehtë, do ta bënte kushdo.",
+27.953,
+"s'mund të ulni kokën. Po të ishte e lehtë,",
 "s'mund"
 ],
 [
+27.953,
 29.836,
-38.005,
-"Bëj si Buster Douglas: filloi të luftonte. Bota u shokua, Goliati u rrëzua. E pyetën:",
+"do ta bënte kushdo.",
+"kushdo"
+],
+[
+29.836,
+33.921,
+"Bëj si Buster Douglas: filloi të luftonte.",
 "luftonte"
 ],
 [
+33.921,
 38.005,
-42.948,
-"çfarë ndodhi? Ai tha: para se të vdiste, nëna ime i tha gjithë botës",
+"Bota u shokua, Goliati u rrëzua. E pyetën:",
+"Goliati"
+],
+[
+38.005,
+40.956,
+"çfarë ndodhi? Ai tha: para se të vdiste,",
 "ndodhi"
 ],
 [
+40.956,
 42.948,
-51.61,
-"se do ta mundja Tajsonin. Dy ditë para ndeshjes, nëna vdiq. Duhej të vendoste",
+"nëna ime i tha gjithë botës",
+"gjithë"
+],
+[
+42.948,
+45.858,
+"se do ta mundja Tajsonin.",
 "Tajsonin"
 ],
 [
+45.858,
+48.419,
+"Dy ditë para ndeshjes,",
+"ndeshjes"
+],
+[
+48.419,
 51.61,
+"nëna vdiq. Duhej të vendoste",
+"vendoste"
+],
+[
+51.61,
+54.758,
+"atë ditë: të vdiste bashkë me të,",
+"vdiste"
+],
+[
+54.758,
 58.382,
-"atë ditë: të vdiste bashkë me të, apo të zgjohej e të jetonte për nënën.",
+"apo të zgjohej e të jetonte për nënën.",
 "zgjohej"
 ],
 [
 58.382,
-63.854,
-"Familja do të të shtyjë kur s'mund ta shtysh veten. Disa ditë do të thuash:",
+60.117,
+"Familja do të të shtyjë",
 "Familja"
 ],
 [
+60.117,
+62.153,
+"kur s'mund ta shtysh veten.",
+"s'mund"
+],
+[
+62.153,
 63.854,
-69.512,
-"s'dua të ngrihem. Por ata do të thonë: ngrihu! Nëna, babai,",
+"Disa ditë do të thuash:",
+"thuash"
+],
+[
+63.854,
+67.561,
+"s'dua të ngrihem. Por ata do të thonë:",
 "ngrihem"
 ],
 [
+67.561,
 69.512,
-76.37,
-"fëmijët kanë nevojë për ty. Kur do të dorëzohesh, ata të ngrenë në nivelin tjetër.",
+"ngrihu! Nëna, babai,",
+"ngrihu"
+],
+[
+69.512,
+71.866,
+"fëmijët kanë nevojë për ty.",
+"fëmijët"
+],
+[
+71.866,
+73.697,
+"Kur do të dorëzohesh,",
 "dorëzohesh"
+],
+[
+73.697,
+76.37,
+"ata të ngrenë në nivelin tjetër.",
+"nivelin"
 ]
 ],
 "zooms": [
@@ -8277,69 +10459,140 @@
 0.0
 ]
 ],
-"name": "39. Jeta të ka çuar pas litarëve",
-"skip": true
+"name": "39. Jeta të ka çuar pas litarëve"
 },
 {
 "id": "DJ3",
 "srcname": "disp",
 "page": "motiv",
 "dur": 73.12,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.21,
-9.499,
-"Ja problemi i vërtetë. Të mësuarit duhet të jetë shpërblim në vetvete. Por sot shumica kanë",
+3.12,
+"Ja problemi i vërtetë.",
+"problemi"
+],
+[
+3.12,
+7.481,
+"Të mësuarit duhet të jetë shpërblim në vetvete.",
 "shpërblim"
 ],
 [
+7.481,
+9.499,
+"Por sot shumica kanë",
+"shumica"
+],
+[
 10.22,
-18.21,
-"nevojë për një stimul që t'u tërheqë vëmendjen. Dhe vëmendja tani varet nga diçka jashtë nesh.",
+13.921,
+"nevojë për një stimul që t'u tërheqë vëmendjen.",
 "vëmendjen"
 ],
 [
+13.921,
 18.21,
+"Dhe vëmendja tani varet nga diçka jashtë nesh.",
+"vëmendja"
+],
+[
+18.21,
+20.573,
+"Kur ia kap vëmendjen dikujt,",
+"vëmendjen"
+],
+[
+20.573,
 24.033,
-"Kur ia kap vëmendjen dikujt, ia kap energjinë. Dhe mund ta programosh.",
+"ia kap energjinë. Dhe mund ta programosh.",
 "programosh"
 ],
 [
 24.033,
+26.231,
+"Prandaj zgjidhja është t'i",
+"zgjidhja"
+],
+[
+26.231,
 29.13,
-"Prandaj zgjidhja është t'i mësosh njerëzit të vetërregullohen.",
+"mësosh njerëzit të vetërregullohen.",
 "vetërregullohen"
 ],
 [
 29.91,
+33.648,
+"Vijnë njerëz me lloj-lloj varësish,",
+"lloj-lloj"
+],
+[
+33.648,
+36.59,
+"por në të vërtetë është një",
+"vërtetë"
+],
+[
+36.59,
 40.948,
-"Vijnë njerëz me lloj-lloj varësish, por në të vërtetë është një varësi emocionale që duan ta ndryshojnë.",
+"varësi emocionale që duan ta ndryshojnë.",
 "emocionale"
 ],
 [
 40.948,
+45.05,
+"Në kërkimet tona zbuluam që",
+"kërkimet"
+],
+[
+45.05,
 48.441,
-"Në kërkimet tona zbuluam që mund ta kthesh atë kushtëzim,",
+"mund ta kthesh atë kushtëzim,",
 "kushtëzim"
 ],
 [
 48.441,
+54.136,
+"e të mos presësh që përvoja ta prodhojë emocionin,",
+"emocionin"
+],
+[
+54.136,
 59.49,
-"e të mos presësh që përvoja ta prodhojë emocionin, por të mësosh ta rregullosh vetë gjendjen tënde",
+"por të mësosh ta rregullosh vetë gjendjen tënde",
 "rregullosh"
 ],
 [
 59.49,
-67.715,
-"dhe ta ndërrosh inatin, frustrimin e ankthin me një emocion të lartë. Dhe nëse vazhdon ta praktikosh,",
+61.52,
+"dhe ta ndërrosh inatin,",
+"ndërrosh"
+],
+[
+61.52,
+65.165,
+"frustrimin e ankthin me një emocion të lartë.",
 "frustrimin"
 ],
 [
+65.165,
 67.715,
-72.77,
-"bëhesh shumë i mirë në atë që praktikon. Aq i mirë sa bëhesh vetë ajo.",
+"Dhe nëse vazhdon ta praktikosh,",
+"praktikosh"
+],
+[
+67.715,
+70.68,
+"bëhesh shumë i mirë në atë që praktikon.",
 "praktikon"
+],
+[
+70.68,
+72.77,
+"Aq i mirë sa bëhesh vetë ajo.",
+"bëhesh"
 ]
 ],
 "zooms": [
@@ -8519,21 +10772,26 @@
 3.97
 ]
 ],
-"name": "40. Kush ta kap vëmendjen, ta kap energjinë",
-"skip": true
+"name": "40. Kush ta kap vëmendjen, ta kap energjinë"
 },
 {
 "id": "N5",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 88.68,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.21,
-6.5,
-"Disa prej jush ndaluat së ëndërruari. Ëndërroni një javë dhe ndaloni,",
+3.633,
+"Disa prej jush ndaluat së ëndërruari.",
 "ëndërruari"
+],
+[
+3.633,
+6.5,
+"Ëndërroni një javë dhe ndaloni,",
+"Ëndërroni"
 ],
 [
 6.5,
@@ -8543,15 +10801,33 @@
 ],
 [
 10.694,
-18.01,
-"e kur ju godet jeta, dorëzoheni. Kur njerëzit ju quajnë të çmendur, ndaloni së ëndërruari.",
+13.324,
+"e kur ju godet jeta, dorëzoheni.",
 "dorëzoheni"
 ],
 [
+13.324,
+16.169,
+"Kur njerëzit ju quajnë të çmendur,",
+"njerëzit"
+],
+[
+16.169,
 18.01,
-26.34,
-"Të sfidoj ta përdorësh imagjinatën. Kur je pa para, përdore. Kur je i pasur, përdore. Në çdo rrethanë.",
+"ndaloni së ëndërruari.",
+"ëndërruari"
+],
+[
+18.01,
+22.216,
+"Të sfidoj ta përdorësh imagjinatën. Kur je pa para,",
 "imagjinatën"
+],
+[
+22.216,
+26.34,
+"përdore. Kur je i pasur, përdore. Në çdo rrethanë.",
+"rrethanë"
 ],
 [
 26.34,
@@ -8567,33 +10843,63 @@
 ],
 [
 39.96,
-56.752,
-"S'ka pasion kur luan vogël e pranon një jetë më të vogël se ajo që mund të jetosh.",
+49.7,
+"S'ka pasion kur luan vogël e pranon një jetë",
 "pasion"
 ],
 [
+49.7,
 56.752,
-63.366,
-"Duhet të lodhesh së humburi. Duhet të arrish pikën ku thua: mjaft më!",
+"më të vogël se ajo që mund të jetosh.",
+"jetosh"
+],
+[
+56.752,
+59.475,
+"Duhet të lodhesh së humburi.",
 "lodhesh"
 ],
 [
+59.475,
 63.366,
-72.89,
-"Mjaft më të shoh menynë nga ana e çmimeve. Mjaft më të marr borxh nga të tjerët.",
+"Duhet të arrish pikën ku thua: mjaft më!",
+"arrish"
+],
+[
+63.366,
+68.429,
+"Mjaft më të shoh menynë nga ana e çmimeve.",
 "çmimeve"
 ],
 [
+68.429,
 72.89,
+"Mjaft më të marr borxh nga të tjerët.",
+"tjerët"
+],
+[
+72.89,
+75.641,
+"Më dëgjon? Varfëria është e rëndë.",
+"Varfëria"
+],
+[
+75.641,
 78.38,
-"Më dëgjon? Varfëria është e rëndë. Dhe duhet të vendosësh: mjaft më.",
+"Dhe duhet të vendosësh: mjaft më.",
 "vendosësh"
 ],
 [
 78.38,
-82.63,
-"Nuk do të jetoj më kështu. Duhet të ketë më shumë për mua.",
+80.45,
+"Nuk do të jetoj më kështu.",
 "kështu"
+],
+[
+80.45,
+82.63,
+"Duhet të ketë më shumë për mua.",
+"Duhet"
 ],
 [
 82.63,
@@ -8603,8 +10909,14 @@
 ],
 [
 85.41,
-88.33,
-"Ka më shumë në jetën tënde se sa ke jetuar deri tani. E meriton.",
+87.917,
+"Ka më shumë në jetën tënde se sa ke jetuar deri tani.",
+"jetuar"
+],
+[
+87.917,
+88.417,
+"E meriton.",
 "meriton"
 ]
 ],
@@ -8821,68 +11133,145 @@
 17.43
 ]
 ],
-"name": "41. Ti meriton një jetë më të mirë",
-"skip": true
+"name": "41. Ti meriton një jetë më të mirë"
 },
 {
 "id": "TK5",
 "srcname": "take",
 "page": "motiv",
 "dur": 65.62,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.21,
-6.33,
-"Kur ajo gjë të thotë të dorëzohesh, shikoje në sy e thuaj: s'shkoj askund,",
+3.127,
+"Kur ajo gjë të thotë të dorëzohesh,",
 "dorëzohesh"
 ],
 [
+3.127,
 6.33,
+"shikoje në sy e thuaj: s'shkoj askund,",
+"shikoje"
+],
+[
+6.33,
+9.525,
+"do të të thyej para se të më thyesh.",
+"thyesh"
+],
+[
+9.525,
+11.07,
+"S'heq dorë tani,",
+"S'heq"
+],
+[
+11.07,
+12.937,
+"është raundi i dhjetë.",
+"raundi"
+],
+[
+12.937,
 15.43,
-"do të të thyej para se të më thyesh. S'heq dorë tani, është raundi i dhjetë. Kur arrin një nivel suksesi,",
+"Kur arrin një nivel suksesi,",
 "suksesi"
 ],
 [
 15.43,
+18.38,
+"nuk ka të bëjë me aftësinë,",
+"aftësinë"
+],
+[
+18.38,
 21.99,
-"nuk ka të bëjë me aftësinë, por me qëndresën. Nuk më thyen dot.",
+"por me qëndresën. Nuk më thyen dot.",
 "qëndresën"
 ],
 [
 21.99,
-30.698,
-"Jam bërë i pathyeshëm. Kushdo mund të bëjë mirë kur gjithçka shkon mirë,",
+24.688,
+"Jam bërë i pathyeshëm.",
 "pathyeshëm"
 ],
 [
+24.688,
+27.05,
+"Kushdo mund të bëjë",
+"Kushdo"
+],
+[
+27.05,
 30.698,
-39.178,
-"kushdo buzëqesh kur ka diell. Por jo kushdo përballet me vështirësitë e thotë: të prisja,",
+"mirë kur gjithçka shkon mirë,",
+"gjithçka"
+],
+[
+30.698,
+33.493,
+"kushdo buzëqesh kur ka diell.",
+"buzëqesh"
+],
+[
+33.493,
+38.198,
+"Por jo kushdo përballet me vështirësitë e thotë:",
 "vështirësitë"
 ],
 [
+38.198,
 39.178,
-43.53,
-"do të të përdor, sepse s'do të më bësh kurrë njeri tjetër.",
+"të prisja,",
+"prisja"
+],
+[
+39.178,
+40.4,
+"do të të përdor,",
 "përdor"
 ],
 [
+40.4,
 43.53,
+"sepse s'do të më bësh kurrë njeri tjetër.",
+"tjetër"
+],
+[
+43.53,
+45.948,
+"Kur jeta të rrëzon,",
+"rrëzon"
+],
+[
+45.948,
 51.547,
-"Kur jeta të rrëzon, ngrihu e jepi të gjithën. Kur hyn pasiguria,",
+"ngrihu e jepi të gjithën. Kur hyn pasiguria,",
 "pasiguria"
 ],
 [
 51.547,
+54.727,
+"kthehu te ajo që të rrëzoi,",
+"kthehu"
+],
+[
+54.727,
 57.07,
-"kthehu te ajo që të rrëzoi, dhe jepi të gjithën.",
+"dhe jepi të gjithën.",
 "gjithën"
 ],
 [
 57.07,
+59.947,
+"Kur diçka s'del siç doje,",
+"diçka"
+],
+[
+59.947,
 65.27,
-"Kur diçka s'del siç doje, sulmoje pikërisht atë gjë, dhe jepi të gjithën.",
+"sulmoje pikërisht atë gjë, dhe jepi të gjithën.",
 "pikërisht"
 ]
 ],
@@ -9045,8 +11434,7 @@
 2.64
 ]
 ],
-"name": "42. Jam bërë i pathyeshëm",
-"skip": true
+"name": "42. Jam bërë i pathyeshëm"
 },
 {
 "id": "DJ4",
@@ -9305,26 +11693,37 @@
 2.67
 ]
 ],
-"name": "43. Pse s'fillon nesër?",
-"skip": true
+"name": "43. Pse s'fillon nesër?"
 },
 {
 "id": "N7",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 76.04,
-"style": "ig",
+"style": "twotone",
 "units": [
 [
 0.26,
+4.0,
+"Lavdia ime nuk ndodh para turmës.",
+"Lavdia"
+],
+[
+4.0,
 7.134,
-"Lavdia ime nuk ndodh para turmës. As në stadium, as në skenë.",
+"As në stadium, as në skenë.",
 "stadium"
 ],
 [
 7.134,
+8.322,
+"Nuk ka medalje.",
+"medalje"
+],
+[
+8.322,
 12.09,
-"Nuk ka medalje. Ndodh në errësirën e mëngjesit të hershëm.",
+"Ndodh në errësirën e mëngjesit të hershëm.",
 "errësirën"
 ],
 [
@@ -9335,8 +11734,14 @@
 ],
 [
 20.082,
+22.981,
+"të jem më i miri që mund të jem,",
+"miri"
+],
+[
+22.981,
 27.95,
-"të jem më i miri që mund të jem, më i mirë se dje, më i mirë se ç'mendonin të tjerët.",
+"më i mirë se dje, më i mirë se ç'mendonin të tjerët.",
 "ç'mendonin"
 ],
 [
@@ -9347,9 +11752,15 @@
 ],
 [
 33.56,
-47.35,
-"Një fitore që fitohet çdo ditë, me vendosmëri, vullnet e disiplinë, sepse s'do të ndalem.",
+40.66,
+"Një fitore që fitohet çdo ditë, me vendosmëri,",
 "vendosmëri"
+],
+[
+40.66,
+47.35,
+"vullnet e disiplinë, sepse s'do të ndalem.",
+"disiplinë"
 ],
 [
 47.35,
@@ -9365,20 +11776,38 @@
 ],
 [
 58.21,
-63.892,
-"Kampionatet nuk fitohen në arenë. Fitohen në mijëra orë stërvitje,",
+61.095,
+"Kampionatet nuk fitohen në arenë.",
 "Kampionatet"
 ],
 [
+61.095,
 63.892,
-69.703,
-"në vrapin e orës 5 të mëngjesit, kur bie shi, kur të gjithë flenë.",
+"Fitohen në mijëra orë stërvitje,",
+"stërvitje"
+],
+[
+63.892,
+66.753,
+"në vrapin e orës 5 të mëngjesit,",
 "mëngjesit"
 ],
 [
+66.753,
 69.703,
+"kur bie shi, kur të gjithë flenë.",
+"gjithë"
+],
+[
+69.703,
+71.066,
+"Atëherë fitohen.",
+"Atëherë"
+],
+[
+71.066,
 75.69,
-"Atëherë fitohen. Mënyra si sillesh në gjërat e vogla ndërton karakterin.",
+"Mënyra si sillesh në gjërat e vogla ndërton karakterin.",
 "karakterin"
 ]
 ],
@@ -9565,63 +11994,140 @@
 0.37
 ]
 ],
-"name": "44. Lavdia ime ndodh në errësirë",
-"skip": true
+"name": "44. Lavdia ime ndodh në errësirë"
 },
 {
 "id": "TK6",
 "srcname": "take",
 "page": "motiv",
 "dur": 72.71,
-"style": "ig",
+"style": "punch",
 "units": [
 [
 0.21,
-14.447,
-"Përkushtimi do të thotë të mbash qëndrim për veten. Të dorëzosh atë që premton.",
+4.492,
+"Përkushtimi do të thotë",
 "Përkushtimi"
 ],
 [
+4.492,
+9.519,
+"të mbash qëndrim për veten.",
+"qëndrim"
+],
+[
+9.519,
 14.447,
-21.017,
-"Po sikur ta japësh gjithçka e prapë të mos mjaftojë?",
+"Të dorëzosh atë që premton.",
+"dorëzosh"
+],
+[
+14.447,
+17.9,
+"Po sikur ta japësh gjithçka",
 "gjithçka"
 ],
 [
+17.9,
 21.017,
-29.43,
-"Po sikur të dobësohesh rrugës e të dorëzohesh para emocioneve?",
+"e prapë të mos mjaftojë?",
+"mjaftojë"
+],
+[
+21.017,
+24.741,
+"Po sikur të dobësohesh rrugës",
 "dobësohesh"
 ],
 [
+24.741,
 29.43,
-33.602,
-"Shumë njerëz dekurajohen, zhgënjehen e thonë: s'ka punë,",
+"e të dorëzohesh para emocioneve?",
+"dorëzohesh"
+],
+[
+29.43,
+31.43,
+"Shumë njerëz dekurajohen,",
 "dekurajohen"
 ],
 [
+31.43,
 33.602,
+"zhgënjehen e thonë: s'ka punë,",
+"zhgënjehen"
+],
+[
+33.602,
+36.327,
+"dhe kthehen te ajo që bënin më parë,",
+"kthehen"
+],
+[
+36.327,
 38.31,
-"dhe kthehen te ajo që bënin më parë, duke thënë që s'funksionon.",
+"duke thënë që s'funksionon.",
 "s'funksionon"
 ],
 [
 40.47,
-51.583,
-"Jeta ndodh. Ndodhin gjëra jashtë kontrollit tënd. Mund të reagosh si duhet, ose ta lësh të të rrëzojë.",
+41.92,
+"Jeta ndodh.",
+"ndodh"
+],
+[
+41.92,
+45.671,
+"Ndodhin gjëra jashtë kontrollit tënd.",
 "kontrollit"
 ],
 [
+45.671,
+48.569,
+"Mund të reagosh si duhet,",
+"reagosh"
+],
+[
+48.569,
 51.583,
-58.622,
-"Nuk është ajo që të ndodh që përcakton të ardhmen, por si reagon ti.",
+"ose ta lësh të të rrëzojë.",
+"rrëzojë"
+],
+[
+51.583,
+53.62,
+"Nuk është ajo që të",
+null
+],
+[
+53.62,
+56.836,
+"ndodh që përcakton të ardhmen,",
 "përcakton"
 ],
 [
+56.836,
 58.622,
-68.9,
-"Kam dështuar sërish e sërish, prandaj kam sukses. Ti zgjedh: a do të të thyejë dështimi",
+"por si reagon ti.",
+"reagon"
+],
+[
+58.622,
+62.112,
+"Kam dështuar sërish e sërish,",
 "dështuar"
+],
+[
+62.112,
+64.398,
+"prandaj kam sukses.",
+"prandaj"
+],
+[
+64.398,
+68.9,
+"Ti zgjedh: a do të të thyejë dështimi",
+"dështimi"
 ],
 [
 68.9,
@@ -9807,15 +12313,14 @@
 3.24
 ]
 ],
-"name": "45. Dështimi të thyen apo të bën",
-"skip": true
+"name": "45. Dështimi të thyen apo të bën"
 },
 {
 "id": "N8",
 "srcname": "nobody",
 "page": "motiv",
 "dur": 62.0,
-"style": "ig",
+"style": "box",
 "units": [
 [
 0.2,
@@ -9831,15 +12336,27 @@
 ],
 [
 12.312,
-20.43,
-"Është procesi i punës që të ndërtoi. Prandaj shumica humbni në lojë.",
+16.57,
+"Është procesi i punës që të ndërtoi.",
 "procesi"
 ],
 [
+16.57,
 20.43,
-25.706,
-"Sepse mendoni që puna ndodh kur del dielli. Kur ndizen dritat.",
+"Prandaj shumica humbni në lojë.",
+"Prandaj"
+],
+[
+20.43,
+24.149,
+"Sepse mendoni që puna ndodh kur del dielli.",
 "mendoni"
+],
+[
+24.149,
+25.706,
+"Kur ndizen dritat.",
+"ndizen"
 ],
 [
 25.706,
@@ -9849,9 +12366,15 @@
 ],
 [
 30.03,
-39.643,
-"Puna e vërtetë është në errësirë, kur askush s'të sheh. Kur askush s'e di çfarë po bën.",
+36.178,
+"Puna e vërtetë është në errësirë, kur askush s'të sheh.",
 "errësirë"
+],
+[
+36.178,
+39.643,
+"Kur askush s'e di çfarë po bën.",
+"askush"
 ],
 [
 39.643,
@@ -9861,9 +12384,15 @@
 ],
 [
 45.57,
-51.696,
-"Problemi është që doni që dikush tjetër t'ju mbështesë. Ëndrra jote është e jotja.",
+49.99,
+"Problemi është që doni që dikush tjetër t'ju mbështesë.",
 "mbështesë"
+],
+[
+49.99,
+51.696,
+"Ëndrra jote është e jotja.",
+"Ëndrra"
 ],
 [
 51.696,
@@ -9873,9 +12402,15 @@
 ],
 [
 55.418,
-61.65,
-"kjo është koha ime. Nesër, nesër, nesër. S'ka nesër. Kemi vetëm sot.",
+58.517,
+"kjo është koha ime. Nesër, nesër,",
 "Nesër"
+],
+[
+58.517,
+61.65,
+"nesër. S'ka nesër. Kemi vetëm sot.",
+"nesër"
 ]
 ],
 "zooms": [
@@ -10025,7 +12560,6 @@
 1.44
 ]
 ],
-"name": "46. Puna e vërtetë është kur askush s'të sheh",
-"skip": true
+"name": "46. Puna e vërtetë është kur askush s'të sheh"
 }
 ]
