@@ -1,4 +1,5 @@
 import json, subprocess, os
+import numpy as np
 from faster_whisper import WhisperModel
 want = json.load(open('posted/want.json'))
 assets = {}
@@ -14,8 +15,8 @@ for n in want:
     tag, name = assets[n]
     subprocess.run(['gh', 'release', 'download', tag, '-p', name, '-O', 'z.zip', '--clobber'], check=True)
     subprocess.run(['unzip', '-o', '-q', 'z.zip', 'video.mp4'], check=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'video.mp4', '-ac', '1', '-ar', '16000', 'a.wav'], check=True)
-    segs, _ = m.transcribe('a.wav', beam_size=1, vad_filter=True)
+    a = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', 'video.mp4', '-f', 's16le', '-ac', '1', '-ar', '16000', '-']), np.int16).astype(np.float32) / 32768
+    segs, _ = m.transcribe(a, beam_size=1, vad_filter=True)
     out[n] = ' '.join(s.text.strip() for s in segs)
     print(n, out[n][:90], flush=True)
 json.dump(out, open('posted/tx.json', 'w'), indent=0)
