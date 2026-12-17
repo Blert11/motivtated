@@ -171,3 +171,11 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - The 56 clips made on 2026-12-15 (with the follow outro): AI Muslimani 33-66 on the imanivated YouTube channel, AI Motivuesi 25-46 on the motivtated channel. None of them was posted anywhere before.
 - Five a day per channel at 11:00, 13:00, 15:00, 19:00, 21:00 Europe/Budapest (lane 5 keeps the even hours), from 2026-12-18.
 - Packages `YI####.zip` / `YM####.zip` in the `albanian-yt` release (caption.txt is the YouTube description); media in `lane8-media`, deleted 2 h after posting.
+
+## Lane 9: English-caption Shorts (imanivated / motivtated YouTube via Zernio)
+Asked by Blert on 2026-12-17: the 2026-12-15 batch re-made with English captions (word-by-word and mixed caption
+styles, page logos, follow outro). 24 Islamic clips on imanivated, 21 motivation clips on motivtated, 5 a day per
+channel at 11:00, 13:00, 15:00, 19:00, 21:00 Europe/Budapest from 2026-12-18. Clips already posted on a channel were
+left out (Musa rain story, "It's the tenth round"; checked by transcript against the posted shorts), and so were the
+Albanian-language lecture clips. Plan: lane9-schedule.json, ledger: lane9-state.json, bundles: english-yt release.
+The Albanian versions must never go on YouTube; lane 8 stays disabled.
