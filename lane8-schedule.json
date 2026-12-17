@@ -1,0 +1,681 @@
+{
+ "version": 1,
+ "enabled": true,
+ "timezone": "Europe/Budapest",
+ "authorized_on": "2026-12-17",
+ "note": "Blert 2026-12-17: the new Albanian clips (made 2026-12-15, with follow outro) as YouTube Shorts via Zernio, 5 a day per channel. AI Muslimani 33-66 on imanivated, AI Motivuesi 25-46 on motivtated. None posted before.",
+ "rows": [
+  {
+   "key": "imanivated:YI0033",
+   "page": "imanivated",
+   "clip_id": "YI0033",
+   "asset_name": "YI0033.zip",
+   "bundle_sha256": "2b9f7834c9b85816b61f81c2da8c058a3fc277ceb1eaa68897ba0ad7206a288b",
+   "due_at": "2026-12-18T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Musai kërkoi shi"
+  },
+  {
+   "key": "imanivated:YI0034",
+   "page": "imanivated",
+   "clip_id": "YI0034",
+   "asset_name": "YI0034.zip",
+   "bundle_sha256": "0565940ef339f471da8b160e56134a25564058d643273b6621ce02500d39af70",
+   "due_at": "2026-12-18T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Hidhe në det dhe mos ki frikë"
+  },
+  {
+   "key": "imanivated:YI0035",
+   "page": "imanivated",
+   "clip_id": "YI0035",
+   "asset_name": "YI0035.zip",
+   "bundle_sha256": "9ab73f34c840fea2e113f32ceacb92b600b037495233631adc41e040a9683d11",
+   "due_at": "2026-12-18T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Të gjitha i bëra sepse të dua"
+  },
+  {
+   "key": "imanivated:YI0036",
+   "page": "imanivated",
+   "clip_id": "YI0036",
+   "asset_name": "YI0036.zip",
+   "bundle_sha256": "637dd5ff09f7723a29ac5d613afb10f59ac0dd678a0de9bf37da9b122b73b826",
+   "due_at": "2026-12-18T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Edhe përtacia është epsh"
+  },
+  {
+   "key": "imanivated:YI0037",
+   "page": "imanivated",
+   "clip_id": "YI0037",
+   "asset_name": "YI0037.zip",
+   "bundle_sha256": "990e1b309639228c2c1a0bbca0fcaa549153ccd15a55f67c7f2b085cf03ac87e",
+   "due_at": "2026-12-18T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kur ndihesh i humbur"
+  },
+  {
+   "key": "imanivated:YI0038",
+   "page": "imanivated",
+   "clip_id": "YI0038",
+   "asset_name": "YI0038.zip",
+   "bundle_sha256": "678f7da496240eaa96185fa1c348b45161049b0524e55954cc50a489304c4aaa",
+   "due_at": "2026-12-19T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Një mëkatar mes tyre"
+  },
+  {
+   "key": "imanivated:YI0039",
+   "page": "imanivated",
+   "clip_id": "YI0039",
+   "asset_name": "YI0039.zip",
+   "bundle_sha256": "f85f87633526f6b112a46c47db06d2b54a344e835c9c6c6ad276fe0f723716bb",
+   "due_at": "2026-12-19T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "E kemi humbur besimin te Allahu"
+  },
+  {
+   "key": "imanivated:YI0040",
+   "page": "imanivated",
+   "clip_id": "YI0040",
+   "asset_name": "YI0040.zip",
+   "bundle_sha256": "f8ce86daaa1802cedc2859c7e9a0e3d106d3197a70d0acd0c58473e312b3048f",
+   "due_at": "2026-12-19T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kur dashuria për Allahun dobësohet"
+  },
+  {
+   "key": "imanivated:YI0041",
+   "page": "imanivated",
+   "clip_id": "YI0041",
+   "asset_name": "YI0041.zip",
+   "bundle_sha256": "e6b1093a06d478d69c989f2402530b578e8fd6f0d349edb4ba90e7c2ef8d604a",
+   "due_at": "2026-12-19T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Si do të përgjigjem për kohën time"
+  },
+  {
+   "key": "imanivated:YI0042",
+   "page": "imanivated",
+   "clip_id": "YI0042",
+   "asset_name": "YI0042.zip",
+   "bundle_sha256": "9708628f5ff45661428d7ab4acdb5c244d26e4de2c8065fc4cb7269d1ad52582",
+   "due_at": "2026-12-19T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Allahu na dha një hartë"
+  },
+  {
+   "key": "imanivated:YI0043",
+   "page": "imanivated",
+   "clip_id": "YI0043",
+   "asset_name": "YI0043.zip",
+   "bundle_sha256": "ded7ccd34a5bdd0983380cd50f46b85d3fef1bd101948f931fee507d498a6de2",
+   "due_at": "2026-12-20T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Luksi i fshehjes së mëkateve"
+  },
+  {
+   "key": "imanivated:YI0044",
+   "page": "imanivated",
+   "clip_id": "YI0044",
+   "asset_name": "YI0044.zip",
+   "bundle_sha256": "d8dec499082aa7c12199e9462ff8104c6d0c00b8759d077b6101f2fe8aef4ca4",
+   "due_at": "2026-12-20T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Nuk i besojmë sepse s'e njohim"
+  },
+  {
+   "key": "imanivated:YI0045",
+   "page": "imanivated",
+   "clip_id": "YI0045",
+   "asset_name": "YI0045.zip",
+   "bundle_sha256": "55cd12eab1a2000d632b1bd03fc018d05f330654422c8d2f7bfa8c79fd7bed15",
+   "due_at": "2026-12-20T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Çdo pjesë e trupit është dhuratë"
+  },
+  {
+   "key": "imanivated:YI0046",
+   "page": "imanivated",
+   "clip_id": "YI0046",
+   "asset_name": "YI0046.zip",
+   "bundle_sha256": "5f6d7d67d084782ad4dc9c3f72aab4e7c0406f248da71b506224b5355458e39e",
+   "due_at": "2026-12-20T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Shtyp snooze dhe e humb sabahun"
+  },
+  {
+   "key": "imanivated:YI0047",
+   "page": "imanivated",
+   "clip_id": "YI0047",
+   "asset_name": "YI0047.zip",
+   "bundle_sha256": "9e6e66aadca8b2a46977f7754f680de8ac6c311d09895d81a7ae241cbc61eb8b",
+   "due_at": "2026-12-20T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Vëllai që më pagoi darkën"
+  },
+  {
+   "key": "imanivated:YI0048",
+   "page": "imanivated",
+   "clip_id": "YI0048",
+   "asset_name": "YI0048.zip",
+   "bundle_sha256": "16eaaf0e57240ac578eb5687a924e6f89138267c5514204e326bbda941238eac",
+   "due_at": "2026-12-21T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Shiu ra pas pendimit"
+  },
+  {
+   "key": "imanivated:YI0049",
+   "page": "imanivated",
+   "clip_id": "YI0049",
+   "asset_name": "YI0049.zip",
+   "bundle_sha256": "dadd85faf6e1cf4c4dcb5099fc03cc7a9b11f32e936fbb3e7424278287619a50",
+   "due_at": "2026-12-21T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Allahu na dërgon gjarpërinj"
+  },
+  {
+   "key": "imanivated:YI0050",
+   "page": "imanivated",
+   "clip_id": "YI0050",
+   "asset_name": "YI0050.zip",
+   "bundle_sha256": "35703847a5a508a205b144948be1e61ac4d831f2013dac7c5f2834bf7bdfd94d",
+   "due_at": "2026-12-21T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Telefoni nuk të lë vetëm"
+  },
+  {
+   "key": "imanivated:YI0051",
+   "page": "imanivated",
+   "clip_id": "YI0051",
+   "asset_name": "YI0051.zip",
+   "bundle_sha256": "3a444c35681b85a750a3af30667ebf19d656edfbb60369bc892ce948f017e64b",
+   "due_at": "2026-12-21T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Zbute nefsin si kalin e egër"
+  },
+  {
+   "key": "imanivated:YI0052",
+   "page": "imanivated",
+   "clip_id": "YI0052",
+   "asset_name": "YI0052.zip",
+   "bundle_sha256": "84c23e883f6dc1c95921cee036881c17fd56842227f01245c4f5d619ae569f05",
+   "due_at": "2026-12-21T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kurani të lexon ty"
+  },
+  {
+   "key": "imanivated:YI0053",
+   "page": "imanivated",
+   "clip_id": "YI0053",
+   "asset_name": "YI0053.zip",
+   "bundle_sha256": "814138a4b0d9e81f3d4ddefebafa23f1a4be6f0135917f1d615312f389847822",
+   "due_at": "2026-12-22T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Aq burrë sa ta pranosh gabimin"
+  },
+  {
+   "key": "imanivated:YI0054",
+   "page": "imanivated",
+   "clip_id": "YI0054",
+   "asset_name": "YI0054.zip",
+   "bundle_sha256": "99a7f90e138d18eae27adf92a64af528f77441c4d9900433700b69b439ea27dc",
+   "due_at": "2026-12-22T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Ikim drejt telefonave"
+  },
+  {
+   "key": "imanivated:YI0055",
+   "page": "imanivated",
+   "clip_id": "YI0055",
+   "asset_name": "YI0055.zip",
+   "bundle_sha256": "9cba840371d30357a0803a31012bf15247c64e178e01e55e0641a28cd7dd511f",
+   "due_at": "2026-12-22T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kurani është letër nga Allahu"
+  },
+  {
+   "key": "imanivated:YI0056",
+   "page": "imanivated",
+   "clip_id": "YI0056",
+   "asset_name": "YI0056.zip",
+   "bundle_sha256": "a12a9503e0f4c7ade56328938977ee9a932576628554283fce8c38cac37b0954",
+   "due_at": "2026-12-22T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kopshti që lihet pas dore"
+  },
+  {
+   "key": "imanivated:YI0057",
+   "page": "imanivated",
+   "clip_id": "YI0057",
+   "asset_name": "YI0057.zip",
+   "bundle_sha256": "9b55afbd709a748e5f3cec581e147edde6842ef7884065ca7e04f76c06af85fc",
+   "due_at": "2026-12-22T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Mos shiko atë që s'e ke"
+  },
+  {
+   "key": "imanivated:YI0058",
+   "page": "imanivated",
+   "clip_id": "YI0058",
+   "asset_name": "YI0058.zip",
+   "bundle_sha256": "c63e0864cbeaa8b69c5cb9ef6b5ceb948d2285efa42e783149ab44e20894a07d",
+   "due_at": "2026-12-23T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Sekreti i fitores"
+  },
+  {
+   "key": "imanivated:YI0059",
+   "page": "imanivated",
+   "clip_id": "YI0059",
+   "asset_name": "YI0059.zip",
+   "bundle_sha256": "7a60400686b6de58e181bc84795eaf76b89195f97783acc1c719e78789be496f",
+   "due_at": "2026-12-23T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Pesë namazet janë orari yt"
+  },
+  {
+   "key": "imanivated:YI0060",
+   "page": "imanivated",
+   "clip_id": "YI0060",
+   "asset_name": "YI0060.zip",
+   "bundle_sha256": "b39c42c2e3fcaab574478719b5d525827a87958e0daf00018a61c470ce15b79b",
+   "due_at": "2026-12-23T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Fillo nga pesë namazet"
+  },
+  {
+   "key": "imanivated:YI0061",
+   "page": "imanivated",
+   "clip_id": "YI0061",
+   "asset_name": "YI0061.zip",
+   "bundle_sha256": "5314170d56ca8b05d8a4998a324b35f9f764e275c79e441a27d2dd06fedde3c0",
+   "due_at": "2026-12-23T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Çelësi i qiejve: dy, dy, dy, dy"
+  },
+  {
+   "key": "imanivated:YI0062",
+   "page": "imanivated",
+   "clip_id": "YI0062",
+   "asset_name": "YI0062.zip",
+   "bundle_sha256": "2ee8cdc99f162d576c214074af16e930b86525a7c3d23de8a1567b04a605ab83",
+   "due_at": "2026-12-23T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kur raporti me Allahun përmirësohet"
+  },
+  {
+   "key": "imanivated:YI0063",
+   "page": "imanivated",
+   "clip_id": "YI0063",
+   "asset_name": "YI0063.zip",
+   "bundle_sha256": "601871d985317caa11af7a888e23a00c61e196986d6e97180a51179eba0a18e1",
+   "due_at": "2026-12-24T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Çka e prish raportin me Allahun"
+  },
+  {
+   "key": "imanivated:YI0064",
+   "page": "imanivated",
+   "clip_id": "YI0064",
+   "asset_name": "YI0064.zip",
+   "bundle_sha256": "b3e4318460a715b25b79d5ea3d1fb9d2e4a0bf5e64c845bc784adcec161e7955",
+   "due_at": "2026-12-24T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Mëkati është si aksidenti"
+  },
+  {
+   "key": "imanivated:YI0065",
+   "page": "imanivated",
+   "clip_id": "YI0065",
+   "asset_name": "YI0065.zip",
+   "bundle_sha256": "d54e33dd9a5bff68a060e12b311ece7b4c307b0737348d22e3518208cf40f70f",
+   "due_at": "2026-12-24T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Pendimi nuk është fundi i rrugës"
+  },
+  {
+   "key": "imanivated:YI0066",
+   "page": "imanivated",
+   "clip_id": "YI0066",
+   "asset_name": "YI0066.zip",
+   "bundle_sha256": "f354171a1c256f0e6d250af58a23ece66a8123f9cb6acac8862a88bc7805dbce",
+   "due_at": "2026-12-24T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Lutja që Pejgamberi ia mësoi Muadhit"
+  },
+  {
+   "key": "motivtated:YM0025",
+   "page": "motivtated",
+   "clip_id": "YM0025",
+   "asset_name": "YM0025.zip",
+   "bundle_sha256": "fc50f51a1cc3fab51aa4cabfa46961a00d8806a23963ad8eb865b42435fe5eda",
+   "due_at": "2026-12-18T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Jeta godet më fort se kushdo"
+  },
+  {
+   "key": "motivtated:YM0026",
+   "page": "motivtated",
+   "clip_id": "YM0026",
+   "asset_name": "YM0026.zip",
+   "bundle_sha256": "bf7bdf70d1117952b462862095c0aedac5058b87f2b7d4e03223233071b1af6c",
+   "due_at": "2026-12-18T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Disiplina është varësia më e mirë"
+  },
+  {
+   "key": "motivtated:YM0027",
+   "page": "motivtated",
+   "clip_id": "YM0027",
+   "asset_name": "YM0027.zip",
+   "bundle_sha256": "d2ca3a522b1e424c56e45e9c4db162caca7f9967225460f63567388a4d194885",
+   "due_at": "2026-12-18T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kurrë s'është vonë"
+  },
+  {
+   "key": "motivtated:YM0028",
+   "page": "motivtated",
+   "clip_id": "YM0028",
+   "asset_name": "YM0028.zip",
+   "bundle_sha256": "fa3e7c28dbc632073dc772f1492041f3d27dc8169ad3e383349f4d9f57ad54cf",
+   "due_at": "2026-12-18T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Ndrysho veten, ndryshon gjithçka"
+  },
+  {
+   "key": "motivtated:YM0029",
+   "page": "motivtated",
+   "clip_id": "YM0029",
+   "asset_name": "YM0029.zip",
+   "bundle_sha256": "f94551fd54b4c14d550b523e7e1826499581fc3f5887c00f7b5dea50a3bd8bb9",
+   "due_at": "2026-12-18T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Ndalo shpërqendrimin"
+  },
+  {
+   "key": "motivtated:YM0030",
+   "page": "motivtated",
+   "clip_id": "YM0030",
+   "asset_name": "YM0030.zip",
+   "bundle_sha256": "bd05f23fbfea54ac6d1cffa45ae791516fa83eb89f7baae1d0394bcf92013a6a",
+   "due_at": "2026-12-19T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Pse lind varësia"
+  },
+  {
+   "key": "motivtated:YM0031",
+   "page": "motivtated",
+   "clip_id": "YM0031",
+   "asset_name": "YM0031.zip",
+   "bundle_sha256": "e4873ae65f0b2470081bcfe65a4ec33dd67daeb406615583882094a6e1a966fe",
+   "due_at": "2026-12-19T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Thjesht vendos kush do të jesh"
+  },
+  {
+   "key": "motivtated:YM0032",
+   "page": "motivtated",
+   "clip_id": "YM0032",
+   "asset_name": "YM0032.zip",
+   "bundle_sha256": "9b8ed5ad2bb05c0d99c524636adee3a8b60256038bf3bf419ecf8a469166d0ec",
+   "due_at": "2026-12-19T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kurrë s'hoqa dorë"
+  },
+  {
+   "key": "motivtated:YM0033",
+   "page": "motivtated",
+   "clip_id": "YM0033",
+   "asset_name": "YM0033.zip",
+   "bundle_sha256": "ee44dab7464a0de46ca6046a9b9e213449e0c32180cbee4da54bb22b1f8346c9",
+   "due_at": "2026-12-19T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Shkëputu nga qëllimi"
+  },
+  {
+   "key": "motivtated:YM0034",
+   "page": "motivtated",
+   "clip_id": "YM0034",
+   "asset_name": "YM0034.zip",
+   "bundle_sha256": "ad08b5a39403112614cf75d0e8306d840652d307c81290522b0e9066af5bea6a",
+   "due_at": "2026-12-19T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Pusho në fund, jo në mes"
+  },
+  {
+   "key": "motivtated:YM0035",
+   "page": "motivtated",
+   "clip_id": "YM0035",
+   "asset_name": "YM0035.zip",
+   "bundle_sha256": "84327d1e4a90ece9c262959028b4c4320bf8d479823068e0f8c48a49cf0f8199",
+   "due_at": "2026-12-20T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Mos hiq kurrë dorë nga vetja"
+  },
+  {
+   "key": "motivtated:YM0036",
+   "page": "motivtated",
+   "clip_id": "YM0036",
+   "asset_name": "YM0036.zip",
+   "bundle_sha256": "1c900defd4543c516690be5e854c6e995353a3a256b68f89b206990560d01dc7",
+   "due_at": "2026-12-20T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Si të rrëmben dopamina"
+  },
+  {
+   "key": "motivtated:YM0037",
+   "page": "motivtated",
+   "clip_id": "YM0037",
+   "asset_name": "YM0037.zip",
+   "bundle_sha256": "f15f0201bca5951332c16342d03b015dc691cb6eea7f83ca3ead21b38cc0eb5a",
+   "due_at": "2026-12-20T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Mos qaj që të heqësh dorë"
+  },
+  {
+   "key": "motivtated:YM0038",
+   "page": "motivtated",
+   "clip_id": "YM0038",
+   "asset_name": "YM0038.zip",
+   "bundle_sha256": "334498af7455dab656aadd256613f937e3cc3eed3026f1b4667d1dba3dbf44a4",
+   "due_at": "2026-12-20T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kur do të heqësh dorë, mos e bëj"
+  },
+  {
+   "key": "motivtated:YM0039",
+   "page": "motivtated",
+   "clip_id": "YM0039",
+   "asset_name": "YM0039.zip",
+   "bundle_sha256": "7ff993e9827005ac54a5cffe6652ae0921e1a67b38f20f595bb71cad8af543a5",
+   "due_at": "2026-12-20T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Jeta të ka çuar pas litarëve"
+  },
+  {
+   "key": "motivtated:YM0040",
+   "page": "motivtated",
+   "clip_id": "YM0040",
+   "asset_name": "YM0040.zip",
+   "bundle_sha256": "c09f15b54b310dd22c3adfb91178f643bf1a50a66e3f1dc1a8a0e422b3bdfe4d",
+   "due_at": "2026-12-21T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Kush ta kap vëmendjen, ta kap energjinë"
+  },
+  {
+   "key": "motivtated:YM0041",
+   "page": "motivtated",
+   "clip_id": "YM0041",
+   "asset_name": "YM0041.zip",
+   "bundle_sha256": "5b4c6c81b547eea694a99228fd175bb40faea43a00e54f53b7fc09a22a0f365a",
+   "due_at": "2026-12-21T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Ti meriton një jetë më të mirë"
+  },
+  {
+   "key": "motivtated:YM0042",
+   "page": "motivtated",
+   "clip_id": "YM0042",
+   "asset_name": "YM0042.zip",
+   "bundle_sha256": "ed2093d66802a094d675f83e5ba8f8dd6c6d1eae250e3e86fb714e9f3e3f92a1",
+   "due_at": "2026-12-21T15:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Jam bërë i pathyeshëm"
+  },
+  {
+   "key": "motivtated:YM0043",
+   "page": "motivtated",
+   "clip_id": "YM0043",
+   "asset_name": "YM0043.zip",
+   "bundle_sha256": "41a099dbccf44fe785f31d1c225e210d42831a6137650890f98fba622588d132",
+   "due_at": "2026-12-21T19:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Pse s'fillon nesër?"
+  },
+  {
+   "key": "motivtated:YM0044",
+   "page": "motivtated",
+   "clip_id": "YM0044",
+   "asset_name": "YM0044.zip",
+   "bundle_sha256": "bae96e47f4f7dde26cdfed1454a359381ea5cc59c1b5ebe6d49aab51f37491aa",
+   "due_at": "2026-12-21T21:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Lavdia ime ndodh në errësirë"
+  },
+  {
+   "key": "motivtated:YM0045",
+   "page": "motivtated",
+   "clip_id": "YM0045",
+   "asset_name": "YM0045.zip",
+   "bundle_sha256": "874c2f8995717d17e53364ff58c336d36a6d3d12ba9d7f68be52ed1a7865019c",
+   "due_at": "2026-12-22T11:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Dështimi të thyen apo të bën"
+  },
+  {
+   "key": "motivtated:YM0046",
+   "page": "motivtated",
+   "clip_id": "YM0046",
+   "asset_name": "YM0046.zip",
+   "bundle_sha256": "19e3f60adaeaa0782a130f9b29ec49f0480eb96017c147894c3c5f335ed55acc",
+   "due_at": "2026-12-22T13:00:00+01:00",
+   "platforms": [
+    "youtube"
+   ],
+   "title": "Puna e vërtetë është kur askush s'të sheh"
+  }
+ ]
+}

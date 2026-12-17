@@ -164,3 +164,10 @@ Older Pages-hosted records are still cleaned through the Pages code path.
 - `publisher/lane7.py` (same engine and safety rules as lane 6), workflow `lane7-publisher.yml` (hourly at minute 41; push to `lane7-kick` runs it now), plan `lane7-schedule.json`, ledgers `lane7-<page>-state.json`, packages in the `albanian-inputs` release (uploaded from branch `claude-bundles-albanian`), media release `lane7-media`.
 - AI Motivuesi uses the first Buffer account (BUFFER_API_KEY), AI Muslimani the fourth (BUFFER_API_KEY_4). Captions: the clip title, one hashtag (#aimuslimani / #aimotivuesi) and one emoji.
 - Pause: set `enabled` to false in `lane7-schedule.json`.
+
+## Lane 8: Albanian clips as YouTube Shorts (Zernio), authorized 2026-12-17
+
+- `publisher/lane8.py`, plan `lane8-schedule.json`, ledger `lane8-state.json` (publisher-state), workflow `lane8-publisher.yml` (hourly at :47, or push to `lane8-kick`).
+- The 56 clips made on 2026-12-15 (with the follow outro): AI Muslimani 33-66 on the imanivated YouTube channel, AI Motivuesi 25-46 on the motivtated channel. None of them was posted anywhere before.
+- Five a day per channel at 11:00, 13:00, 15:00, 19:00, 21:00 Europe/Budapest (lane 5 keeps the even hours), from 2026-12-18.
+- Packages `YI####.zip` / `YM####.zip` in the `albanian-yt` release (caption.txt is the YouTube description); media in `lane8-media`, deleted 2 h after posting.
