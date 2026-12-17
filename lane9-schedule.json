@@ -1,9 +1,9 @@
 {
  "version": 1,
- "enabled": true,
+ "enabled": false,
  "timezone": "Europe/Budapest",
  "authorized_on": "2026-12-17",
- "note": "Blert 2026-12-17: the 2026-12-15 batch re-made with ENGLISH captions as YouTube Shorts via Zernio, 5 a day per channel (Islamic clips on imanivated, motivation clips on motivtated). Clips already posted on a channel were left out. The Albanian versions must never go on YouTube (lane 8 stays off).",
+ "note": "Blert 2026-12-17: the 2026-12-15 batch re-made with ENGLISH captions as YouTube Shorts via Zernio, 5 a day per channel (Islamic clips on imanivated, motivation clips on motivtated). Clips already posted on a channel were left out. The Albanian versions must never go on YouTube (lane 8 stays off). 2026-12-18: Blert asked for centred captions, other styles and no blurred bars, so this first set is cancelled and re-made.",
  "rows": [
   {
    "key": "imanivated:EI0001",
@@ -545,5 +545,6 @@
    ],
    "title": "The grind is the process"
   }
- ]
+ ],
+ "cancel_all": true
 }
