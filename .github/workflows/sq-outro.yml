@@ -1,0 +1,47 @@
+name: SQ outro
+'on':
+  push:
+    branches: [sq-work]
+    paths: ['outro.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: outro.json
+      - id: p
+        run: echo "ids=$(python3 -c "import json;print(json.dumps(json.load(open('outro.json'))))")" >> "$GITHUB_OUTPUT"
+  outro:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /outro.py
+            /clips.json
+            /fonts/
+            /logos/
+      - run: |
+          for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep 20; done
+          pip install -q "opencv-python-headless<5" numpy pillow
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download sq-out -p "${{ matrix.id }}.mp4" -D in_clip --clobber
+          read PAGE LOGO < <(python3 -c "import json;c=next(x for x in json.load(open('clips.json')) if x['id']=='${{ matrix.id }}');print(c['page'],c['logo'])")
+          mkdir -p fin && python outro.py in_clip/${{ matrix.id }}.mp4 fin/${{ matrix.id }}.mp4 $PAGE logos/$LOGO
+          gh release view sq-final >/dev/null 2>&1 || gh release create sq-final --title "SQ final clips" --notes "Clips with follow outro" --prerelease
+          gh release upload sq-final fin/${{ matrix.id }}.mp4 --clobber
