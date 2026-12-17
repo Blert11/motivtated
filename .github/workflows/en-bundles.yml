@@ -1,5 +1,5 @@
 name: EN YouTube bundles
-# Builds lane-9 bundles from the en-final clips, uploads them to the english-yt release (never overwrites)
+# Builds lane-9 bundles from the en-final2 clips, uploads them to the english-yt release (never overwrites)
 # and commits en/expected.json with their digests.
 'on':
   push:
@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p fin && gh release download en-final -p "*.mp4" -D fin
+          mkdir -p fin && gh release download en-final2 -p "*.mp4" -D fin
           EXPECTED=en/expected.json python3 en/build_bundles.py en/bmeta.json fin bundles
           gh release view english-yt >/dev/null 2>&1 || gh release create english-yt --title "English YouTube Shorts inputs" --notes "Bundles for lane 9" --prerelease --target main
           have=$(gh release view english-yt --json assets -q '.assets[].name')

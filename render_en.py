@@ -51,7 +51,7 @@ def build_ass_en(units, style, path):
     W, H = R.W, R.H
     font, size, bold, col, sp, _ = STY[style]
     maxw = 940
-    x, y = W // 2, int(H * 0.75)
+    x, y = W // 2, H // 2   # 2026-12-18: captions in the centre
     ev = []
     for u in units:
         t0, t1, text, key, wts = u

@@ -1,5 +1,5 @@
 name: EN render
-# English-caption YouTube versions (@imanivated / @motivtated): render + follow outro -> release en-final
+# English-caption YouTube versions (@imanivated / @motivtated): render + follow outro -> release en-final2
 'on':
   push:
     branches: [en-work]
@@ -19,8 +19,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view en-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create en-final -R ${{ github.repository }} --title "EN final clips" --notes "English-caption YouTube versions" --prerelease
-          gh release view en-final -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
+          gh release view en-final2 -R ${{ github.repository }} >/dev/null 2>&1 || gh release create en-final2 -R ${{ github.repository }} --title "EN final clips" --notes "English-caption YouTube versions" --prerelease
+          gh release view en-final2 -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
           echo "ids=$(python3 -c "import json;h=set(open('have.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_en.json')) if not c.get('skip') and c['id']+'.mp4' not in h]))")" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
@@ -57,4 +57,4 @@ jobs:
           eval "$(python3 -c "import json,shlex;c=next(x for x in json.load(open('clips_en.json')) if x['id']=='$ID');o=c['outro'];print('PAGE=%s LOGO=%s OUTRO_NAME=%s OUTRO_HANDLE=%s OUTRO_ACCENT=%s'%(c['page'],shlex.quote(c['logo']),shlex.quote(o['name']),shlex.quote(o['handle']),o['accent']))")"
           export OUTRO_NAME OUTRO_HANDLE OUTRO_ACCENT
           mkdir -p fin && python outro.py out/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO
-          gh release upload en-final fin/$ID.mp4 --clobber
+          gh release upload en-final2 fin/$ID.mp4 --clobber
