@@ -16,10 +16,12 @@ jobs:
         with:
           sparse-checkout: clips_en.json
       - id: p
-        run: echo "ids=$(python3 -c "import json;print(json.dumps([c['id'] for c in json.load(open('clips_en.json')) if not c.get('skip')]))")" >> "$GITHUB_OUTPUT"
-      - env:
+        env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release view en-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create en-final -R ${{ github.repository }} --title "EN final clips" --notes "English-caption YouTube versions" --prerelease
+        run: |
+          gh release view en-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create en-final -R ${{ github.repository }} --title "EN final clips" --notes "English-caption YouTube versions" --prerelease
+          gh release view en-final -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
+          echo "ids=$(python3 -c "import json;h=set(open('have.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_en.json')) if not c.get('skip') and c['id']+'.mp4' not in h]))")" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
     runs-on: ubuntu-latest
