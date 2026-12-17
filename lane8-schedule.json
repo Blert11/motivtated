@@ -1,9 +1,9 @@
 {
  "version": 1,
- "enabled": true,
+ "enabled": false,
  "timezone": "Europe/Budapest",
  "authorized_on": "2026-12-17",
- "note": "Blert 2026-12-17: the new Albanian clips (made 2026-12-15, with follow outro) as YouTube Shorts via Zernio, 5 a day per channel. AI Muslimani 33-66 on imanivated, AI Motivuesi 25-46 on motivtated. None posted before.",
+ "note": "Blert 2026-12-17: the new Albanian clips (made 2026-12-15, with follow outro) as YouTube Shorts via Zernio, 5 a day per channel. AI Muslimani 33-66 on imanivated, AI Motivuesi 25-46 on motivtated. None posted before. 2026-12-17 19:08: STOPPED by Blert - Albanian clips must NOT go on YouTube; scheduled posts cancelled.",
  "rows": [
   {
    "key": "imanivated:YI0033",
