@@ -20,7 +20,9 @@ from datetime import timedelta
 from pathlib import Path
 
 from . import lane2, lane5
-from .bundles import MAX_VIDEO, probe
+import subprocess
+
+from .bundles import MAX_VIDEO
 from .common import Stop, env, now, require, sha256
 from .github import GitHub, GitHubLedger
 
@@ -50,6 +52,25 @@ class Media(lane2.Media):
                                       'draft': False, 'prerelease': True})
             self._release = rel
         return self._release
+
+
+SHAPES = {(1080, 1920), (1080, 1440), (1080, 1080)}   # Shorts accept 9:16, 3:4 and square; the clips come in all three
+
+
+def probe(video, max_seconds=MAX_SECONDS):
+    try:
+        p = subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', str(video)],
+                           capture_output=True, text=True, encoding='utf-8', timeout=60, check=True)
+        result = json.loads(p.stdout)
+        v = next(s for s in result['streams'] if s['codec_type'] == 'video')
+        a = next(s for s in result['streams'] if s['codec_type'] == 'audio')
+        duration = float(result['format']['duration'])
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError, StopIteration):
+        raise Stop('ffprobe failed or media lacks video/audio.') from None
+    require(v['codec_name'] == 'h264' and a['codec_name'] == 'aac', 'Posting requires H.264 video and AAC audio.')
+    require((v['width'], v['height']) in SHAPES, 'Expected a 1080x1920, 1080x1440 or 1080x1080 export.')
+    require(3 <= duration <= max_seconds, f'Expected clip duration between 3 and {max_seconds} seconds.')
+    return {'duration_seconds': duration, 'width': v['width'], 'height': v['height']}
 
 
 def unpack(bundle, expected_hash, directory, page):
