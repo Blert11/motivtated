@@ -1,0 +1,32 @@
+name: EN YouTube bundles
+# Builds lane-9 bundles from the en-final clips, uploads them to the english-yt release (never overwrites)
+# and commits en/expected.json with their digests.
+'on':
+  push:
+    branches: [en-work]
+    paths: ['en/bmeta.json']
+permissions:
+  contents: write
+jobs:
+  bundles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: en
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p fin && gh release download en-final -p "*.mp4" -D fin
+          EXPECTED=en/expected.json python3 en/build_bundles.py en/bmeta.json fin bundles
+          gh release view english-yt >/dev/null 2>&1 || gh release create english-yt --title "English YouTube Shorts inputs" --notes "Bundles for lane 9" --prerelease --target main
+          have=$(gh release view english-yt --json assets -q '.assets[].name')
+          for f in bundles/*.zip; do
+            n=$(basename "$f")
+            if echo "$have" | grep -qx "$n"; then echo "exists $n"; else gh release upload english-yt "$f"; fi
+          done
+          gh release view english-yt --json assets -q '.assets|length'
+          git config user.name github-actions; git config user.email actions@github.com
+          git add en/expected.json && git commit -m "EN: bundle digests" && for i in 1 2 3 4 5; do git pull --rebase -q origin en-work && git push -q origin HEAD:en-work && break; sleep 5; done
