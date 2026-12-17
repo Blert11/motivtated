@@ -14,9 +14,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SRC, DST, PAGE, LOGO = sys.argv[1:5]
 DUR = 3.0
-NAME = {'islam': 'AI Muslimani', 'motiv': 'AI Motivuesi'}[PAGE]
-HANDLE = {'islam': '@aimuslimani', 'motiv': '@aimotivuesi'}[PAGE]
-ACCENT = {'islam': (255, 138, 36), 'motiv': (190, 242, 40)}[PAGE]
+NAME = os.environ.get('OUTRO_NAME') or {'islam': 'AI Muslimani', 'motiv': 'AI Motivuesi'}[PAGE]
+HANDLE = os.environ.get('OUTRO_HANDLE') or {'islam': '@aimuslimani', 'motiv': '@aimotivuesi'}[PAGE]
+ACCENT = tuple(int(x) for x in os.environ['OUTRO_ACCENT'].split(',')) if os.environ.get('OUTRO_ACCENT') else {'islam': (255, 138, 36), 'motiv': (190, 242, 40)}[PAGE]
 F_BOLD = 'fonts/Poppins-Bold.ttf'
 F_SEMI = 'fonts/Poppins-Medium.ttf'
 

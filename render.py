@@ -214,7 +214,7 @@ def watermark(c, lw, ly, dur):
     """fills HANDLE_EVENTS; returns the logo's x-shift expression (pixels to the left while the handle is out)"""
     global HANDLE_SZ
     HANDLE_EVENTS.clear()
-    handle = '@aimuslimani' if c['page'] == 'islam' else '@aimotivuesi'
+    handle = c.get('handle') or ('@aimuslimani' if c['page'] == 'islam' else '@aimotivuesi')
     HANDLE_SZ = 34 if W > H else 40
     hf = ImageFont.truetype('fonts/Montserrat-SemiBold.ttf', 100); ha, hd = hf.getmetrics()
     em = HANDLE_SZ * 100 / (ha + hd)                       # what libass actually draws for \\fs HANDLE_SZ
@@ -424,7 +424,7 @@ def render(c):
     xexpr = "(W-w)/2"
     HANDLE_EVENTS.clear()
     if c.get('logo'):
-        ly = int(H * (0.9 if land else {'p34': 0.88, 'p11': 0.89}.get(c.get('frame'), 0.865))); lh = (48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96)
+        ly = int(H * (0.9 if land else {'p34': 0.88, 'p11': 0.89}.get(c.get('frame'), 0.865))); lh = c.get('logo_h') or ((48 if land else 62) if 'Motivational' in c['logo'] else (74 if land else 96))
         lim = cv2.imread(f"logos/{c['logo']}", cv2.IMREAD_UNCHANGED)
         lw = int(round(lim.shape[1] * lh / lim.shape[0]))
         xexpr = watermark(c, lw, ly, dur)

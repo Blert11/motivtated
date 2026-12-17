@@ -1,0 +1,58 @@
+name: EN render
+# English-caption YouTube versions (@imanivated / @motivtated): render + follow outro -> release en-final
+'on':
+  push:
+    branches: [en-work]
+    paths: ['clips_en.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: clips_en.json
+      - id: p
+        run: echo "ids=$(python3 -c "import json;print(json.dumps([c['id'] for c in json.load(open('clips_en.json')) if not c.get('skip')]))")" >> "$GITHUB_OUTPUT"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release view en-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create en-final -R ${{ github.repository }} --title "EN final clips" --notes "English-caption YouTube versions" --prerelease
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /render.py
+            /render_en.py
+            /outro.py
+            /fetch.py
+            /clips_en.json
+            /fonts/
+            /haar/
+            /logos/
+      - run: |
+          for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep 20; done; which ffmpeg
+          pip install -q "opencv-python-headless<5" numpy pillow
+      - run: CLIPS=clips_en.json python fetch.py ${{ matrix.id }}
+      - run: CLIPS=clips_en.json python render_en.py ${{ matrix.id }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=${{ matrix.id }}
+          eval "$(python3 -c "import json,shlex;c=next(x for x in json.load(open('clips_en.json')) if x['id']=='$ID');o=c['outro'];print('PAGE=%s LOGO=%s OUTRO_NAME=%s OUTRO_HANDLE=%s OUTRO_ACCENT=%s'%(c['page'],shlex.quote(c['logo']),shlex.quote(o['name']),shlex.quote(o['handle']),o['accent']))")"
+          export OUTRO_NAME OUTRO_HANDLE OUTRO_ACCENT
+          mkdir -p fin && python outro.py out/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO
+          gh release upload en-final fin/$ID.mp4 --clobber
