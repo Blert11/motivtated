@@ -163,6 +163,34 @@ class Lane8(lane5.Lane5):
             new += 1
 
 
+def cancel_all(lane):
+    """Blert 2026-12-17: Albanian clips must not go on YouTube. Delete every scheduled Zernio post of this lane
+    and its media; never creates anything."""
+    report = {'cancelled': [], 'problems': []}
+    for key, rec in lane.records.items():
+        if rec.get('state') not in ('submitted', 'needs_attention') or not rec.get('zernio_post_id'):
+            continue
+        pid = rec['zernio_post_id']
+        code, answer = lane.zernio.call('DELETE', '/posts/'+pid)
+        gone = code in (200, 202, 204, 404)
+        if not gone:
+            report['problems'].append(f'{key}: delete answered {code} {json.dumps(answer)[:200]}')
+            continue
+        check, _ = lane.zernio.call('GET', '/posts/'+pid)
+        rec['state'] = 'cancelled' if check == 404 else 'cancel_requested'
+        rec['cancelled_at'] = now()
+        report['cancelled'].append({'key': key, 'post': pid, 'delete': code, 'after': check})
+        lane.ledger.save()
+    for key, rec in lane.records.items():
+        if rec.get('state', '').startswith('cancel') and rec.get('media') and not rec.get('media_deleted_at'):
+            try:
+                lane.media.delete(rec['media'])
+                rec['media_deleted_at'] = now()
+            except Exception as exc:
+                report['problems'].append(f'{key}: media delete {type(exc).__name__}')
+    return report
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--plan', type=Path, default=Path('lane8-schedule.json'))
@@ -181,6 +209,12 @@ def main():
     ledger.initialize()
     media = Media(GitHub(env('MEDIA_GITHUB_REPOSITORY'), env('MEDIA_GITHUB_TOKEN')), env('MEDIA_PUBLIC_BASE_URL'))
     lane = Lane8(plan, ledger, lane5.Zernio(env('ZERNIO_API_KEY')), media, gh)
+    if plan.get('cancel_all'):
+        report = cancel_all(lane)
+        ledger.data['last_run'] = {'at': now(), 'status': 'cancelled', 'report': report}
+        ledger.save()
+        print(json.dumps(report, ensure_ascii=False))
+        return
     try:
         report = lane.run() if plan.get('enabled') else {'enabled': False}
         status = 'ok'
