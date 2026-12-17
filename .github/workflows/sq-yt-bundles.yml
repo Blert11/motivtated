@@ -1,0 +1,30 @@
+name: SQ YouTube bundles
+# Builds the lane-8 bundles from the sq-final clips (deterministic, verified against l8/expected.json)
+# and uploads them to the albanian-yt release of this repo. Never overwrites an asset.
+'on':
+  push:
+    branches: [sq-work]
+    paths: ['l8/expected.json']
+permissions:
+  contents: write
+jobs:
+  bundles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: l8
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p fin && gh release download sq-final -p "*.mp4" -D fin
+          python3 l8/build_bundles.py l8/bmeta.json fin bundles l8/expected.json
+          gh release view albanian-yt >/dev/null 2>&1 || gh release create albanian-yt --title "Albanian YouTube Shorts inputs" --notes "Bundles for lane 8" --prerelease --target main
+          have=$(gh release view albanian-yt --json assets -q '.assets[].name')
+          for f in bundles/*.zip; do
+            n=$(basename "$f")
+            if echo "$have" | grep -qx "$n"; then echo "exists $n"; else gh release upload albanian-yt "$f"; fi
+          done
+          gh release view albanian-yt --json assets -q '.assets|length'
