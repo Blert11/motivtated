@@ -1,0 +1,21 @@
+import json, subprocess, os
+from faster_whisper import WhisperModel
+want = json.load(open('posted/want.json'))
+assets = {}
+for l in subprocess.check_output(['gh', 'api', 'repos/Blert11/motivtated/releases?per_page=100', '--paginate', '-q', '.[]|tojson']).decode().splitlines():
+    r = json.loads(l)
+    for l2 in subprocess.check_output(['gh', 'api', f"repos/Blert11/motivtated/releases/{r['id']}/assets?per_page=100", '--paginate', '-q', '.[]|tojson']).decode().splitlines():
+        a = json.loads(l2); n = a['name'][:-4]
+        if a['name'].endswith('.zip') and n in want and n not in assets: assets[n] = (r['tag_name'], a['name'])
+m = WhisperModel('small.en', device='cpu', compute_type='int8')
+out = {}
+for n in want:
+    if n not in assets: out[n] = None; continue
+    tag, name = assets[n]
+    subprocess.run(['gh', 'release', 'download', tag, '-p', name, '-O', 'z.zip', '--clobber'], check=True)
+    subprocess.run(['unzip', '-o', '-q', 'z.zip', 'video.mp4'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'video.mp4', '-ac', '1', '-ar', '16000', 'a.wav'], check=True)
+    segs, _ = m.transcribe('a.wav', beam_size=1, vad_filter=True)
+    out[n] = ' '.join(s.text.strip() for s in segs)
+    print(n, out[n][:90], flush=True)
+json.dump(out, open('posted/tx.json', 'w'), indent=0)
