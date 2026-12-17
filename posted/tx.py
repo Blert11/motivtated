@@ -9,8 +9,9 @@ for l in subprocess.check_output(['gh', 'api', 'repos/Blert11/motivtated/release
         a = json.loads(l2); n = a['name'][:-4]
         if a['name'].endswith('.zip') and n in want and n not in assets: assets[n] = (r['tag_name'], a['name'])
 m = WhisperModel('small.en', device='cpu', compute_type='int8')
-out = {}
+out = json.load(open('posted/tx.json')) if os.path.exists('posted/tx.json') else {}
 for n in want:
+    if n in out and out[n]: continue
     if n not in assets: out[n] = None; continue
     tag, name = assets[n]
     subprocess.run(['gh', 'release', 'download', tag, '-p', name, '-O', 'z.zip', '--clobber'], check=True)
