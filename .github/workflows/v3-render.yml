@@ -1,0 +1,61 @@
+name: V3 render
+# Albanian clips v3 (2026-12-18): full stories, captions timed per spoken clause, Arabic for Quran,
+# head lock, no b-roll. Render + follow outro -> release v3-final.
+'on':
+  push:
+    branches: [v3-work]
+    paths: ['clips_v3.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: clips_v3.json
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v3-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create v3-final -R ${{ github.repository }} --title "Albanian clips v3" --notes "v3 renders" --prerelease
+          gh release view v3-final -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
+          echo "ids=$(python3 -c "import json;h=set(open('have.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_v3.json')) if c['id']+'.mp4' not in h]))")" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /render.py
+            /outro.py
+            /fetch.py
+            /clips_v3.json
+            /fonts/
+            /haar/
+            /logos/
+            /models/
+      - run: |
+          for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-hosny-amiri >/dev/null && break; sleep 20; done; which ffmpeg; fc-list | grep -i -c amiri
+          pip install -q "opencv-python-headless<5" numpy pillow
+      - run: CLIPS=clips_v3.json python fetch.py ${{ matrix.id }}
+      - run: CLIPS=clips_v3.json python render.py ${{ matrix.id }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=${{ matrix.id }}
+          read PAGE LOGO < <(python3 -c "import json;c=next(x for x in json.load(open('clips_v3.json')) if x['id']=='$ID');print(c['page'],c['logo'])")
+          mkdir -p fin && python outro.py out/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO
+          gh release upload v3-final fin/$ID.mp4 --clobber
