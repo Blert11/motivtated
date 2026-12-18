@@ -32,7 +32,7 @@
 ]
 ],
 "style": "box",
-"frame": "full",
+"frame": "p11",
 "grade": "lift",
 "crop": [
 0,
@@ -621,7 +621,8 @@ null
 null
 ]
 ],
-"name": "01. Musai a.s. kërkoi shi"
+"name": "01. Musai a.s. kërkoi shi",
+"lockz": 1.0
 },
 {
 "id": "O1",
@@ -8659,7 +8660,7 @@ null
 ],
 "style": "twotone",
 "frame": "p11",
-"grade": "night",
+"grade": "vivid",
 "crop": [
 0,
 0,
@@ -9437,7 +9438,7 @@ null
 ],
 "style": "glitch",
 "frame": "full",
-"grade": "vivid",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -9981,7 +9982,7 @@ null
 ],
 "style": "twotone",
 "frame": "p34",
-"grade": "lift",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -10536,7 +10537,7 @@ null
 ],
 "style": "box",
 "frame": "full",
-"grade": "night",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -11014,7 +11015,7 @@ null
 ],
 "style": "glitch",
 "frame": "p11",
-"grade": "moody",
+"grade": "vivid",
 "crop": [
 0,
 130,
@@ -11347,7 +11348,7 @@ null
 ],
 "style": "twotone",
 "frame": "full",
-"grade": "lift",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -11722,7 +11723,7 @@ null
 ],
 "style": "box",
 "frame": "full",
-"grade": "night",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -12161,7 +12162,7 @@ null
 ],
 "style": "glitch",
 "frame": "p34",
-"grade": "moody",
+"grade": "vivid",
 "crop": [
 0,
 0,
@@ -12705,7 +12706,7 @@ null
 ],
 "style": "twotone",
 "frame": "full",
-"grade": "vivid",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -13172,7 +13173,7 @@ null
 ],
 "style": "box",
 "frame": "p11",
-"grade": "lift",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -13602,7 +13603,7 @@ null
 ],
 "style": "glitch",
 "frame": "full",
-"grade": "night",
+"grade": "moody",
 "crop": [
 0,
 105,
@@ -13917,7 +13918,7 @@ null
 ],
 "style": "twotone",
 "frame": "full",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -14303,7 +14304,7 @@ null
 ],
 "style": "box",
 "frame": "p34",
-"grade": "lift",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -14873,7 +14874,7 @@ null
 ],
 "style": "glitch",
 "frame": "full",
-"grade": "night",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -15212,7 +15213,7 @@ null
 ],
 "style": "twotone",
 "frame": "p11",
-"grade": "moody",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -15608,7 +15609,7 @@ null
 ],
 "style": "box",
 "frame": "full",
-"grade": "vivid",
+"grade": "moody",
 "crop": [
 0,
 105,
@@ -16437,7 +16438,7 @@ null
 ],
 "style": "twotone",
 "frame": "p34",
-"grade": "night",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -16987,7 +16988,7 @@ null
 ],
 "style": "box",
 "frame": "full",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -17368,7 +17369,7 @@ null
 ],
 "style": "glitch",
 "frame": "p11",
-"grade": "lift",
+"grade": "vivid",
 "crop": [
 0,
 105,
@@ -17815,7 +17816,7 @@ null
 ],
 "style": "twotone",
 "frame": "full",
-"grade": "night",
+"grade": "moody",
 "crop": [
 0,
 105,
@@ -18196,7 +18197,7 @@ null
 ],
 "style": "box",
 "frame": "full",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 105,
@@ -19675,7 +19676,7 @@ null
 ],
 "style": "box",
 "frame": "p11",
-"grade": "night",
+"grade": "vivid",
 "crop": [
 0,
 105,

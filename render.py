@@ -365,7 +365,14 @@ def head_track(path, dur, crop_box):
             cand = [(r[0], r[1], r[2], r[3], r[-1]) for r in f]
         else:
             g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-            cand = [(x, y, w, h, 0.5) for x, y, w, h in casc.detectMultiScale(g, 1.1, 6, minSize=(40, 40))]
+            cand = [(x, y, w, h, 0.5) for x, y, w, h in casc.detectMultiScale(g, 1.1, 8, minSize=(48, 48))]
+        # only faces inside the picture area we keep (no logos, letterbox, posters on the wall), and big enough to be the speaker
+        bx0, by0, bx1, by1 = [v / 2 for v in crop_box]
+        minh = 0.11 * (by1 - by0)
+        cand = [r for r in cand if bx0 <= r[0] + r[2] / 2 <= bx1 and by0 <= r[1] + r[3] / 2 <= by1 and r[3] >= minh]
+        if cand:
+            big = max(r[2] * r[3] for r in cand)
+            cand = [r for r in cand if r[2] * r[3] >= 0.45 * big]
         if cand:
             if prev is not None:      # keep following the same face
                 x, y, w, h, sc = min(cand, key=lambda r: abs(r[0] + r[2] / 2 - prev[0]) + abs(r[1] + r[3] / 2 - prev[1]) - r[2] * r[3] * 0.002)
@@ -380,7 +387,7 @@ def head_track(path, dur, crop_box):
     xs, ys = np.array(xs, float), np.array(ys, float)
     # shots: big colour-histogram change
     cuts = [0] + [i for i in range(1, n) if cv2.compareHist(hist[i - 1], hist[i], cv2.HISTCMP_BHATTACHARYYA) > 0.42] + [n]
-    ox, oy = np.full(n, 640.0), np.full(n, 330.0)
+    ox, oy = np.full(n, (crop_box[0] + crop_box[2]) / 2), np.full(n, (crop_box[1] + crop_box[3]) / 2 - 0.08 * (crop_box[3] - crop_box[1]))
     for a, b in zip(cuts, cuts[1:]):
         sx, sy = xs[a:b].copy(), ys[a:b].copy()
         good = ~np.isnan(sx)
@@ -489,7 +496,7 @@ def render(c):
     main = None; tx = ty = None
     if c['src'].endswith('.mp4'):     # speaker footage (Islamic clips, non-Tate motivation clips); otherwise b-roll only     # Islamic clips without speaker video run on calm b-roll
         main = Stream(f"in/{c['src']}", 0, dur, c['grade'], interp=True)
-        tx, ty = head_track(f"in/{c['src']}", dur, None)
+        tx, ty = head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, 1280, 720]))
     cur_br = None; cur_key = None
     cuts = sorted({round(b[0], 3) for b in brs} | {round(b[0] + b[1], 3) for b in brs})
     bg_cache = None
@@ -517,7 +524,7 @@ def render(c):
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
             bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, 1280, 720])
             bw, bh = bx1 - bx0, by1 - by0
-            ch = (min(bh, bw / (fw / fh)) / (1.0 if land else LOCKZ)) / zoom(T)
+            ch = (min(bh, bw / (fw / fh)) / (1.0 if land else c.get('lockz', LOCKZ))) / zoom(T)
             cw = ch * fw / fh
             cx = float(np.clip(fx, bx0 + cw / 2, bx1 - cw / 2)); cy = float(np.clip(fy + ch * 0.17, by0 + ch / 2, by1 - ch / 2))
             s = fw / cw
