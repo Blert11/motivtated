@@ -126,6 +126,11 @@ def build_ass(units, style, path):
     ev = []
     x, y = W // 2, CAP_Y
     for i, u in enumerate(units):
+        if len(u) > 4 and u[4] == 'ar':      # Quran recitation: the exact ayah text in Arabic
+            aw = u[2].split()
+            atx = u[2] if len(re.sub(r'[\u064B-\u065F\u0670\u06D6-\u06ED]', '', u[2])) <= 24 or len(aw) < 3 else ' '.join(aw[:(len(aw) + 1) // 2]) + '\\N' + ' '.join(aw[(len(aw) + 1) // 2:])
+            ev.append((150, u[0], u[1], 1, 'Arab', f'{{\\pos({x},{y})\\fad(160,140)\\blur3\\t(0,220,\\blur0.6)}}' + atx))
+            continue
         key = (u[3] if len(u) > 3 else None) or ''
         kk = ''          # no highlighted words: the whole caption is one unit
         text = u[2].upper() if case == 'upper' else u[2]
@@ -190,6 +195,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Default,{font},{ass_size(size, style)},&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,0,0,0,0,100,100,0,0,1,1.4,2,5,0,0,0,1
 Style: IG,{font},{ass_size(size, style)},&H00FFFFFF,&H00FFFFFF,&H1E000000,&HFF000000,0,0,0,0,100,100,0,0,3,10,0,5,0,0,0,1
 Style: Box,{font},{ass_size(size, style)},&HFF000000,&HFF000000,{BOXC},&HFF000000,0,0,0,0,100,100,0,0,3,9,0,5,0,0,0,1
+Style: Arab,Amiri,138,&H00FFFFFF,&H00FFFFFF,&H70000000,&H96000000,1,0,0,0,100,100,0,0,1,1.6,2,5,0,0,0,1
 Style: Handle,Montserrat SemiBold,{HANDLE_SZ},&H38FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,0,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
 Style: Tag,Poppins SemiBold,44,&H00B8E4F5&,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,0,1,6,0,0,0,1
 
@@ -333,51 +339,66 @@ def cover(img, cx, cy, z, fw, fh):
     M = np.array([[s, 0, -(cx - cw / 2) * s], [0, s, -(cy - ch / 2) * s]], np.float32)
     return cv2.warpAffine(img, M, (fw, fh), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
 
-# ---------------------------------------------------------------- head lock (islam)
-STATIC_LOCK = True
+# ---------------------------------------------------------------- head lock
+# 2026-12-18: real head lock. The face is found on every frame (15 Hz), outliers are dropped, gaps are
+# filled, and the track is smoothed with a short centred window per shot (no lag, no jitter). The crop
+# then follows the face exactly, so the head stays pinned in the same place on screen.
+STATIC_LOCK = False
+TRACK_HZ = 15
+LOCKZ = 1.16          # extra zoom so the crop has room to follow the head without hitting the frame edge
 
 def head_track(path, dur, crop_box):
-    """face centre per 1/4 s, heavily smoothed -> steady head lock"""
+    det = cv2.FaceDetectorYN.create('models/yunet.onnx', '', (640, 360), 0.6, 0.3, 50)
     casc = cv2.CascadeClassifier('haar/haarcascade_frontalface_default.xml')
-    prof = cv2.CascadeClassifier('haar/haarcascade_profileface.xml')
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-vf', 'fps=8,scale=640:360', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], stdout=subprocess.PIPE)
-    xs, ys = [], []; lx, ly = 640, 300
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-vf', f'fps={TRACK_HZ},scale=640:360', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
+    xs, ys, ok, hist = [], [], [], []
+    prev = None
     while True:
-        b = p.stdout.read(640 * 360)
-        if len(b) < 640 * 360: break
-        g = np.frombuffer(b, np.uint8).reshape(360, 640)
-        f = casc.detectMultiScale(g, 1.1, 5, minSize=(36, 36))
-        if not len(f): f = prof.detectMultiScale(g, 1.1, 4, minSize=(36, 36))
-        if not len(f): f = prof.detectMultiScale(cv2.flip(g, 1), 1.1, 4, minSize=(36, 36)); f = [(640 - x - w, y, w, h) for x, y, w, h in f]
-        if len(f):
-            x, y, w, h = max(f, key=lambda r: r[2] * r[3]); lx, ly = (x + w / 2) * 2, (y + h / 2) * 2
-        xs.append(lx); ys.append(ly)
+        b = p.stdout.read(640 * 360 * 3)
+        if len(b) < 640 * 360 * 3: break
+        img = np.frombuffer(b, np.uint8).reshape(360, 640, 3)
+        hsv = cv2.calcHist([cv2.cvtColor(img, cv2.COLOR_BGR2HSV)], [0, 1], None, [16, 8], [0, 180, 0, 256]); cv2.normalize(hsv, hsv)
+        hist.append(hsv)
+        _, f = det.detect(img)
+        cand = []
+        if f is not None and len(f):
+            cand = [(r[0], r[1], r[2], r[3], r[-1]) for r in f]
+        else:
+            g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+            cand = [(x, y, w, h, 0.5) for x, y, w, h in casc.detectMultiScale(g, 1.1, 6, minSize=(40, 40))]
+        if cand:
+            if prev is not None:      # keep following the same face
+                x, y, w, h, sc = min(cand, key=lambda r: abs(r[0] + r[2] / 2 - prev[0]) + abs(r[1] + r[3] / 2 - prev[1]) - r[2] * r[3] * 0.002)
+            else:
+                x, y, w, h, sc = max(cand, key=lambda r: r[2] * r[3])
+            cx, cy = (x + w / 2) * 2, (y + h / 2) * 2; prev = (x + w / 2, y + h / 2)
+            xs.append(cx); ys.append(cy); ok.append(True)
+        else:
+            xs.append(np.nan); ys.append(np.nan); ok.append(False)
     p.wait()
+    n = len(xs)
     xs, ys = np.array(xs, float), np.array(ys, float)
-    # robust: median over ~1.25 s removes detector jumps, then two box passes (~3 s) -> slow, steady drift only
-    def med(a, k=5):
-        if len(a) <= k: return a
-        p = np.pad(a, k // 2, mode='edge'); return np.array([np.median(p[i:i + k]) for i in range(len(a))])
-    if STATIC_LOCK:
-        # locked-off camera per shot: no drifting or wobbling crop. A new shot starts where the face
-        # position jumps and stays there; inside a shot the crop sits on the median face position.
-        mx, my = med(xs, 9), med(ys, 9)
-        seg = [0]
-        for i in range(1, len(mx)):
-            if abs(mx[i] - mx[seg[-1]]) > 140 or abs(my[i] - my[seg[-1]]) > 110:
-                if i - seg[-1] >= 6: seg.append(i)
-        seg.append(len(mx))
-        ox, oy = np.empty_like(mx), np.empty_like(my)
-        for a, b in zip(seg, seg[1:]):
-            ox[a:b] = np.median(mx[a:b]); oy[a:b] = np.median(my[a:b])
-        return ox, oy
-    xs, ys = med(xs, 7), med(ys, 7)
-    k = 7
-    for _ in range(1):
-        if len(xs) > k:
-            ker = np.ones(k) / k
-            xs = np.convolve(np.pad(xs, k // 2, mode='edge'), ker, 'valid'); ys = np.convolve(np.pad(ys, k // 2, mode='edge'), ker, 'valid')
-    return xs, ys
+    # shots: big colour-histogram change
+    cuts = [0] + [i for i in range(1, n) if cv2.compareHist(hist[i - 1], hist[i], cv2.HISTCMP_BHATTACHARYYA) > 0.42] + [n]
+    ox, oy = np.full(n, 640.0), np.full(n, 330.0)
+    for a, b in zip(cuts, cuts[1:]):
+        sx, sy = xs[a:b].copy(), ys[a:b].copy()
+        good = ~np.isnan(sx)
+        if good.sum() == 0:
+            continue
+        idx = np.arange(b - a)
+        sx = np.interp(idx, idx[good], sx[good]); sy = np.interp(idx, idx[good], sy[good])
+        # drop single-frame jumps (median of 5 = 1/3 s)
+        def med(v, k=5):
+            if len(v) <= k: return v
+            pv = np.pad(v, k // 2, mode='edge'); return np.array([np.median(pv[i:i + k]) for i in range(len(v))])
+        sx, sy = med(sx), med(sy)
+        # centred gaussian (sigma 0.2 s): smooth, no lag
+        sig = 0.2 * TRACK_HZ; r = int(3 * sig); ker = np.exp(-0.5 * (np.arange(-r, r + 1) / sig) ** 2); ker /= ker.sum()
+        if len(sx) > 2:
+            sx = np.convolve(np.pad(sx, r, mode='edge'), ker, 'valid'); sy = np.convolve(np.pad(sy, r, mode='edge'), ker, 'valid')
+        ox[a:b], oy[a:b] = sx, sy
+    return ox, oy
 
 # ---------------------------------------------------------------- stars (light particles)
 def star_layer(seed, w, h):
@@ -490,13 +511,13 @@ def render(c):
         else:
             if cur_br: cur_br.close(); cur_br = None; cur_key = None
             img = frame_src
-            q = np.arange(len(tx)) / 8.0 + 0.0625     # sample centres (8 Hz)
-            fx, fy = (float(tx[min(len(tx) - 1, int(T * 8))]), float(ty[min(len(ty) - 1, int(T * 8))])) if STATIC_LOCK else (float(np.interp(T, q, tx)), float(np.interp(T, q, ty)))   # sub-pixel, per frame: no stair-step jumps
+            q = np.arange(len(tx)) / TRACK_HZ
+            fx, fy = float(np.interp(T, q, tx)), float(np.interp(T, q, ty))   # sub-pixel, per frame
             # head locked at ~36% from the top of the window, inside the source's clean area
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
             bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, 1280, 720])
             bw, bh = bx1 - bx0, by1 - by0
-            ch = (min(bh, bw / (fw / fh)) / (1.0 if land else 1.04)) / zoom(T)
+            ch = (min(bh, bw / (fw / fh)) / (1.0 if land else LOCKZ)) / zoom(T)
             cw = ch * fw / fh
             cx = float(np.clip(fx, bx0 + cw / 2, bx1 - cw / 2)); cy = float(np.clip(fy + ch * 0.17, by0 + ch / 2, by1 - ch / 2))
             s = fw / cw
