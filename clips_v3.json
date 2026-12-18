@@ -20615,5 +20615,5647 @@ null
 ]
 ],
 "name": "28. Dështimi s'është përfundimtar"
+},
+{
+"id": "NB1",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB1.mp4",
+"dur": 84.1,
+"pieces": [
+[
+276.9,
+361.0
+]
+],
+"style": "twotone",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 12,
+"zooms": [
+6.66,
+28.98,
+51.32,
+73.45
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.18,
+1.82,
+"Çfarë dreqin po pret?",
+null
+],
+[
+1.82,
+4.1,
+"E flemë një të tretën e jetës sonë",
+null
+],
+[
+4.1,
+6.92,
+"dhe mendojmë se mund të marrim ditë pushimi.",
+null
+],
+[
+6.92,
+8.66,
+"Mendojmë se kemi të drejtë të rrimë rehat",
+null
+],
+[
+8.66,
+11.2,
+"dhe t'i japim vetes zgjedhje se nga cila rrugë",
+null
+],
+[
+11.2,
+12.62,
+"do të shkojmë në jetë.",
+null
+],
+[
+12.62,
+14.38,
+"A do të vrapoj sot?",
+null
+],
+[
+14.38,
+15.46,
+"A do të stërvitem sot",
+null
+],
+[
+15.46,
+16.82,
+"kur është Krishtlindje?",
+null
+],
+[
+16.82,
+18.14,
+"Është Viti i Ri.",
+null
+],
+[
+18.14,
+19.46,
+"Është ditëlindja ime.",
+null
+],
+[
+19.46,
+21.18,
+"A mendon se kohës i intereson",
+null
+],
+[
+21.18,
+22.72,
+"që është Krishtlindje,",
+null
+],
+[
+22.72,
+24.14,
+"që është Viti i Ri,",
+null
+],
+[
+24.14,
+25.68,
+"që është ditëlindja jote?",
+null
+],
+[
+25.68,
+27.9,
+"I jep vetes shumë zgjedhje.",
+null
+],
+[
+27.9,
+29.46,
+"Më lër të të them një gjë.",
+null
+],
+[
+29.46,
+30.7,
+"Koha po mbaron.",
+null
+],
+[
+30.7,
+32.62,
+"Vazhdon të rrish e të pyesësh veten",
+null
+],
+[
+32.62,
+34.6,
+"se çfarë dreqin do të bësh.",
+null
+],
+[
+34.6,
+36.18,
+"Duhet të jesh i qëllimshëm dhe i vendosur,",
+null
+],
+[
+36.18,
+38.22,
+"qofsh duke fituar para apo jo.",
+null
+],
+[
+38.22,
+39.88,
+"Duhet të vendosësh se do ta bësh",
+null
+],
+[
+39.88,
+41.64,
+"diçka dhe duhet ta bësh çdo të hënë,",
+null
+],
+[
+41.64,
+43.66,
+"çdo të martë, çdo të mërkurë, çdo të enjte.",
+null
+],
+[
+43.66,
+44.92,
+"Problemi me disa prej jush këtu,",
+null
+],
+[
+44.92,
+46.6,
+"nuk jeni të qëllimshëm dhe të vendosur.",
+null
+],
+[
+46.6,
+47.96,
+"Je njeri i mirë që thjesht shpreson",
+null
+],
+[
+47.96,
+49.38,
+"se do të të ndodhin gjëra të mira.",
+null
+],
+[
+49.38,
+51.64,
+"Mos e ndal rrugëtimin tënd.",
+null
+],
+[
+51.64,
+53.44,
+"Mos harro nga ke ardhur.",
+null
+],
+[
+53.44,
+56.08,
+"Kujto atë njeri që ishte i uritur e donte më shumë.",
+null
+],
+[
+56.08,
+57.14,
+"Kujtoje atë njeri tani,",
+null
+],
+[
+57.14,
+59.0,
+"sepse ke ende më shumë për të marrë.",
+null
+],
+[
+61.57,
+63.95,
+"Një nga gjërat që duhet ta kuptosh, miku im,",
+null
+],
+[
+63.95,
+66.93,
+"është se ti duhet të dështosh.",
+null
+],
+[
+66.93,
+68.39,
+"Duhet patjetër të dështosh.",
+null
+],
+[
+68.39,
+73.85,
+"Sepse dështimi është shkalla drejt suksesit.",
+null
+],
+[
+73.85,
+76.33,
+"Nuk është thjesht klishe.",
+null
+],
+[
+76.33,
+80.73,
+"Dështimi është përvojë që të jep urtësi",
+null
+],
+[
+80.73,
+84.05,
+"e që në fund të bën një version më të fortë të vetes.",
+null
+]
+],
+"name": "29. Koha po mbaron"
+},
+{
+"id": "TK1",
+"page": "motiv",
+"srcname": "take",
+"src": "src3/TK1.mp4",
+"dur": 93.05,
+"pieces": [
+[
+280.95,
+374.0
+]
+],
+"style": "box",
+"frame": "p34",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 12,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
+[
+0.04,
+5.14,
+"Jam i qetë me të kuptuarit se puna",
+null
+],
+[
+5.14,
+8.36,
+"e palodhur sjell shpërblime të mëdha. Ky është kujtim",
+null
+],
+[
+8.36,
+10.3,
+"i punës dhe përkushtimit",
+null
+],
+[
+10.3,
+11.66,
+"që kam vënë në gjithçka",
+null
+],
+[
+11.66,
+13.72,
+"që kam bërë. Nuk jam i kënaqur,",
+null
+],
+[
+13.72,
+15.76,
+"sepse e di nga kam ardhur",
+null
+],
+[
+15.76,
+18.94,
+"dhe nuk dua të kthehem kurrë atje.",
+null
+],
+[
+18.94,
+20.42,
+"Kjo nuk do të thotë që nuk dua të kthehem",
+null
+],
+[
+20.42,
+21.7,
+"në qytet. Nuk do të thotë që nuk dua",
+null
+],
+[
+21.7,
+23.18,
+"të kthehem te njerëzit. Do të thotë",
+null
+],
+[
+23.18,
+25.56,
+"që nuk dua të kthehem të jetoj",
+null
+],
+[
+25.56,
+28.34,
+"siç jetoja dikur. Dua të kthehem",
+null
+],
+[
+28.34,
+30.52,
+"dhe dua të ndihmoj, dua të frymëzoj,",
+null
+],
+[
+30.52,
+32.12,
+"dua të motivoj, dua t'u tregoj njerëzve",
+null
+],
+[
+32.12,
+33.68,
+"që ka një rrugëdalje, që ka",
+null
+],
+[
+33.68,
+36.64,
+"një mënyrë për të bërë më shumë, për të fituar më shumë,",
+null
+],
+[
+36.64,
+39.62,
+"për të arritur më shumë. Personalisht nuk dua ta humbas",
+null
+],
+[
+39.62,
+41.02,
+"gjithë atë që kam arritur.",
+null
+],
+[
+41.02,
+42.34,
+"Ndaj duhet të sigurohem që bëj",
+null
+],
+[
+42.34,
+44.56,
+"gjithçka për ta mbajtur. Pak njerëz po përpiqen",
+null
+],
+[
+44.56,
+46.98,
+"ta bëjnë këtë. Ndaj nuk ka shumë njerëz",
+null
+],
+[
+46.98,
+48.66,
+"që mund ta hapin gojën",
+null
+],
+[
+48.66,
+50.72,
+"e të më kritikojnë. Dhe po, unë dështoj,",
+null
+],
+[
+50.72,
+52.8,
+"sepse po përpiqem të bëj gjëra",
+null
+],
+[
+52.8,
+54.12,
+"që shumica nuk po përpiqen t'i bëjnë.",
+null
+],
+[
+54.12,
+55.56,
+"Por dështimin nuk e shoh si dështim.",
+null
+],
+[
+55.56,
+58.32,
+"E shoh si përpjekjen tënde të parë, të dytë, të tretë,",
+null
+],
+[
+58.32,
+59.94,
+"të katërt, të pestë. I shoh",
+null
+],
+[
+59.94,
+62.0,
+"si përpjekje. Asgjë nuk e shoh si dështim,",
+null
+],
+[
+62.0,
+64.94,
+"sepse kur do të provosh të bësh diçka,",
+null
+],
+[
+64.94,
+67.66,
+"të mos provosh është dështim. Fola me një grup",
+null
+],
+[
+67.66,
+70.3,
+"avokatësh këtë javë. Kur mbarova,",
+null
+],
+[
+70.3,
+73.06,
+"një djalë erdhi tek unë i frustruar e më tha:",
+null
+],
+[
+73.06,
+74.0,
+"\"O njeri, vazhdoj të dështoj.",
+null
+],
+[
+74.0,
+76.18,
+"M'u deshën katër herë ta kaloj provimin e avokatisë.",
+null
+],
+[
+76.18,
+78.58,
+"Po përpiqem të nis biznesin, vazhdoj",
+null
+],
+[
+78.58,
+80.18,
+"të dështoj edhe aty.\" Gjithë kohën",
+null
+],
+[
+80.18,
+84.55,
+"që më fliste, unë buzëqeshja. I",
+null
+],
+[
+84.55,
+86.81,
+"thashë: \"Sepse nuk e pe thelbin.\"",
+null
+],
+[
+89.71,
+91.41,
+"Vendosmëria, dëshira,",
+null
+],
+[
+91.41,
+93.0,
+"sakrifica. Dështimi do të thotë që po përpiqesh.",
+null
+]
+],
+"name": "30. Dështimi do të thotë që po përpiqesh"
+},
+{
+"id": "NB2",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB2.mp4",
+"dur": 113.7,
+"pieces": [
+[
+361.9,
+475.6
+]
+],
+"style": "glitch",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 12,
+"zooms": [
+9.07,
+31.87,
+54.93,
+77.31,
+106.25
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.11,
+1.79,
+"Derisa t'i bëj ëndrrat realitet,",
+null
+],
+[
+1.79,
+3.65,
+"nuk heq dorë. Nuk kam shumë para për të investuar.",
+null
+],
+[
+3.65,
+4.63,
+"Do të vazhdoj ta bëj",
+null
+],
+[
+4.63,
+6.23,
+"këtë derisa të bëhem i suksesshëm.",
+null
+],
+[
+6.23,
+9.51,
+"Kam një rregull që e quaj rregulli i të qenit aty.",
+null
+],
+[
+9.51,
+11.61,
+"Dikush tha: mund të shtiresh se të intereson,",
+null
+],
+[
+11.61,
+15.07,
+"por s'mund të shtiresh se je aty.",
+null
+],
+[
+15.07,
+16.27,
+"Mënyra e vetme që të",
+null
+],
+[
+16.27,
+18.39,
+"jesh aty është të paraqitesh.",
+null
+],
+[
+18.39,
+19.83,
+"Dhe ja çfarë të kërkoj:",
+null
+],
+[
+19.83,
+21.09,
+"nuk do të jesh kurrë i dështuar",
+null
+],
+[
+21.09,
+23.79,
+"nëse paraqitesh çdo ditë të vetme.",
+null
+],
+[
+23.79,
+25.65,
+"Çdo ditë të vetme, unë paraqitem.",
+null
+],
+[
+25.65,
+27.19,
+"Dhe dështimit ia bëj të qartë:",
+null
+],
+[
+27.19,
+28.51,
+"Dështimi nuk është opsion.",
+null
+],
+[
+28.51,
+30.33,
+"E çfarë? Duhen 12 vjet për ta arritur.",
+null
+],
+[
+30.33,
+32.47,
+"Dështimi nuk është opsion.",
+null
+],
+[
+33.79,
+34.81,
+"E çfarë?",
+null
+],
+[
+34.81,
+37.37,
+"U regjistrova në doktoraturë.",
+null
+],
+[
+37.37,
+39.69,
+"E di që për të qenë i shkëlqyer",
+null
+],
+[
+39.69,
+42.13,
+"në doktoraturë, duhet të lexosh mirë,",
+null
+],
+[
+42.13,
+43.35,
+"duhet të shkruash mirë,",
+null
+],
+[
+43.35,
+45.95,
+"që janë dy dobësitë e mia më të mëdha.",
+null
+],
+[
+45.95,
+48.29,
+"Por dështimi nuk është opsion.",
+null
+],
+[
+48.29,
+50.31,
+"Dështimi nuk është opsion.",
+null
+],
+[
+50.31,
+52.39,
+"S'mund ta lësh as të të hyjë",
+null
+],
+[
+52.39,
+55.07,
+"në mendje, as për një sekondë.",
+null
+],
+[
+55.07,
+56.09,
+"Duhet ta dish",
+null
+],
+[
+56.09,
+58.41,
+"që kjo gjë do të funksionojë.",
+null
+],
+[
+58.41,
+60.43,
+"Ndodhë çfarë të ndodhë,",
+null
+],
+[
+60.43,
+62.17,
+"çfarëdo që i vë vetes për qëllim,",
+null
+],
+[
+62.17,
+63.97,
+"mund të mos ndodhë për gjashtë muaj,",
+null
+],
+[
+63.97,
+65.59,
+"mund të mos ndodhë për një vit,",
+null
+],
+[
+65.59,
+67.21,
+"mund të mos ndodhë për dy vjet,",
+null
+],
+[
+67.21,
+69.21,
+"por një ditë ëndrra ime",
+null
+],
+[
+69.21,
+70.63,
+"do të bëhet realitet.",
+null
+],
+[
+70.63,
+72.27,
+"Nuk kam dështuar.",
+null
+],
+[
+72.27,
+75.23,
+"Thjesht gjeta 10,000 mënyra që nuk funksionojnë.",
+null
+],
+[
+75.23,
+76.85,
+"Apo jo? E kush e shkroi këtë?",
+null
+],
+[
+76.85,
+78.49,
+"Po. Hajde, hajde.",
+null
+],
+[
+78.49,
+82.13,
+"Këto janë gjërat që më ndihmuan të ndryshoj mënyrën si mendoj.",
+null
+],
+[
+82.13,
+83.45,
+"Më ndihmuan të ndryshoj mentalitetin.",
+null
+],
+[
+83.45,
+84.31,
+"Më dëgjo.",
+null
+],
+[
+84.31,
+86.39,
+"Janë 10,000 gjëra që nuk funksionuan.",
+null
+],
+[
+86.39,
+88.25,
+"Dhe gjithçka që më duhet të bëj është tjetra.",
+null
+],
+[
+88.25,
+89.55,
+"Dhe sapo ta bëj tjetrën,",
+null
+],
+[
+89.55,
+91.29,
+"bum, do të jem i suksesshëm.",
+null
+],
+[
+91.29,
+93.23,
+"Po të them, sa herë që ngrihem këtu",
+null
+],
+[
+93.23,
+94.07,
+"e bëj atë që bëj,",
+null
+],
+[
+94.07,
+95.89,
+"kujtoj vetëm kohën kur flija në ndërtesa të braktisura.",
+null
+],
+[
+95.89,
+96.91,
+"Vetëm për këtë mund të mendoj.",
+null
+],
+[
+96.91,
+98.23,
+"Por vazhdova të provoj,",
+null
+],
+[
+98.23,
+99.25,
+"dhe vazhdova të provoj,",
+null
+],
+[
+99.25,
+100.27,
+"dhe vazhdova të provoj,",
+null
+],
+[
+100.27,
+102.15,
+"dhe u them njerëzve: unë s'jam lepuri,",
+null
+],
+[
+102.15,
+103.05,
+"jam breshka,",
+null
+],
+[
+103.05,
+104.95,
+"por vazhdova përpara, isha i qëndrueshëm,",
+null
+],
+[
+104.95,
+106.51,
+"dhe sot jam këtu.",
+null
+],
+[
+106.51,
+108.77,
+"Për këtë është jeta.",
+null
+],
+[
+108.77,
+110.63,
+"Të zgjerohesh dhe të sfidosh veten.",
+null
+],
+[
+110.63,
+111.41,
+"Të kërkosh mënyra",
+null
+],
+[
+111.41,
+113.65,
+"si të fillosh ta përmirësosh veten.",
+null
+]
+],
+"name": "31. Dështimi nuk është opsion"
+},
+{
+"id": "TK2",
+"page": "motiv",
+"srcname": "take",
+"src": "src3/TK2.mp4",
+"dur": 136.55,
+"pieces": [
+[
+442.05,
+578.6
+]
+],
+"style": "twotone",
+"frame": "p11",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 16,
+"zooms": [
+71.64,
+98.06
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.05,
+1.61,
+"Kishe frikë se do të dështoje.",
+null
+],
+[
+1.61,
+2.75,
+"Kishe frikë se po ta nisje,",
+null
+],
+[
+2.75,
+4.43,
+"s'do ta përfundoje kurrë. Nuk doje t'i tregoje",
+null
+],
+[
+4.43,
+5.91,
+"askujt për të. E dije që ishte aty,",
+null
+],
+[
+5.91,
+7.37,
+"por kurrë s'doje ta nisje",
+null
+],
+[
+7.37,
+10.71,
+"atë rrugë. Derisa diçka të godet.",
+null
+],
+[
+10.71,
+13.23,
+"Të pushojnë nga puna ose dikush tjetër ia del",
+null
+],
+[
+13.23,
+14.75,
+"e të kujton se çfarë mund të kishe qenë.",
+null
+],
+[
+14.75,
+16.99,
+"Dhe atëherë lind ajo shkëndijë.",
+null
+],
+[
+16.99,
+19.51,
+"Dhe çfarëdo që të ndodhë, kurrë",
+null
+],
+[
+19.51,
+20.77,
+"s'do të jem më në këtë gjendje.",
+null
+],
+[
+20.77,
+22.43,
+"Dhe ngrihesh e shkon, edhe",
+null
+],
+[
+22.43,
+23.61,
+"nëse të rrëzojnë. Thjesht vazhdon,",
+null
+],
+[
+23.61,
+24.95,
+"vazhdon, je i papërmbajtshëm.",
+null
+],
+[
+24.95,
+26.91,
+"Dhe jeta s'ka qenë kurrë kaq e ëmbël.",
+null
+],
+[
+26.91,
+28.79,
+"Kjo mund të ndodhë në moshë të re.",
+null
+],
+[
+28.79,
+30.11,
+"Mund të ndodhë edhe më vonë.",
+null
+],
+[
+30.11,
+32.05,
+"Do t'i ndodhë dikujt çdo ditë,",
+null
+],
+[
+32.05,
+33.21,
+"e di. Çfarëdo që të",
+null
+],
+[
+33.21,
+34.99,
+"të ndodhë. Dhe kur të",
+null
+],
+[
+34.99,
+36.89,
+"të ndodhë ty, falëndero yjet",
+null
+],
+[
+36.89,
+38.73,
+"që më në fund je gjallë. Është koha",
+null
+],
+[
+38.73,
+42.21,
+"ta zbulosh potencialin tënd. Mund të jesh superior,",
+null
+],
+[
+42.21,
+44.55,
+"njeri. Është brenda teje. Është brenda",
+null
+],
+[
+44.55,
+46.95,
+"secilit prej nesh. Më dëgjo,",
+null
+],
+[
+46.95,
+49.69,
+"më shumë para. Më dëgjo, marrëdhënie më të mirë,",
+null
+],
+[
+49.69,
+52.01,
+"një jetë më të mirë. E",
+null
+],
+[
+53.02,
+54.72,
+"doje aq shumë sa e lëshove",
+null
+],
+[
+54.72,
+56.96,
+"gjithë dëshirën tënde. U bëre i fiksuar",
+null
+],
+[
+56.96,
+59.4,
+"pas saj. Nuk e imagjinove thjesht. I dhe",
+null
+],
+[
+59.4,
+61.66,
+"aq shumë emocion, sa tani",
+null
+],
+[
+61.66,
+64.48,
+"është në jetën tënde. Dikur ishte ëndërr,",
+null
+],
+[
+64.48,
+65.54,
+"dikur ishte qëllim,",
+null
+],
+[
+65.54,
+68.02,
+"e tani është në jetën tënde.",
+null
+],
+[
+68.02,
+70.26,
+"Dikur mund të dukej e pamundur.",
+null
+],
+[
+70.26,
+71.8,
+"Si ia dole pra?",
+null
+],
+[
+71.8,
+73.6,
+"Fillove me një vizion të qartë",
+null
+],
+[
+73.6,
+74.42,
+"për atë që doje.",
+null
+],
+[
+74.42,
+77.86,
+"Dhe u fokusove pa pushim në të. Apo jo?",
+null
+],
+[
+77.86,
+80.88,
+"Ku shkon fokusi, aty rrjedh energjia.",
+null
+],
+[
+80.88,
+84.92,
+"Pse të mos e shfrytëzojmë këtë fuqi tani?",
+null
+],
+[
+84.92,
+88.3,
+"Kaq shumë njerëz e kanë humbur ditën e tyre,",
+null
+],
+[
+88.3,
+89.3,
+"e kështu javën,",
+null
+],
+[
+89.3,
+91.6,
+"e kështu muajin, e kështu vitin,",
+null
+],
+[
+91.6,
+94.62,
+"e kështu gjithë jetën, nga shpërqendrimi.",
+null
+],
+[
+94.62,
+96.72,
+"Cilat janë gjërat që duhet t'i",
+null
+],
+[
+96.72,
+98.22,
+"ndalosh menjëherë në jetën tënde?",
+null
+],
+[
+98.22,
+99.48,
+"A janë rrjetet sociale?",
+null
+],
+[
+99.48,
+100.98,
+"A është shikimi i shtatë",
+null
+],
+[
+100.98,
+103.18,
+"sezoneve të një serie në javë?",
+null
+],
+[
+103.18,
+104.68,
+"Çfarë duhet të ndalosh së bëri",
+null
+],
+[
+104.68,
+107.32,
+"për ta marrë sërish kontrollin e jetës?",
+null
+],
+[
+107.32,
+109.54,
+"Dhe çfarë duhet të fillosh të bësh?",
+null
+],
+[
+109.54,
+113.0,
+"Çfarë duhet të fillosh të bësh çdo ditë, çdo javë, çdo muaj,",
+null
+],
+[
+113.0,
+114.94,
+"çdo vit, për të qenë në formën tënde më të mirë?",
+null
+],
+[
+114.94,
+116.74,
+"Disiplina të blen lirinë të bësh",
+null
+],
+[
+116.74,
+118.74,
+"atë që do. Çdo ditë,",
+null
+],
+[
+118.74,
+121.5,
+"bëj diçka që të çon drejt atij qëllimi,",
+null
+],
+[
+121.5,
+123.66,
+"që e mban atë qëllim gjallë,",
+null
+],
+[
+123.66,
+127.86,
+"para syve dhe në fokus. Sado i vogël",
+null
+],
+[
+127.86,
+130.66,
+"apo i parëndësishëm të duket ai hap,",
+null
+],
+[
+130.66,
+133.2,
+"bëje. Bëje, realizoje,",
+null
+],
+[
+133.2,
+136.5,
+"sepse ai qëllim nuk do të arrihet vetë.",
+null
+]
+],
+"name": "32. Kur lind shkëndija"
+},
+{
+"id": "NB34",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB34.mp4",
+"dur": 139.6,
+"pieces": [
+[
+1238.1,
+1377.7
+]
+],
+"style": "box",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 12,
+"zooms": [
+6.99,
+32.71,
+58.45,
+80.69,
+103.17,
+129.45
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
+[
+0.09,
+1.39,
+"Nëse ke mjaft uri brenda teje",
+null
+],
+[
+1.39,
+4.03,
+"për një përgjigje, do ta gjesh përgjigjen.",
+null
+],
+[
+4.03,
+5.73,
+"Nëse ke mjaft uri brenda teje që të thotë:",
+null
+],
+[
+5.73,
+7.01,
+"duhet ta çoj në nivelin tjetër,",
+null
+],
+[
+7.01,
+8.39,
+"duhet të arrij, duhet të bëj ndryshim,",
+null
+],
+[
+8.39,
+9.63,
+"duhet të rritem,",
+null
+],
+[
+9.63,
+11.61,
+"do ta gjesh përgjigjen.",
+null
+],
+[
+11.61,
+14.07,
+"Inteligjenca e njerëzve rritet kur kanë mjaft uri.",
+null
+],
+[
+14.07,
+15.93,
+"Por nëse i ke të gjitha e s'je i uritur,",
+null
+],
+[
+15.93,
+17.45,
+"nuk do të kesh shumë.",
+null
+],
+[
+17.45,
+18.83,
+"Vjen një ditë",
+null
+],
+[
+18.83,
+20.35,
+"kur s'ke më ku të shtyhesh.",
+null
+],
+[
+20.35,
+22.69,
+"Kur të qenit mesatar, i zakonshëm",
+null
+],
+[
+22.69,
+25.89,
+"thjesht të djeg e të lëndon aq shumë,",
+null
+],
+[
+25.89,
+27.83,
+"sa s'mund ta durosh më asnjë ditë",
+null
+],
+[
+27.83,
+29.85,
+"dhe ngrihesh nga vendi",
+null
+],
+[
+29.85,
+32.75,
+"dhe krijon diçka që ka qenë gjithmonë aty.",
+null
+],
+[
+32.75,
+34.45,
+"Dhe çfarëdo që të ndodhë,",
+null
+],
+[
+34.45,
+36.63,
+"kurrë s'do të jem më në këtë gjendje.",
+null
+],
+[
+36.63,
+37.77,
+"Dhe ngrihesh e shkon,",
+null
+],
+[
+37.77,
+38.51,
+"edhe nëse të rrëzojnë,",
+null
+],
+[
+38.51,
+39.67,
+"thjesht vazhdon, vazhdon.",
+null
+],
+[
+39.67,
+40.53,
+"Je i papërmbajtshëm.",
+null
+],
+[
+40.53,
+41.51,
+"Është brenda teje.",
+null
+],
+[
+41.51,
+43.63,
+"Dhe njerëzit që u ngritën në atë nivel",
+null
+],
+[
+43.63,
+45.63,
+"nuk ishin aspak ndryshe nga ne.",
+null
+],
+[
+45.63,
+47.79,
+"Thjesht e besuan dhe ishin gati",
+null
+],
+[
+47.79,
+50.81,
+"të punonin deri në rraskapitje për ta arritur.",
+null
+],
+[
+50.81,
+51.95,
+"Nuk ishte puna te potenciali.",
+null
+],
+[
+51.95,
+53.11,
+"Nuk ishte puna te gjenetika.",
+null
+],
+[
+53.11,
+54.73,
+"Ishte puna te këmbëngulja.",
+null
+],
+[
+54.73,
+55.97,
+"Dhe nuk ishte puna të ishe",
+null
+],
+[
+55.97,
+58.65,
+"punëtori më i madh në dhomë.",
+null
+],
+[
+58.65,
+61.09,
+"Lojë A, kam vetëm lojë A.",
+null
+],
+[
+61.09,
+62.37,
+"Nuk kam lojë B.",
+null
+],
+[
+62.37,
+63.65,
+"Nuk kam lojë C.",
+null
+],
+[
+63.65,
+65.99,
+"Kur unë mbaroj, njerëzit mbështeten tek unë.",
+null
+],
+[
+65.99,
+66.73,
+"Disa prej jush,",
+null
+],
+[
+66.73,
+67.85,
+"kur dilni në fushë,",
+null
+],
+[
+67.85,
+69.19,
+"e keni harruar si ishte",
+null
+],
+[
+69.19,
+71.49,
+"kur luftonit në shkollë të mesme duke luajtur,",
+null
+],
+[
+71.49,
+72.43,
+"kur ishit në kolegj",
+null
+],
+[
+72.43,
+73.65,
+"duke luftuar për të arritur deri këtu.",
+null
+],
+[
+73.65,
+75.41,
+"Por dallimi mes meje dhe shumicës",
+null
+],
+[
+75.41,
+77.37,
+"është: ti mund të jesh më i talentuar se unë.",
+null
+],
+[
+77.37,
+78.81,
+"Mund të jesh më i madh se unë.",
+null
+],
+[
+78.81,
+79.79,
+"Mund të punosh fort.",
+null
+],
+[
+79.79,
+80.75,
+"Më dëgjo. Nuk e di.",
+null
+],
+[
+80.75,
+81.83,
+"Mund të kesh para.",
+null
+],
+[
+81.83,
+82.79,
+"Nuk e di nga vjen,",
+null
+],
+[
+82.79,
+85.81,
+"por nuk do të më kalosh në punë asnjëherë.",
+null
+],
+[
+85.81,
+86.89,
+"Askush s'ma dha këtë.",
+null
+],
+[
+86.89,
+87.95,
+"E fitova vetë.",
+null
+],
+[
+87.95,
+90.13,
+"Jeta s'ishte shkallë kristali për mua.",
+null
+],
+[
+90.13,
+91.55,
+"Askush s'më dha lidhje.",
+null
+],
+[
+91.55,
+92.95,
+"Lidhjet i fitova vetë.",
+null
+],
+[
+92.95,
+95.07,
+"Të gjithë thonë: E, si e theve kodin?",
+null
+],
+[
+95.07,
+96.91,
+"Me punë të palodhur e theva kodin.",
+null
+],
+[
+96.91,
+98.27,
+"Kështu i çaj gjërat unë.",
+null
+],
+[
+98.27,
+99.05,
+"Ngrihu.",
+null
+],
+[
+99.05,
+100.33,
+"Sillu sikur po luan basketboll.",
+null
+],
+[
+100.33,
+101.55,
+"Sillu sikur po luan futboll.",
+null
+],
+[
+101.55,
+103.11,
+"Konkurro. Kjo më mërzit.",
+null
+],
+[
+103.11,
+104.81,
+"Shumë prej jush nuk po konkurroni.",
+null
+],
+[
+104.81,
+106.21,
+"Më duhet përpjekje.",
+null
+],
+[
+106.21,
+108.17,
+"Konkurro. Sillu sikur po luan futboll.",
+null
+],
+[
+108.17,
+109.67,
+"Bëhu luftëtar edhe në klasë.",
+null
+],
+[
+109.67,
+113.01,
+"Konkurro. Shumë prej jush e kanë humbur shpirtin garues.",
+null
+],
+[
+113.01,
+114.71,
+"Ktheni shpirtin garues.",
+null
+],
+[
+114.71,
+116.75,
+"Nuk jam kundër asnjë folësi tjetër motivues.",
+null
+],
+[
+116.75,
+117.79,
+"Thjesht jam garues.",
+null
+],
+[
+117.79,
+119.15,
+"Nuk po jep 120.",
+null
+],
+[
+119.15,
+120.35,
+"Po jep 70.",
+null
+],
+[
+120.35,
+121.57,
+"Po jep 60.",
+null
+],
+[
+121.57,
+122.63,
+"Po jep 50.",
+null
+],
+[
+122.63,
+125.39,
+"Dhe do atë që kanë këta njerëz që dhanë djersë,",
+null
+],
+[
+125.39,
+127.45,
+"që dhanë gjak, që dhanë lot,",
+null
+],
+[
+127.45,
+129.53,
+"do atë për të cilën ata paguan.",
+null
+],
+[
+129.53,
+130.37,
+"Dhe nuk vjen falas.",
+null
+],
+[
+130.37,
+131.99,
+"Dhe duhet të arrish në një pikë",
+null
+],
+[
+131.99,
+133.79,
+"ku je aq i fokusuar,",
+null
+],
+[
+133.79,
+134.97,
+"je aq i përqendruar,",
+null
+],
+[
+134.97,
+137.45,
+"sa nuk dëgjon asgjë rreth teje.",
+null
+],
+[
+137.45,
+139.55,
+"Dëgjon vetëm ëndrrën.",
+null
+]
+],
+"name": "33. Uria të gjen përgjigjen"
+},
+{
+"id": "TK3",
+"page": "motiv",
+"srcname": "take",
+"src": "src3/TK3.mp4",
+"dur": 118.25,
+"pieces": [
+[
+1241.4,
+1359.65
+]
+],
+"style": "glitch",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 16,
+"zooms": [
+14.34
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.08,
+3.64,
+"Mos prit që njerëzit të të kuptojnë. Mos",
+null
+],
+[
+3.64,
+5.42,
+"prit që t'i duket e arsyeshme dikujt",
+null
+],
+[
+5.42,
+8.2,
+"pse duhet ta bësh këtë, pse duhet",
+null
+],
+[
+8.2,
+9.94,
+"të ikësh. Pse po largohesh,",
+null
+],
+[
+9.94,
+10.96,
+"kjo është punë e mirë?",
+null
+],
+[
+10.96,
+14.28,
+"Po iki. Të paguajnë mirë. Po iki. Pse?",
+null
+],
+[
+14.28,
+17.12,
+"Nuk të kuptoj. S'ke nevojë të më kuptosh. Po",
+null
+],
+[
+17.12,
+19.94,
+"iki për veten time, sepse kam bërë një tjetër",
+null
+],
+[
+19.94,
+22.58,
+"lloj premtimi me jetën time. Kjo është diçka",
+null
+],
+[
+22.58,
+25.12,
+"që duhet ta bëj. Duhet të fokusohesh",
+null
+],
+[
+25.12,
+28.76,
+"te vetja. Duhet ta bindësh veten çdo ditë,",
+null
+],
+[
+28.76,
+31.08,
+"ta bindësh veten për aftësinë tënde",
+null
+],
+[
+31.08,
+34.64,
+"për të arritur një qëllim. T'i thuash vetes çdo ditë:",
+null
+],
+[
+34.64,
+36.46,
+"ja ku nisem sërish. Dhe e kam",
+null
+],
+[
+36.46,
+39.04,
+"atë që duhet. Kjo është dita ime.",
+null
+],
+[
+39.04,
+41.56,
+"Dhe asgjë këtu s'do të më ndalojë.",
+null
+],
+[
+41.56,
+44.72,
+"Je i fuqishëm. Ti e drejton fuqinë",
+null
+],
+[
+44.72,
+46.8,
+"në jetën tënde. Cilado qoftë jeta jote tani,",
+null
+],
+[
+46.8,
+49.74,
+"është pasqyrë e vetëdijes tënde,",
+null
+],
+[
+49.74,
+51.68,
+"si rezultat i mënyrës si ke vendosur",
+null
+],
+[
+51.68,
+53.28,
+"ta përdorësh fuqinë tënde.",
+null
+],
+[
+53.28,
+55.34,
+"Dhe ke fuqinë ta ndryshosh",
+null
+],
+[
+55.34,
+56.5,
+"këtë. Por ti s'e di çfarë",
+null
+],
+[
+56.5,
+58.56,
+"më ka ndodhur. S'ka rëndësi",
+null
+],
+[
+58.56,
+60.62,
+"çfarë të ka ndodhur. E vetmja gjë",
+null
+],
+[
+60.62,
+62.86,
+"që ka vërtet rëndësi është çfarë do",
+null
+],
+[
+62.86,
+65.46,
+"të bësh për këtë. Mund të mërzitem,",
+null
+],
+[
+65.46,
+66.86,
+"të nervozohem, të dobësohem,",
+null
+],
+[
+66.86,
+69.38,
+"ose mund të them: s'ka gjë,",
+null
+],
+[
+69.38,
+71.92,
+"do ta rregulloj. Nëse bëhet e vështirë,",
+null
+],
+[
+71.92,
+72.78,
+"bëje edhe të vështirë.",
+null
+],
+[
+72.78,
+75.0,
+"Por shumë prej nesh thjesht ndalen. S'e di",
+null
+],
+[
+75.0,
+76.54,
+"çfarë të bëj. E di çfarë të bësh,",
+null
+],
+[
+76.54,
+79.02,
+"ke gjeni brenda teje. Sfido veten,",
+null
+],
+[
+79.02,
+82.06,
+"shtyje veten. Detyroje veten të gjejë diçka.",
+null
+],
+[
+82.06,
+84.22,
+"Përdor imagjinatën. Shiko,",
+null
+],
+[
+84.22,
+86.22,
+"universi i përgjigjet njeriut",
+null
+],
+[
+86.22,
+89.14,
+"që refuzon të mohohet.",
+null
+],
+[
+89.14,
+90.86,
+"Sepse ky është përkushtimi yt,",
+null
+],
+[
+90.86,
+92.04,
+"ai biznes që dëshiron,",
+null
+],
+[
+92.04,
+93.5,
+"ai libër që do të shkruash,",
+null
+],
+[
+93.5,
+97.1,
+"ajo ëndërr që ke për ta kontrolluar fatin tënd.",
+null
+],
+[
+97.1,
+99.04,
+"Ajo është e jotja,",
+null
+],
+[
+99.04,
+100.8,
+"është e arritshme për ty. Por duhet",
+null
+],
+[
+100.8,
+102.68,
+"të jesh gati të qëndrosh aty",
+null
+],
+[
+102.68,
+107.14,
+"e të përballesh me zhgënjimin, pa mbështetje, i vetmuar,",
+null
+],
+[
+107.14,
+109.7,
+"duke dyshuar ndonjëherë te vetja. I refuzuar sërish",
+null
+],
+[
+109.7,
+112.2,
+"e sërish e sërish, dhe të refuzosh të kthehesh mbrapsht",
+null
+],
+[
+112.2,
+114.52,
+"derisa jeta të dorëzohet.",
+null
+],
+[
+114.52,
+116.22,
+"Asgjë s'mund t'i rezistojë njeriut",
+null
+],
+[
+116.22,
+118.2,
+"që ka një përkushtim të tillë.",
+null
+]
+],
+"name": "34. Mos prit që të të kuptojnë"
+},
+{
+"id": "NB5",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB5.mp4",
+"dur": 122.4,
+"pieces": [
+[
+1445.2,
+1567.6
+]
+],
+"style": "twotone",
+"frame": "p34",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 18,
+"zooms": [
+6.06,
+28.78,
+51.04,
+73.9,
+97.42
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.08,
+1.52,
+"Ti nuk e ndëshkon veten.",
+null
+],
+[
+1.52,
+2.9,
+"Dikush thotë: E, po humb peshë.",
+null
+],
+[
+2.9,
+4.0,
+"E ndëshkoj veten.",
+null
+],
+[
+4.0,
+5.16,
+"Nuk ha më mish.",
+null
+],
+[
+5.16,
+6.0,
+"Ky është ndëshkim.",
+null
+],
+[
+6.0,
+9.16,
+"Më është dashur të heq dorë nga diçka për t'u ngritur.",
+null
+],
+[
+9.16,
+10.46,
+"Ti nga çfarë heq dorë?",
+null
+],
+[
+10.46,
+13.04,
+"A nuk sheh TV?",
+null
+],
+[
+13.04,
+14.26,
+"Ky është problemi yt.",
+null
+],
+[
+14.26,
+15.42,
+"Ti mund të shohësh TV",
+null
+],
+[
+15.42,
+18.24,
+"pa fituar para dhe prapë mbijeton.",
+null
+],
+[
+18.24,
+20.44,
+"Arsyeja pse je pa para është se",
+null
+],
+[
+20.44,
+23.02,
+"po merr shpërblim pa punuar.",
+null
+],
+[
+23.02,
+24.76,
+"Duhet të ndalosh së luajturi.",
+null
+],
+[
+24.76,
+25.74,
+"Me shumicën prej jush ndodh kjo:",
+null
+],
+[
+25.74,
+29.18,
+"kur gjithçka është në favor, je bishë.",
+null
+],
+[
+29.18,
+30.46,
+"Por kur kushtet s'janë të mira,",
+null
+],
+[
+30.46,
+31.88,
+"të bie shuplaka në fytyrë.",
+null
+],
+[
+31.88,
+32.96,
+"Duhet të rritesh.",
+null
+],
+[
+32.96,
+34.8,
+"Duhet të jesh njeri i mëngjesit,",
+null
+],
+[
+34.8,
+36.76,
+"i pasdites, i natës.",
+null
+],
+[
+36.76,
+38.7,
+"Duhet të jesh njeri kur ndihesh mirë,",
+null
+],
+[
+38.7,
+39.96,
+"kur je i sëmurë,",
+null
+],
+[
+39.96,
+41.7,
+"kur je i lodhur.",
+null
+],
+[
+41.7,
+43.54,
+"Dhe nuk arrin këtu duke u ndalur",
+null
+],
+[
+43.54,
+44.5,
+"kur lodhesh.",
+null
+],
+[
+44.5,
+46.52,
+"Arrin këtu duke u ndalur kur mbaron,",
+null
+],
+[
+46.52,
+48.34,
+"kur e ke kryer.",
+null
+],
+[
+48.34,
+49.84,
+"Nuk ndalesh kur lodhesh.",
+null
+],
+[
+49.84,
+51.5,
+"Ndalesh kur e ke mbaruar.",
+null
+],
+[
+51.5,
+52.76,
+"Ndalesh kur e përfundon,",
+null
+],
+[
+52.76,
+54.66,
+"kur e realizon.",
+null
+],
+[
+54.66,
+57.1,
+"Ta çosh deri në fund është gjithçka.",
+null
+],
+[
+57.1,
+58.24,
+"Madhështia është brenda teje.",
+null
+],
+[
+58.24,
+60.62,
+"Por problemi është se dikush duhet të të shtyjë.",
+null
+],
+[
+60.62,
+62.06,
+"Problemi është se dikush",
+null
+],
+[
+62.06,
+63.16,
+"duhet të të japë shpërblim.",
+null
+],
+[
+63.16,
+64.3,
+"Dikush duhet të të nxisë.",
+null
+],
+[
+64.3,
+66.7,
+"Problemi është se s'motivohesh vetë.",
+null
+],
+[
+66.7,
+69.94,
+"Duhet të qëndrosh në modalitetin bishë.",
+null
+],
+[
+69.94,
+71.26,
+"Dhe kështu e shikoj orën",
+null
+],
+[
+71.26,
+72.58,
+"dhe them: teknikisht mund",
+null
+],
+[
+72.58,
+74.1,
+"të flesh sërish, teknikisht.",
+null
+],
+[
+74.1,
+75.02,
+"Por Eric Thomas,",
+null
+],
+[
+75.02,
+76.16,
+"nëse kthehesh në gjumë,",
+null
+],
+[
+76.16,
+77.92,
+"mund të mos zgjohesh në 3:30.",
+null
+],
+[
+77.92,
+79.66,
+"Mund të mos zgjohesh në katër.",
+null
+],
+[
+79.66,
+81.48,
+"Dhe nëse zgjohesh në katër,",
+null
+],
+[
+81.48,
+83.62,
+"Eric, për 30 minuta gjumë,",
+null
+],
+[
+83.62,
+86.18,
+"mund t'i shtysh qëllimet një javë.",
+null
+],
+[
+86.18,
+88.54,
+"Mund t'i shtysh qëllimet një muaj.",
+null
+],
+[
+88.54,
+90.32,
+"Mund t'i shtysh qëllimet",
+null
+],
+[
+90.32,
+93.64,
+"një vit të tërë duke fjetur dy orë,",
+null
+],
+[
+93.64,
+95.34,
+"sepse humbe një mundësi.",
+null
+],
+[
+95.34,
+97.56,
+"Çfarë bën kur askush s'është aty të të shikojë?",
+null
+],
+[
+97.56,
+99.8,
+"Çfarë bën kur ose duhet",
+null
+],
+[
+99.8,
+101.98,
+"të bësh atë që e di se duhet",
+null
+],
+[
+101.98,
+103.9,
+"ta bësh, ose ta lësh pas dore?",
+null
+],
+[
+103.9,
+105.54,
+"Sepse askush s'do ta dallojë.",
+null
+],
+[
+105.54,
+107.88,
+"Sepse është shumë e lehtë për këdo",
+null
+],
+[
+107.88,
+109.38,
+"të vijë në punë ditëve",
+null
+],
+[
+109.38,
+111.86,
+"kur ndihet plot energji.",
+null
+],
+[
+111.86,
+113.12,
+"Por çfarë ndodh ditëve",
+null
+],
+[
+113.12,
+114.8,
+"kur nuk ndihesh në formë?",
+null
+],
+[
+114.8,
+115.84,
+"Çfarë ndodh ditëve",
+null
+],
+[
+115.84,
+117.64,
+"kur s'ke qejf të ngrihesh nga shtrati?",
+null
+],
+[
+117.64,
+119.52,
+"Sepse pikërisht ato ditë",
+null
+],
+[
+119.52,
+120.7,
+"do të përcaktojnë",
+null
+],
+[
+120.7,
+122.35,
+"se ku do të përfundosh në jetë.",
+null
+]
+],
+"name": "35. Mos u ndal kur lodhesh"
+},
+{
+"id": "TK4",
+"page": "motiv",
+"srcname": "take",
+"src": "src3/TK4.mp4",
+"dur": 144.4,
+"pieces": [
+[
+1394.0,
+1538.4
+]
+],
+"style": "box",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 16,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
+[
+0.05,
+2.31,
+"Shiko, disa prej jush keni ëndrra dhe qëllime.",
+null
+],
+[
+2.31,
+3.73,
+"Por punën e palodhur s'mund ta",
+null
+],
+[
+3.73,
+5.75,
+"anashkalosh. Do të doja të kisha një shkop magjik",
+null
+],
+[
+5.75,
+7.47,
+"që ta tundja, që pasioni yt,",
+null
+],
+[
+7.47,
+9.47,
+"ëndrra jote, ajo që do ta arrish,",
+null
+],
+[
+9.47,
+11.35,
+"thjesht të ndodhte. Por s'mund,",
+null
+],
+[
+11.35,
+14.17,
+"kërkohet punë e palodhur. Puna funksionon.",
+null
+],
+[
+14.17,
+14.91,
+"Dhe e dini çfarë është e mirë",
+null
+],
+[
+14.91,
+17.93,
+"në kulturën tonë? Bota është përtace.",
+null
+],
+[
+17.93,
+20.19,
+"Kjo është gjë e mirë për mua dhe ty. Askush",
+null
+],
+[
+20.19,
+22.61,
+"s'do ta bëjë. Të gjithë do të flasin për të,",
+null
+],
+[
+22.61,
+24.25,
+"të gjithë do të postojnë për të, por askush",
+null
+],
+[
+24.25,
+25.27,
+"s'do t'i përveshë mëngët",
+null
+],
+[
+25.27,
+28.19,
+"e ta marrë vetë. Çfarë po bën",
+null
+],
+[
+28.19,
+30.95,
+"që përpjekja jote e radhës të jetë më e mira?",
+null
+],
+[
+30.95,
+33.97,
+"A po gërmon thellë brenda vetes",
+null
+],
+[
+33.97,
+36.09,
+"për të luftuar përmes gjithçkaje",
+null
+],
+[
+36.09,
+37.55,
+"që po kalon tani?",
+null
+],
+[
+37.55,
+39.57,
+"Apo po pajtohesh të jesh",
+null
+],
+[
+39.57,
+42.79,
+"aty ku je në këtë moment? Duhet",
+null
+],
+[
+42.79,
+45.29,
+"të punosh një orë më shumë. Duhet të vraposh",
+null
+],
+[
+45.29,
+47.83,
+"pak më shpejt. Duhet të vësh",
+null
+],
+[
+47.83,
+51.19,
+"edhe pesë kilogramë në shufër. Kjo është përpjekja",
+null
+],
+[
+51.19,
+53.57,
+"që të duhet për të qenë i madh. Kjo është sakrifica",
+null
+],
+[
+53.57,
+55.97,
+"që duhet të bësh në mënyrë",
+null
+],
+[
+55.97,
+57.51,
+"që të kalosh në nivelin tjetër",
+null
+],
+[
+57.51,
+59.31,
+"ku duhet të jesh. Do",
+null
+],
+[
+59.31,
+62.45,
+"të duhet mentaliteti i qenit.",
+null
+],
+[
+64.03,
+65.71,
+"Do të duhet ta kapësh",
+null
+],
+[
+65.71,
+68.47,
+"atë gjë e të mos e lëshosh.",
+null
+],
+[
+68.47,
+70.23,
+"Do të duhet të luftosh",
+null
+],
+[
+70.23,
+74.11,
+"e të luftosh e të luftosh derisa s'mundesh më.",
+null
+],
+[
+74.11,
+75.95,
+"Nëse e vendos në mendje,",
+null
+],
+[
+75.95,
+79.81,
+"në këtë moment, se çfarëdo që duhet, do",
+null
+],
+[
+79.81,
+82.67,
+"ta bëj. Çfarëdo që duhet bërë për të dalë",
+null
+],
+[
+82.67,
+85.21,
+"në anën tjetër, për t'ia dalë,",
+null
+],
+[
+85.21,
+88.19,
+"për ta kaluar këtë. Asgjë s'do të më mbajë.",
+null
+],
+[
+88.19,
+91.33,
+"Asgjë s'do të më ndalë. Duhet të vësh",
+null
+],
+[
+91.33,
+94.25,
+"më shumë energji në atë që bën se kushdo tjetër.",
+null
+],
+[
+94.25,
+95.51,
+"Pra po zgjohesh në 4",
+null
+],
+[
+95.51,
+97.27,
+"dhe s'po funksionon? Zgjohu në 3:30.",
+null
+],
+[
+97.27,
+98.99,
+"Pra e lexove librin një herë",
+null
+],
+[
+98.99,
+100.83,
+"dhe s'e kuptove? Lexoje dy herë,",
+null
+],
+[
+100.83,
+103.77,
+"lexoje tri herë. Mund të synosh 100%.",
+null
+],
+[
+103.77,
+107.03,
+"Mund të arrish 99. Por ai 1%",
+null
+],
+[
+107.03,
+110.53,
+"mund të dhembë më shumë se çdo gjë. 1% janë lëndimet,",
+null
+],
+[
+110.53,
+114.71,
+"1% janë goditjet dhe mavijosjet, 1% janë djersa,",
+null
+],
+[
+114.71,
+116.95,
+"gjaku dhe lotët, çdo ditë të vetme.",
+null
+],
+[
+116.95,
+120.01,
+"Por kur je i rrëzuar e ndihesh i mundur,",
+null
+],
+[
+120.01,
+122.51,
+"thjesht kujto që je te ai 1%.",
+null
+],
+[
+122.51,
+124.25,
+"Ndaj kundërpërgjigju,",
+null
+],
+[
+125.36,
+127.94,
+"shkunde pluhurin dhe kthehu në rrugë.",
+null
+],
+[
+127.94,
+129.08,
+"Kjo s'është për të dobëtit",
+null
+],
+[
+129.08,
+131.66,
+"dhe të papërkushtuarit. Ndonjëherë do të dhembë.",
+null
+],
+[
+131.66,
+133.34,
+"Ndonjëherë do të jetë e dhimbshme.",
+null
+],
+[
+133.34,
+136.23,
+"Ndonjëherë s'do të mundesh as të ecësh.",
+null
+],
+[
+136.23,
+137.36,
+"Por nëse e do, duhet",
+null
+],
+[
+137.36,
+138.32,
+"të shkosh ta marrësh. Duhet",
+null
+],
+[
+138.32,
+139.92,
+"të luftosh fort për të. Po,",
+null
+],
+[
+139.92,
+141.32,
+"është e vështirë. Po, pse?",
+null
+],
+[
+141.32,
+144.35,
+"Sepse procesi i largon të dobëtit.",
+null
+]
+],
+"name": "36. Procesi i largon të dobëtit"
+},
+{
+"id": "TK5",
+"page": "motiv",
+"srcname": "take",
+"src": "src3/TK5.mp4",
+"dur": 113.9,
+"pieces": [
+[
+1802.6,
+1916.5
+]
+],
+"style": "glitch",
+"frame": "p11",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 18,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.08,
+1.76,
+"Çfarë bën me atë tipin negativ",
+null
+],
+[
+1.76,
+4.52,
+"që përpiqet të të rrëzojë?",
+null
+],
+[
+4.52,
+7.3,
+"Është shumë e thjeshtë:",
+null
+],
+[
+7.3,
+12.28,
+"Injoroje dhe puno më shumë se ai, deri në fund.",
+null
+],
+[
+13.5,
+16.16,
+"Ndërsa ti rri atje e më shikon",
+null
+],
+[
+16.16,
+18.52,
+"dhe flet për mua, unë po punoj,",
+null
+],
+[
+18.52,
+20.68,
+"po punoj fort. Po i çoj gjërat",
+null
+],
+[
+20.68,
+23.92,
+"në nivelin tjetër. Ti vazhdo me thashetheme,",
+null
+],
+[
+23.92,
+26.82,
+"e unë do të vazhdoj të punoj. Ti vazhdo të flasësh keq,",
+null
+],
+[
+26.82,
+30.52,
+"e unë do të vazhdoj të punoj. Ti fokusohu te gjithçka",
+null
+],
+[
+30.52,
+33.56,
+"e te të gjithë të tjerët, e unë do të vazhdoj të punoj.",
+null
+],
+[
+33.56,
+35.58,
+"Dhe kur më në fund të shikosh përreth,",
+null
+],
+[
+35.58,
+38.22,
+"ku je ti e ku jam unë, do",
+null
+],
+[
+38.22,
+41.2,
+"ta kuptosh që s'të ka mbetur asgjë për të",
+null
+],
+[
+41.2,
+46.69,
+"folur keq. Ti do të humbësh e unë do të fitoj.",
+null
+],
+[
+46.69,
+50.37,
+"Hakmarrja më e mirë është suksesi i madh.",
+null
+],
+[
+50.37,
+53.23,
+"Do të ta tregoj. Do t'i mposhtësh ata që të urrejnë?",
+null
+],
+[
+53.23,
+55.15,
+"Do t'i heshtësh?",
+null
+],
+[
+55.15,
+57.71,
+"Do ta shuash zhurmën? Më dëgjo,",
+null
+],
+[
+57.71,
+60.95,
+"asgjë s'ia del si suksesi. Kujt i intereson çfarë thonë,",
+null
+],
+[
+60.95,
+63.27,
+"dominim. Kujt i intereson çfarë mendojnë,",
+null
+],
+[
+63.27,
+65.57,
+"dominim. Kur vendos të veprosh për të mirën",
+null
+],
+[
+65.57,
+68.67,
+"tënde, do të humbësh disa shokë. Jo të gjithë do",
+null
+],
+[
+68.67,
+70.97,
+"të të miratojnë. Disa njerëz s'do",
+null
+],
+[
+70.97,
+72.37,
+"të të duan. Kush kujton se je,",
+null
+],
+[
+72.37,
+74.63,
+"je arrogant. Çfarë kujton se mund të bësh,",
+null
+],
+[
+74.63,
+78.11,
+"je egoist. Kur rri me njerëz mesatarë,",
+null
+],
+[
+78.11,
+79.37,
+"gjithçka që do të bëjnë është të të",
+null
+],
+[
+79.37,
+81.59,
+"tregojnë çfarë s'mund të bëjnë ata, dhe s'ka gjë",
+null
+],
+[
+81.59,
+83.83,
+"që ata s'munden, por kjo",
+null
+],
+[
+83.83,
+85.43,
+"s'ka absolutisht asnjë lidhje me ne.",
+null
+],
+[
+85.43,
+87.97,
+"Ne mund të bëjmë çdo gjë që besojmë se mundemi.",
+null
+],
+[
+87.97,
+90.13,
+"Dhe s'na duhet leja e askujt për ta",
+null
+],
+[
+90.13,
+92.99,
+"bërë, përveç tonës. Qëndro për ëndrrën tënde,",
+null
+],
+[
+92.99,
+95.15,
+"qëndro për atë që do në jetën tënde.",
+null
+],
+[
+95.15,
+96.89,
+"Duhet t'i flasësh vetes ditë",
+null
+],
+[
+96.89,
+98.63,
+"pas dite. Duhet të thuash:",
+null
+],
+[
+98.63,
+101.55,
+"po, mund t'ia dal. Kapitulli i fundit",
+null
+],
+[
+101.55,
+103.63,
+"i jetës sime ende s'është shkruar.",
+null
+],
+[
+103.63,
+106.73,
+"Nëse më gjykon tani, më gjykon para kohe.",
+null
+],
+[
+106.73,
+108.83,
+"Ende s'e kam treguar gjithçka që kam.",
+null
+],
+[
+108.83,
+111.59,
+"Jam ende në proces të transformimit të jetës,",
+null
+],
+[
+111.59,
+113.85,
+"jam ende në proces të bërjes.",
+null
+]
+],
+"name": "37. Hakmarrja më e mirë është suksesi"
+},
+{
+"id": "NB8",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB8.mp4",
+"dur": 106.1,
+"pieces": [
+[
+1808.4,
+1914.5
+]
+],
+"style": "twotone",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 10,
+"zooms": [
+6.09,
+38.04,
+60.26,
+83.36
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.0,
+2.05,
+"Të gjithë e duan procesin.",
+null
+],
+[
+2.05,
+3.39,
+"Të gjithë duan të jenë kampionë,",
+null
+],
+[
+3.39,
+4.71,
+"por askush s'është gati ta bëjë punën",
+null
+],
+[
+4.71,
+6.67,
+"që duhet për t'u bërë kampion.",
+null
+],
+[
+6.67,
+8.55,
+"Të gjithë duan ta ngrenë trofeun e të thonë:",
+null
+],
+[
+8.55,
+10.49,
+"ia dola! Por askush s'është gati ta bëjë",
+null
+],
+[
+10.49,
+12.21,
+"punën që duhet për t'ia dalë.",
+null
+],
+[
+12.21,
+14.19,
+"Unë e dua procesin.",
+null
+],
+[
+14.19,
+14.91,
+"E dua mendimin",
+null
+],
+[
+14.91,
+17.15,
+"që punoj për atë që dua.",
+null
+],
+[
+18.42,
+20.76,
+"Besoj fort që s'duhet ta dëshirosh",
+null
+],
+[
+20.76,
+23.42,
+"më shumë se sa je gati të punosh për të.",
+null
+],
+[
+24.87,
+27.77,
+"Njerëzit dëshirojnë, por s'janë gati të punojnë.",
+null
+],
+[
+27.77,
+28.73,
+"Në",
+null
+],
+[
+33.28,
+34.7,
+"errësirë, kur askush s'po shikon,",
+null
+],
+[
+34.7,
+35.68,
+"ai më vinte në punë",
+null
+],
+[
+35.68,
+39.38,
+"sepse e do procesin.",
+null
+],
+[
+39.38,
+41.9,
+"Kampionatet s'fitohen në teatër apo në arenë.",
+null
+],
+[
+41.9,
+43.24,
+"Fitohen në mijëra",
+null
+],
+[
+43.24,
+44.84,
+"orët në palestër,",
+null
+],
+[
+44.84,
+46.24,
+"në laboratorë, në vrapimet",
+null
+],
+[
+46.24,
+48.32,
+"në 5 të mëngjesit, kur bie shi, kur të gjithë flenë.",
+null
+],
+[
+48.32,
+49.56,
+"Atëherë fitohen.",
+null
+],
+[
+49.56,
+50.5,
+"Sot jam këtu.",
+null
+],
+[
+50.5,
+52.28,
+"Jam njeri i zakonshëm,",
+null
+],
+[
+52.28,
+54.48,
+"por u fokusova te zanati im.",
+null
+],
+[
+54.48,
+56.66,
+"Kam një dëshirë të zjarrtë për të qenë i shkëlqyer.",
+null
+],
+[
+56.66,
+58.08,
+"E dua atë që bëj.",
+null
+],
+[
+58.08,
+59.14,
+"Është oksigjeni im.",
+null
+],
+[
+59.14,
+60.66,
+"Është ADN-ja ime.",
+null
+],
+[
+60.66,
+62.18,
+"Në katër të mëngjesit ngrihem e",
+null
+],
+[
+62.18,
+65.16,
+"punoj për zanatin tim, sepse e dua.",
+null
+],
+[
+65.16,
+66.3,
+"Është puna e fshehur.",
+null
+],
+[
+66.3,
+67.64,
+"E shoh si një shkëmb,",
+null
+],
+[
+67.64,
+69.04,
+"dhe ai shkëmb je ti.",
+null
+],
+[
+69.04,
+70.12,
+"Dhe çdo ditë lufton",
+null
+],
+[
+70.12,
+71.28,
+"me dëshirën për të mos u ngritur,",
+null
+],
+[
+71.28,
+72.28,
+"e prapë ngrihesh.",
+null
+],
+[
+72.28,
+73.88,
+"Po i heq edhe një copë atij shkëmbi.",
+null
+],
+[
+73.88,
+75.2,
+"Dhe çdo ditë shkon në stërvitje.",
+null
+],
+[
+75.2,
+76.98,
+"Stërvitesh gjithnjë e më fort,",
+null
+],
+[
+76.98,
+77.76,
+"dhe ngrihesh më herët.",
+null
+],
+[
+77.76,
+80.5,
+"Dhe të gjitha këto gjëra që bën për ta formuar veten,",
+null
+],
+[
+80.5,
+82.24,
+"po i heq edhe një copë atij shkëmbi",
+null
+],
+[
+82.24,
+83.34,
+"pa e kuptuar fare.",
+null
+],
+[
+83.34,
+84.78,
+"Ai shkëmb bëhet",
+null
+],
+[
+84.78,
+87.58,
+"kryevepra që ke krijuar vetë.",
+null
+],
+[
+87.58,
+89.96,
+"Kampioni i vërtetë është si një çelës",
+null
+],
+[
+89.96,
+91.08,
+"drite që është gjithmonë ndezur.",
+null
+],
+[
+91.08,
+92.98,
+"Nuk ndizet e fiket kur dikush shikon.",
+null
+],
+[
+92.98,
+94.38,
+"Është i pandërprerë.",
+null
+],
+[
+94.38,
+95.46,
+"Është mënyra si e sheh diçka.",
+null
+],
+[
+95.46,
+97.28,
+"Nëse emri yt lidhet me të,",
+null
+],
+[
+97.28,
+98.54,
+"atëherë bëje si duhet.",
+null
+],
+[
+98.54,
+100.54,
+"Me sa më shumë mundesh, çdo herë.",
+null
+],
+[
+100.54,
+102.26,
+"Bëje punën si duhet ose mos e bëj fare.",
+null
+],
+[
+102.26,
+103.7,
+"Ky është i njëjti njeri që",
+null
+],
+[
+103.7,
+106.05,
+"një ditë do ta ngrejë dorën në podium.",
+null
+]
+],
+"name": "38. Kampionët bëhen në errësirë"
+},
+{
+"id": "NB9",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB9.mp4",
+"dur": 74.2,
+"pieces": [
+[
+1916.4,
+1990.6
+]
+],
+"style": "box",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 12,
+"zooms": [
+7.02,
+29.72,
+53.8
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
+[
+0.04,
+1.6,
+"Ajo që bëra në errësirë",
+null
+],
+[
+1.6,
+2.88,
+"është ajo që më ngriti.",
+null
+],
+[
+2.88,
+4.06,
+"Është në stërvitje.",
+null
+],
+[
+4.06,
+5.02,
+"Është në ngritjen e peshave.",
+null
+],
+[
+5.02,
+6.08,
+"Është në pushim.",
+null
+],
+[
+6.08,
+6.96,
+"Është në të ngrënit si duhet.",
+null
+],
+[
+6.96,
+8.3,
+"Është në vendimet e mira",
+null
+],
+[
+8.3,
+9.6,
+"që të bëjnë të dukesh ashtu.",
+null
+],
+[
+9.6,
+11.08,
+"Është mënyra si stërvitesh.",
+null
+],
+[
+11.08,
+11.88,
+"Është ajo që bën",
+null
+],
+[
+11.88,
+13.22,
+"që të bën të dukesh ashtu siç dukesh.",
+null
+],
+[
+13.22,
+14.74,
+"Është procesi i punës së palodhur",
+null
+],
+[
+14.74,
+16.84,
+"që të formon dhe të ndërton.",
+null
+],
+[
+16.84,
+18.38,
+"Puna e vërtetë është në errësirë,",
+null
+],
+[
+18.38,
+19.92,
+"kur askush s'të sheh.",
+null
+],
+[
+19.92,
+21.8,
+"Kur askush s'e di çfarë po bën.",
+null
+],
+[
+21.8,
+23.7,
+"Kur bën ato përsëritje shtesë.",
+null
+],
+[
+23.7,
+25.06,
+"Kur shikon ato video",
+null
+],
+[
+25.06,
+26.2,
+"e të kap ajo ndjesi.",
+null
+],
+[
+26.2,
+28.02,
+"Kur ndryshon muzikën.",
+null
+],
+[
+28.02,
+29.9,
+"Është procesi që të bën të shkëlqesh.",
+null
+],
+[
+29.9,
+31.6,
+"Po flas për përkushtimin që thotë:",
+null
+],
+[
+31.6,
+33.76,
+"do t'i qëndroj besnik asaj",
+null
+],
+[
+33.76,
+35.96,
+"që thashë se do ta bëj, edhe shumë kohë pasi",
+null
+],
+[
+35.96,
+37.48,
+"të ketë ikur disponimi me të cilin e nisa.",
+null
+],
+[
+37.48,
+39.76,
+"Duhet të nisësh me fundin në mendje.",
+null
+],
+[
+39.76,
+41.88,
+"Pra, cilado qoftë ëndrra apo qëllimi yt,",
+null
+],
+[
+41.88,
+43.98,
+"duhet të zgjohesh çdo ditë me të.",
+null
+],
+[
+43.98,
+45.7,
+"Duhet të flesh me të.",
+null
+],
+[
+45.7,
+47.0,
+"Duhet të lexosh.",
+null
+],
+[
+47.0,
+48.34,
+"Muzika që dëgjon.",
+null
+],
+[
+48.34,
+50.9,
+"Gjithçka që bën duhet të derdhet te ajo ëndërr.",
+null
+],
+[
+50.9,
+53.0,
+"E kuptoj që në proces",
+null
+],
+[
+53.0,
+53.94,
+"bëhesh më i mirë.",
+null
+],
+[
+53.94,
+55.98,
+"Nuk jam fenomenalisht i talentuar.",
+null
+],
+[
+55.98,
+57.52,
+"Por jam fenomenalisht i vendosur.",
+null
+],
+[
+57.52,
+59.62,
+"IQ-ja ime mund të mos ndryshojë kurrë.",
+null
+],
+[
+59.62,
+61.64,
+"Por vullneti im ndryshon çdo vit.",
+null
+],
+[
+61.64,
+64.64,
+"Bëhem gjithnjë e më i fortë e më i vendosur.",
+null
+],
+[
+64.64,
+67.14,
+"Pse? Sepse e kam në ADN.",
+null
+],
+[
+67.14,
+69.16,
+"Kur ia kushton jetën diçkaje,",
+null
+],
+[
+69.16,
+71.22,
+"nuk të intereson fare për shanset.",
+null
+],
+[
+71.22,
+72.34,
+"Kur ëndrra është mjaft",
+null
+],
+[
+72.34,
+74.15,
+"e madhe, shanset s'kanë rëndësi.",
+null
+]
+],
+"name": "39. Jo i talentuar, por i vendosur"
+},
+{
+"id": "NB10",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB10.mp4",
+"dur": 139.3,
+"pieces": [
+[
+2158.7,
+2298.0
+]
+],
+"style": "glitch",
+"frame": "p34",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 18,
+"zooms": [
+6.76,
+35.13,
+62.97,
+85.35,
+111.33
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.06,
+1.58,
+"Bota është aq plot me mesatarë",
+null
+],
+[
+1.58,
+3.1,
+"sa kur ke pasion",
+null
+],
+[
+3.1,
+5.1,
+"dhe energji në jetën tënde,",
+null
+],
+[
+5.1,
+7.0,
+"kjo të dallon.",
+null
+],
+[
+7.0,
+9.16,
+"Kur je i apasionuar pas diçkaje,",
+null
+],
+[
+9.16,
+10.16,
+"nuk është e arsyeshme,",
+null
+],
+[
+10.16,
+12.06,
+"por e bën gjithsesi.",
+null
+],
+[
+12.06,
+14.1,
+"Pasioni të çon aty ku asgjë",
+null
+],
+[
+14.1,
+15.86,
+"tjetër s'do të të çojë kurrë.",
+null
+],
+[
+15.86,
+17.44,
+"Të jep atë avantazh vendimtar.",
+null
+],
+[
+17.44,
+19.68,
+"Të ndihmon të dallohesh.",
+null
+],
+[
+22.79,
+24.07,
+"Nëse do të jesh i madh,",
+null
+],
+[
+24.07,
+25.91,
+"nëse do të të njohin,",
+null
+],
+[
+25.91,
+27.29,
+"nëse do të fitosh,",
+null
+],
+[
+27.29,
+29.55,
+"nëse do të gjitha gjërat",
+null
+],
+[
+29.55,
+31.41,
+"për të cilat ëndërron,",
+null
+],
+[
+31.41,
+33.91,
+"ka vetëm një mënyrë për të garantuar",
+null
+],
+[
+33.91,
+35.07,
+"që do t'i kesh ato gjëra.",
+null
+],
+[
+35.07,
+36.17,
+"Vetëm një.",
+null
+],
+[
+36.17,
+37.23,
+"Dhe kjo është të bëhesh",
+null
+],
+[
+37.23,
+40.47,
+"aq i mirë në atë që bën,",
+null
+],
+[
+40.47,
+42.29,
+"pavarësisht se çfarë bën,",
+null
+],
+[
+42.29,
+43.91,
+"sa të jetë e pamohueshme",
+null
+],
+[
+43.91,
+47.29,
+"që të tjerët ta shohin sa i madh je.",
+null
+],
+[
+47.29,
+49.11,
+"Të bëhesh i pamohueshëm nuk është diçka",
+null
+],
+[
+49.11,
+51.01,
+"që të mbetet vetëm në një rol.",
+null
+],
+[
+51.01,
+53.39,
+"Është tipar karakteri që e ndërton.",
+null
+],
+[
+53.39,
+55.77,
+"Do të thotë që kudo që të vendosin,",
+null
+],
+[
+55.77,
+56.73,
+"e bën punën,",
+null
+],
+[
+56.73,
+58.31,
+"i mëson aftësitë,",
+null
+],
+[
+58.31,
+60.59,
+"e përmirëson arsenalin për t'u bërë",
+null
+],
+[
+60.59,
+63.23,
+"padyshim më i miri në atë rol.",
+null
+],
+[
+63.23,
+64.85,
+"Dhe nëse e ke këtë qëndrim,",
+null
+],
+[
+64.85,
+67.75,
+"ku s'ka rëndësi nëse po skuq",
+null
+],
+[
+67.75,
+71.69,
+"patate apo po bën marrëveshje 10 miliardëshe,",
+null
+],
+[
+71.69,
+74.17,
+"do të jesh absolutisht më i miri",
+null
+],
+[
+74.17,
+75.95,
+"që mund të jesh.",
+null
+],
+[
+75.95,
+78.05,
+"Dhe s'ka asgjë që mund të të ndalë.",
+null
+],
+[
+78.05,
+80.17,
+"S'ka rëndësi nga vjen.",
+null
+],
+[
+80.17,
+82.47,
+"S'ka rëndësi cila është e kaluara jote.",
+null
+],
+[
+82.47,
+83.85,
+"S'ka rëndësi cila është raca",
+null
+],
+[
+83.85,
+85.29,
+"apo gjinia jote.",
+null
+],
+[
+85.29,
+88.29,
+"S'ka rëndësi kush janë prindërit e tu.",
+null
+],
+[
+88.29,
+90.63,
+"Mund t'i gjejmë të gjitha justifikimet e botës,",
+null
+],
+[
+90.63,
+91.75,
+"por të premtoj,",
+null
+],
+[
+91.75,
+93.89,
+"për çdo justifikim që mund të gjesh,",
+null
+],
+[
+93.89,
+96.71,
+"ka mijëra njerëz",
+null
+],
+[
+96.71,
+98.67,
+"që e patën më vështirë se ti dhe",
+null
+],
+[
+98.67,
+100.39,
+"e bënë atë që do ta bësh ti.",
+null
+],
+[
+100.39,
+101.59,
+"S'ka asgjë",
+null
+],
+[
+101.59,
+104.81,
+"që mund të të ndalë kur bëhesh",
+null
+],
+[
+104.81,
+109.29,
+"aq i aftë sa çdo njeri rreth teje e sheh",
+null
+],
+[
+109.29,
+111.51,
+"dhe e pranon.",
+null
+],
+[
+111.51,
+112.95,
+"Dhe ky është zakon.",
+null
+],
+[
+112.95,
+114.13,
+"Nuk është dhunti.",
+null
+],
+[
+114.13,
+116.71,
+"Është diçka që mund ta krijosh.",
+null
+],
+[
+116.71,
+118.33,
+"Është aftësi që mund ta mësosh.",
+null
+],
+[
+118.33,
+121.23,
+"Ndaj zhvillo aftësinë të bëhesh i pamohueshëm",
+null
+],
+[
+121.23,
+124.01,
+"nëse vërtet do ta garantosh suksesin.",
+null
+],
+[
+124.01,
+124.95,
+"Bëhu i jashtëzakonshëm.",
+null
+],
+[
+124.95,
+127.23,
+"Investo kohë për të mësuar aftësitë.",
+null
+],
+[
+127.23,
+129.35,
+"Vëri aftësitë në praktikë.",
+null
+],
+[
+129.35,
+131.47,
+"Dhe zotohu të bëhesh",
+null
+],
+[
+131.47,
+134.05,
+"aq i mirë sa të gjithë të thonë:",
+null
+],
+[
+134.05,
+135.81,
+"ai është, ai është më i miri.",
+null
+],
+[
+135.81,
+136.63,
+"Dhe nëse mund ta bësh",
+null
+],
+[
+136.63,
+139.25,
+"këtë, s'mund të të ndalë askush.",
+null
+]
+],
+"name": "40. Bëhu i pamohueshëm"
+},
+{
+"id": "NB11",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB11.mp4",
+"dur": 91.9,
+"pieces": [
+[
+2298.2,
+2390.1
+]
+],
+"style": "twotone",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 14,
+"zooms": [
+9.93,
+36.91,
+60.63,
+82.79
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.01,
+2.59,
+"Mendon se bëhesh kampion në fushë?",
+null
+],
+[
+2.59,
+5.87,
+"Jo. Bëhesh kampion kur askush s'të shikon.",
+null
+],
+[
+5.87,
+7.69,
+"Kur s'po bën vetëm atë që të thotë trajneri,",
+null
+],
+[
+7.69,
+10.01,
+"po bën ushtrimet e tua, në mënyrën tënde.",
+null
+],
+[
+10.01,
+11.41,
+"Po bën atë që të thotë trajneri",
+null
+],
+[
+11.41,
+13.17,
+"dhe po bën edhe punën tënde.",
+null
+],
+[
+13.17,
+15.05,
+"Bëhesh kampion në errësirë,",
+null
+],
+[
+15.05,
+16.19,
+"kur askush s'po shikon.",
+null
+],
+[
+16.19,
+17.33,
+"Nuk bëhesh kampion",
+null
+],
+[
+17.33,
+19.65,
+"kur vë uniformën apo helmetën.",
+null
+],
+[
+19.65,
+21.53,
+"Bëhesh kampion me mënyrën si ha.",
+null
+],
+[
+21.53,
+23.37,
+"Bëhesh kampion me mënyrën si mendon.",
+null
+],
+[
+23.37,
+25.67,
+"Bëhesh kampion në punën tënde të palodhur.",
+null
+],
+[
+25.67,
+28.01,
+"Dhe pastaj thjesht del në skenë e shkëlqen.",
+null
+],
+[
+28.01,
+29.91,
+"Është puna te përkushtimi ndaj vetes.",
+null
+],
+[
+29.91,
+31.33,
+"Ky është problemi me shumë prej jush.",
+null
+],
+[
+31.33,
+34.39,
+"Sepse doni që dikush tjetër të jetë më i përkushtuar",
+null
+],
+[
+34.39,
+37.03,
+"ndaj jush se sa jeni ju ndaj vetes.",
+null
+],
+[
+37.03,
+38.43,
+"Dhe duhet të arrish në pikën",
+null
+],
+[
+38.43,
+40.89,
+"ku asnjë njeri tjetër s'e do këtë për ty më shumë",
+null
+],
+[
+40.89,
+42.21,
+"se sa e do ti për veten.",
+null
+],
+[
+42.21,
+44.51,
+"Më çudit që s'janë më shumë njerëz në modalitetin bishë.",
+null
+],
+[
+44.51,
+47.07,
+"Ka njerëz që jetojnë rrogë më rrogë dhe janë rehat.",
+null
+],
+[
+47.07,
+49.21,
+"Nëse s'je numri një në fushën tënde,",
+null
+],
+[
+49.21,
+50.13,
+"s'duhet të rrish rehat.",
+null
+],
+[
+50.13,
+51.59,
+"Dhe nëse je numri një në fushën tënde,",
+null
+],
+[
+51.59,
+52.43,
+"duhet ta kesh mendjen",
+null
+],
+[
+52.43,
+53.61,
+"ta dish që s'duhet të rrish rehat.",
+null
+],
+[
+53.61,
+56.05,
+"Ndaj më duhet ai luftëtar.",
+null
+],
+[
+56.05,
+58.21,
+"Realizo, realizo, realizo.",
+null
+],
+[
+58.21,
+61.37,
+"Sepse kur ke rezultate, merr shpërblime.",
+null
+],
+[
+61.37,
+62.77,
+"Nëse vërtet e do këtë,",
+null
+],
+[
+62.77,
+64.79,
+"duhet të mësosh të sakrifikosh.",
+null
+],
+[
+64.79,
+66.81,
+"Duhet të mësosh të heqësh dorë nga diçka për t'u ngritur.",
+null
+],
+[
+66.81,
+69.17,
+"Do vetëbesim? Shiko veten në pasqyrë",
+null
+],
+[
+69.17,
+70.93,
+"dhe thuaj: mendoj se mundem.",
+null
+],
+[
+70.93,
+72.31,
+"Mendoj se mundem.",
+null
+],
+[
+72.31,
+73.79,
+"E di që mundem.",
+null
+],
+[
+73.79,
+75.11,
+"Bëj çfarëdo që duhet.",
+null
+],
+[
+75.11,
+76.93,
+"Ti je shtytësi yt më i madh.",
+null
+],
+[
+76.93,
+78.45,
+"Zgjohem çdo ditë të vetme",
+null
+],
+[
+78.45,
+79.81,
+"dhe marr atë që marr",
+null
+],
+[
+79.81,
+81.47,
+"sepse jetoj në modalitetin bishë.",
+null
+],
+[
+81.47,
+82.95,
+"Më bëni një nder.",
+null
+],
+[
+82.95,
+83.91,
+"Mos jini gazela.",
+null
+],
+[
+83.91,
+84.99,
+"Nuk je mesatar.",
+null
+],
+[
+84.99,
+86.23,
+"Nuk je as thjesht i mirë.",
+null
+],
+[
+86.23,
+87.75,
+"Ke lindur për të qenë i madh.",
+null
+],
+[
+87.75,
+91.85,
+"Ndaj bëhu fenomenal, ose do të harrohesh.",
+null
+]
+],
+"name": "41. Bëhu fenomenal ose do të harrohesh"
+},
+{
+"id": "NB13",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB13.mp4",
+"dur": 77.8,
+"pieces": [
+[
+2599.1,
+2676.9
+]
+],
+"style": "box",
+"frame": "p11",
+"grade": "vivid",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 18,
+"zooms": [
+9.21,
+31.25,
+54.61
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
+[
+0.07,
+3.63,
+"Është detyra jote ta detyrosh veten të bëjë gjërat",
+null
+],
+[
+3.63,
+6.01,
+"që s'do t'i bësh, në mënyrë që të",
+null
+],
+[
+6.01,
+9.55,
+"bëhesh gjithçka që duhet të jesh.",
+null
+],
+[
+9.55,
+10.65,
+"Dhe ti je aq i zënë",
+null
+],
+[
+10.65,
+12.61,
+"duke pritur të të vijë qejfi.",
+null
+],
+[
+12.61,
+14.13,
+"Dhe s'do të të vijë kurrë.",
+null
+],
+[
+14.13,
+15.69,
+"Po lodhja nga udhëtimi?",
+null
+],
+[
+15.69,
+17.11,
+"Po nëse ndryshon ora?",
+null
+],
+[
+17.11,
+18.51,
+"Po nëse s'ka palestër të mirë?",
+null
+],
+[
+18.51,
+19.27,
+"S'më intereson.",
+null
+],
+[
+19.27,
+20.55,
+"Ndryshoi ora? S'më intereson.",
+null
+],
+[
+20.55,
+21.97,
+"Lodhja nga udhëtimi? S'më intereson.",
+null
+],
+[
+21.97,
+23.37,
+"S'ke palestër të mirë?",
+null
+],
+[
+23.37,
+24.57,
+"S'më intereson.",
+null
+],
+[
+24.57,
+25.95,
+"Thjesht fike mendjen.",
+null
+],
+[
+25.95,
+27.37,
+"Ajo s'ka të drejtë vote.",
+null
+],
+[
+27.37,
+28.37,
+"Rregullo pajisjet,",
+null
+],
+[
+28.37,
+30.51,
+"vendos peshat dhe bëj punën.",
+null
+],
+[
+30.51,
+31.49,
+"Thjesht bëj punën.",
+null
+],
+[
+31.49,
+33.73,
+"Kryej lëvizjet.",
+null
+],
+[
+33.73,
+34.87,
+"Përfundoje.",
+null
+],
+[
+34.87,
+36.73,
+"Versioni yt më i mirë",
+null
+],
+[
+36.73,
+38.79,
+"s'është versioni që mund të bëjë gjithçka.",
+null
+],
+[
+38.79,
+39.81,
+"Versioni yt",
+null
+],
+[
+39.81,
+42.21,
+"më i mirë është versioni i disiplinuar.",
+null
+],
+[
+42.21,
+44.39,
+"Versioni yt më i mirë është versioni",
+null
+],
+[
+44.39,
+45.25,
+"që ka kufij.",
+null
+],
+[
+45.25,
+46.25,
+"Jo, këtë s'e bëj.",
+null
+],
+[
+46.25,
+47.23,
+"Këtë s'e pi.",
+null
+],
+[
+47.23,
+48.95,
+"Me këta njerëz s'shkoj aty.",
+null
+],
+[
+48.95,
+49.73,
+"Jam i fokusuar.",
+null
+],
+[
+49.73,
+52.01,
+"Kam një çmim para syve.",
+null
+],
+[
+52.01,
+53.69,
+"E di çfarë duhet të bëj,",
+null
+],
+[
+53.69,
+54.81,
+"dhe nuk është ajo.",
+null
+],
+[
+54.81,
+56.99,
+"Duhet të qëndroj pikërisht këtu.",
+null
+],
+[
+56.99,
+58.47,
+"Shumica s'ia dalin",
+null
+],
+[
+58.47,
+60.13,
+"sepse s'mund të përballen me të gjithë",
+null
+],
+[
+60.13,
+62.83,
+"ata që i tërheqin larg planit.",
+null
+],
+[
+62.83,
+64.59,
+"Do të të duhet të mësohesh fare mirë",
+null
+],
+[
+64.59,
+67.71,
+"t'i përmbahesh planit tënd dhe t'u thuash",
+null
+],
+[
+67.71,
+70.05,
+"jo kur duan të dalin të enjten,",
+null
+],
+[
+70.05,
+71.53,
+"të premten, të shtunën, të dielën.",
+null
+],
+[
+71.53,
+72.93,
+"Duhet ta lësh gjithçka",
+null
+],
+[
+72.93,
+74.93,
+"për atë gjë që po ndjek.",
+null
+],
+[
+74.93,
+76.25,
+"S'mund të ndjekësh dy lepuj",
+null
+],
+[
+76.25,
+77.75,
+"e t'i kapësh të dy.",
+null
+]
+],
+"name": "42. Mendja jote nuk ka të drejtë vote"
+},
+{
+"id": "NB14",
+"page": "motiv",
+"srcname": "nobody",
+"src": "src3/NB14.mp4",
+"dur": 124.6,
+"pieces": [
+[
+2717.7,
+2842.3
+]
+],
+"style": "glitch",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+105,
+1060,
+615
+],
+"crop_land": [
+0,
+105,
+1060,
+615
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 14,
+"zooms": [
+6.57,
+29.71,
+52.11,
+81.97,
+107.76
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.05,
+1.41,
+"Jeta nuk ka të bëjë me medalje,",
+null
+],
+[
+1.41,
+4.07,
+"certifikata, shtëpi, para, makina,",
+null
+],
+[
+4.07,
+5.51,
+"famë, gjithë ato marrëzi.",
+null
+],
+[
+5.51,
+6.85,
+"Ka të bëjë me plagët.",
+null
+],
+[
+6.85,
+8.73,
+"Plagët tregojnë gatishmërinë tënde",
+null
+],
+[
+8.73,
+10.15,
+"për të shkuar deri në fund.",
+null
+],
+[
+10.15,
+11.89,
+"Tregojnë dështimet e tua.",
+null
+],
+[
+11.89,
+14.53,
+"Tregojnë gatishmërinë të nisësh nga zero.",
+null
+],
+[
+14.53,
+16.23,
+"Tregojnë çfarë je gati të bësh për të shkuar",
+null
+],
+[
+16.23,
+19.01,
+"deri në fund e për të parë për çfarë je i aftë.",
+null
+],
+[
+19.01,
+20.93,
+"Të gjithë jetojnë me shpresë.",
+null
+],
+[
+20.93,
+22.85,
+"Shpresojnë që uji të mos jetë i ftohtë.",
+null
+],
+[
+22.85,
+24.53,
+"Shpresojnë që moti të jetë i mirë.",
+null
+],
+[
+24.53,
+26.23,
+"Unë s'jetoj me atë shpresë.",
+null
+],
+[
+26.23,
+28.29,
+"Do të doja që uji të ishte i ftohtë.",
+null
+],
+[
+28.29,
+29.89,
+"Do të doja të binte shi.",
+null
+],
+[
+29.89,
+31.23,
+"Kur fundi është i panjohur",
+null
+],
+[
+31.23,
+33.59,
+"dhe distanca është e panjohur.",
+null
+],
+[
+33.59,
+35.37,
+"Kështu e kupton se kush je vërtet.",
+null
+],
+[
+35.37,
+36.89,
+"Dua ta di",
+null
+],
+[
+36.89,
+38.73,
+"prej çfarë jam bërë.",
+null
+],
+[
+38.73,
+41.19,
+"Dua ta di çfarë mund të kapërcej.",
+null
+],
+[
+41.19,
+42.17,
+"Dhe e di",
+null
+],
+[
+42.17,
+45.41,
+"që sa më e vështirë pengesa për ta kapërcyer,",
+null
+],
+[
+45.41,
+48.63,
+"aq më shumë forcë do të fitoj prej saj.",
+null
+],
+[
+48.63,
+52.39,
+"Ka të bëjë me marrjen e përgjegjësisë për jetën tënde.",
+null
+],
+[
+52.39,
+54.13,
+"Ka të bëjë me fundin e justifikimeve.",
+null
+],
+[
+54.13,
+55.33,
+"Ka të bëjë me fundin e sprovave",
+null
+],
+[
+55.33,
+57.33,
+"dhe vështirësive që të dalin përpara.",
+null
+],
+[
+57.33,
+59.37,
+"Ka të bëjë me t'i kapërcyer ato sa më herët që duhet.",
+null
+],
+[
+59.37,
+61.25,
+"Ka të bëjë me bërjen e çfarëdo që duhet.",
+null
+],
+[
+61.25,
+63.45,
+"S'mund të krahasohesh me njerëzit emocionalë.",
+null
+],
+[
+63.45,
+64.85,
+"Kjo është rruga e luftëtarit.",
+null
+],
+[
+64.85,
+66.01,
+"Dije kush je.",
+null
+],
+[
+66.01,
+67.59,
+"Kush do të jesh, pa",
+null
+],
+[
+67.59,
+68.69,
+"asnjë hije dyshimi.",
+null
+],
+[
+68.69,
+70.63,
+"Çfarëdo që duhet.",
+null
+],
+[
+80.57,
+82.57,
+"Pyetja është kush ngrihet.",
+null
+],
+[
+85.44,
+87.2,
+"Suksesi nuk matet ditëve",
+null
+],
+[
+87.2,
+89.16,
+"kur shkëlqen dielli.",
+null
+],
+[
+89.16,
+93.12,
+"Suksesi matet ditëve të errëta, me stuhi e re.",
+null
+],
+[
+93.12,
+95.18,
+"Dhe nëse s'mund ta përballosh",
+null
+],
+[
+95.18,
+97.92,
+"dështimin, s'do ta takosh kurrë suksesin.",
+null
+],
+[
+97.92,
+100.66,
+"Ka një gjë me vendet e errëta.",
+null
+],
+[
+100.66,
+101.98,
+"Nëse ke guximin",
+null
+],
+[
+101.98,
+104.12,
+"të qëndrosh aty mjaft gjatë,",
+null
+],
+[
+104.12,
+108.28,
+"sytë do të fillojnë t'i mësohen errësirës.",
+null
+],
+[
+108.28,
+109.64,
+"Trupi dhe mendja",
+null
+],
+[
+109.64,
+112.44,
+"do t'i përshtaten gjithmonë vuajtjes më të madhe,",
+null
+],
+[
+112.44,
+113.88,
+"dhimbjes më të madhe.",
+null
+],
+[
+113.88,
+117.04,
+"Nëse do të shtyhesh më fort, dije këtë:",
+null
+],
+[
+117.04,
+120.02,
+"mendja dorëzohet shumë para trupit.",
+null
+],
+[
+120.02,
+121.34,
+"Ndaj duhet të jesh gati të shkosh",
+null
+],
+[
+121.34,
+124.55,
+"thellë në atë errësirë e të gjesh më shumë nga vetja.",
+null
+]
+],
+"name": "43. Jeta ka të bëjë me plagët"
 }
 ]
