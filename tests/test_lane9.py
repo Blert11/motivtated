@@ -32,7 +32,7 @@ class Lane9Unpack(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
             files = {'video.mp4': b'x', 'caption.txt': b'no tag', 'metadata.json': b'{}'}
-            man = {'caption': 'no tag', 'clip_id': 'EI0001', 'files': {k: {'sha256': hashlib.sha256(v).hexdigest(), 'size': len(v)} for k, v in files.items()}}
+            man = {'caption': 'no tag', 'clip_id': 'EI0101', 'files': {k: {'sha256': hashlib.sha256(v).hexdigest(), 'size': len(v)} for k, v in files.items()}}
             z = d/'b.zip'
             with zipfile.ZipFile(z, 'w') as zz:
                 for k, v in files.items():
@@ -58,8 +58,8 @@ class Lane9Fill(unittest.TestCase):
             lane.records[key] = {'row': row['key'], 'state': 'submitted', 'due_at': due.isoformat(), 'page': row['page']}
         with mock.patch.object(lane, 'fill_one', side_effect=fake_one):
             lane.fill({'imanivated': 'accI', 'motivtated': 'accM'})
-        self.assertEqual(lane.records['imanivated:EI0001:youtube']['state'], 'skipped_missed')
-        self.assertEqual(seen[0], ('imanivated:EI0002:youtube', '2026-12-18T13:00:00+01:00', 'accI'))
+        self.assertEqual(lane.records['imanivated:EI0101:youtube']['state'], 'skipped_missed')
+        self.assertEqual(seen[0], ('imanivated:EI0102:youtube', '2026-12-18T13:00:00+01:00', 'accI'))
         self.assertTrue(all(datetime.fromisoformat(d) <= clock.astimezone(lane9.TZ).replace(tzinfo=lane9.TZ) + lane9.HORIZON for _, d, _ in seen))
         self.assertTrue(any(a == 'accM' for _, _, a in seen))
         # a second run sends nothing twice

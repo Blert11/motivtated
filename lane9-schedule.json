@@ -1,16 +1,16 @@
 {
  "version": 1,
- "enabled": false,
+ "enabled": true,
  "timezone": "Europe/Budapest",
  "authorized_on": "2026-12-17",
- "note": "Blert 2026-12-17: the 2026-12-15 batch re-made with ENGLISH captions as YouTube Shorts via Zernio, 5 a day per channel (Islamic clips on imanivated, motivation clips on motivtated). Clips already posted on a channel were left out. The Albanian versions must never go on YouTube (lane 8 stays off). 2026-12-18: Blert asked for centred captions, other styles and no blurred bars, so this first set is cancelled and re-made.",
+ "note": "Blert 2026-12-17: the 2026-12-15 batch re-made with ENGLISH captions as YouTube Shorts via Zernio, 5 a day per channel (Islamic clips on imanivated, motivation clips on motivtated). Clips already posted on a channel were left out. The Albanian versions must never go on YouTube (lane 8 stays off). 2026-12-18: first set (EI0001-EM0021) cancelled before posting; re-made with centred captions, his three liked caption styles and real 3:4 / 1:1 files (EI0101+, EM0101+). No Tate clips.",
  "rows": [
   {
-   "key": "imanivated:EI0001",
+   "key": "imanivated:EI0101",
    "page": "imanivated",
-   "clip_id": "EI0001",
-   "asset_name": "EI0001.zip",
-   "bundle_sha256": "13a8f5101e7a5a3f144f9af7fa55e9e96818065ac4d5cfa84028c616d4d23f5c",
+   "clip_id": "EI0101",
+   "asset_name": "EI0101.zip",
+   "bundle_sha256": "c50d5277aaf24d89000090b03b2d61f4fab87b3d96821cb4d04abbd41da94b25",
    "due_at": "2026-12-18T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -18,11 +18,11 @@
    "title": "Allah's promise to the mother of Musa | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0002",
+   "key": "imanivated:EI0102",
    "page": "imanivated",
-   "clip_id": "EI0002",
-   "asset_name": "EI0002.zip",
-   "bundle_sha256": "77c8cc71ddb46922e2881941b2963e7e30cb42659e05ec8404a3e78838c899f0",
+   "clip_id": "EI0102",
+   "asset_name": "EI0102.zip",
+   "bundle_sha256": "22d451547f01c46cd8c8b706a9eb28b76060ada7dbee7dc364415d5aa8345de9",
    "due_at": "2026-12-18T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -30,11 +30,11 @@
    "title": "All of this because I love you | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0003",
+   "key": "imanivated:EI0103",
    "page": "imanivated",
-   "clip_id": "EI0003",
-   "asset_name": "EI0003.zip",
-   "bundle_sha256": "c25ba4d74349da3e20e19bcaef02acd815f64e48482bd9a02e7e2f02a0f51b16",
+   "clip_id": "EI0103",
+   "asset_name": "EI0103.zip",
+   "bundle_sha256": "7d2d22f09a62d829d882360749da4ac8289c652483d2f41552f3254c456c684d",
    "due_at": "2026-12-18T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -42,11 +42,11 @@
    "title": "Laziness is a desire"
   },
   {
-   "key": "imanivated:EI0004",
+   "key": "imanivated:EI0104",
    "page": "imanivated",
-   "clip_id": "EI0004",
-   "asset_name": "EI0004.zip",
-   "bundle_sha256": "bb4b2d3a18f5b5e8909c747f72f69814d00fe65ddba37ac190cd4429b86e6d79",
+   "clip_id": "EI0104",
+   "asset_name": "EI0104.zip",
+   "bundle_sha256": "9a403e9e939afdc235006899097541304aa7930c538b27520c3ffa2d0f11c258",
    "due_at": "2026-12-18T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -54,11 +54,11 @@
    "title": "Feeling lost is normal"
   },
   {
-   "key": "imanivated:EI0005",
+   "key": "imanivated:EI0105",
    "page": "imanivated",
-   "clip_id": "EI0005",
-   "asset_name": "EI0005.zip",
-   "bundle_sha256": "3f85583cbbe18a25704ce3929f31b6efde82d2aea354f1501bf998ef1dd9d0e3",
+   "clip_id": "EI0105",
+   "asset_name": "EI0105.zip",
+   "bundle_sha256": "313234feac1e74123f67015d86c330cefd97af0e5ff545ec6f7905e1738d5d6b",
    "due_at": "2026-12-18T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -66,11 +66,11 @@
    "title": "When you've lost trust in everyone | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0006",
+   "key": "imanivated:EI0106",
    "page": "imanivated",
-   "clip_id": "EI0006",
-   "asset_name": "EI0006.zip",
-   "bundle_sha256": "2b30c6d316b74da2532ce0a26c1fa10f66bb46f8a73c3b12c50b6c20aab2ee03",
+   "clip_id": "EI0106",
+   "asset_name": "EI0106.zip",
+   "bundle_sha256": "cdd865bb5ef8fd9e97e934ea4846abd1d97594b888761ffbe6afa1a2ddb848f7",
    "due_at": "2026-12-19T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -78,11 +78,11 @@
    "title": "When the gold coin beats your love for Allah | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0007",
+   "key": "imanivated:EI0107",
    "page": "imanivated",
-   "clip_id": "EI0007",
-   "asset_name": "EI0007.zip",
-   "bundle_sha256": "1c5acc63facc2af083cd2abbe5594559529f2451bfc25bbbf915f928d19a22e1",
+   "clip_id": "EI0107",
+   "asset_name": "EI0107.zip",
+   "bundle_sha256": "da6c226ea7f7547447adf581c750b9b60190152b5187273712fe3ad3c467a5b1",
    "due_at": "2026-12-19T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -90,11 +90,11 @@
    "title": "Doom scrolling kills your fear of Allah"
   },
   {
-   "key": "imanivated:EI0008",
+   "key": "imanivated:EI0108",
    "page": "imanivated",
-   "clip_id": "EI0008",
-   "asset_name": "EI0008.zip",
-   "bundle_sha256": "8d7d5c476e740aeca40926f1cabf4f1e3878afde1515df8b4c054b3f7eaf10e3",
+   "clip_id": "EI0108",
+   "asset_name": "EI0108.zip",
+   "bundle_sha256": "578ea5b99e821122066cd9c34694ee543d82d38c806af68aa9146302acd951ca",
    "due_at": "2026-12-19T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -102,11 +102,11 @@
    "title": "Allah's guidance is open to everyone"
   },
   {
-   "key": "imanivated:EI0009",
+   "key": "imanivated:EI0109",
    "page": "imanivated",
-   "clip_id": "EI0009",
-   "asset_name": "EI0009.zip",
-   "bundle_sha256": "4920a35fc367e3021e01acc6a03e20703600602934c3bdb37d6a05f9dab5d548",
+   "clip_id": "EI0109",
+   "asset_name": "EI0109.zip",
+   "bundle_sha256": "901ad0a5af4b9a1348378a87f0d3861f398a142927bce241e9f5f8aee651734a",
    "due_at": "2026-12-19T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -114,11 +114,11 @@
    "title": "The fuel that drove Musa | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0010",
+   "key": "imanivated:EI0110",
    "page": "imanivated",
-   "clip_id": "EI0010",
-   "asset_name": "EI0010.zip",
-   "bundle_sha256": "c6ea5a2bbc702d676d35f845c0f3c54d7761fb9ba3513e75954d22eecaadd419",
+   "clip_id": "EI0110",
+   "asset_name": "EI0110.zip",
+   "bundle_sha256": "cb43b8851343bcc167adfcce00ccaf21e3468ab20dc4a85760e63926e81e805b",
    "due_at": "2026-12-19T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -126,11 +126,11 @@
    "title": "Every inch of your body is a gift | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0011",
+   "key": "imanivated:EI0111",
    "page": "imanivated",
-   "clip_id": "EI0011",
-   "asset_name": "EI0011.zip",
-   "bundle_sha256": "ebbb79c6c59d7b3d0c846391becffee179a15c1a217029bd834f276ff6b8d258",
+   "clip_id": "EI0111",
+   "asset_name": "EI0111.zip",
+   "bundle_sha256": "86bc267bf827c1d5691113d255e6033b973a826efecb96225f1b1ba6f7b612ad",
    "due_at": "2026-12-20T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -138,11 +138,11 @@
    "title": "What was more important than Fajr?"
   },
   {
-   "key": "imanivated:EI0012",
+   "key": "imanivated:EI0112",
    "page": "imanivated",
-   "clip_id": "EI0012",
-   "asset_name": "EI0012.zip",
-   "bundle_sha256": "c16449c87f83511cb092e1690afac28e4ed76d3c3df0a9b8d003574aea12869a",
+   "clip_id": "EI0112",
+   "asset_name": "EI0112.zip",
+   "bundle_sha256": "718dc09f26173247fb82ff4ba043deee7f429bdd351952fb53440392032a22f2",
    "due_at": "2026-12-20T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -150,11 +150,11 @@
    "title": "He paid for my meal and cried"
   },
   {
-   "key": "imanivated:EI0013",
+   "key": "imanivated:EI0113",
    "page": "imanivated",
-   "clip_id": "EI0013",
-   "asset_name": "EI0013.zip",
-   "bundle_sha256": "49b6757ebc101d7f756f1048932f5defac3d70a7924d6f9fe480f7eebe73a081",
+   "clip_id": "EI0113",
+   "asset_name": "EI0113.zip",
+   "bundle_sha256": "bc8970d41aba79f3929170f45d6f95d69cbee4ca24617a21cb1d6b81c5eba788",
    "due_at": "2026-12-20T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -162,11 +162,11 @@
    "title": "Allah sends snakes into our lives | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0014",
+   "key": "imanivated:EI0114",
    "page": "imanivated",
-   "clip_id": "EI0014",
-   "asset_name": "EI0014.zip",
-   "bundle_sha256": "e5cafbd21a9228bb7209409f172b79c1b02ce8a4c06bc36feb2e2da3e204d9d8",
+   "clip_id": "EI0114",
+   "asset_name": "EI0114.zip",
+   "bundle_sha256": "1dde50aa544ff69e6eedea440ab43aeba5e7ad95efb729cd0163f64d7ca212be",
    "due_at": "2026-12-20T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -174,11 +174,11 @@
    "title": "We never have time to ourselves anymore | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0015",
+   "key": "imanivated:EI0115",
    "page": "imanivated",
-   "clip_id": "EI0015",
-   "asset_name": "EI0015.zip",
-   "bundle_sha256": "33375edd0c54fd83a3b839e6e31675179d10305cb07044829a787a3eb9283415",
+   "clip_id": "EI0115",
+   "asset_name": "EI0115.zip",
+   "bundle_sha256": "1b65ee527ea52eff076e6da270d0df53319c208f49fa834a0e616495ae5c9782",
    "due_at": "2026-12-20T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -186,11 +186,11 @@
    "title": "Tame your desires like a wild horse"
   },
   {
-   "key": "imanivated:EI0016",
+   "key": "imanivated:EI0116",
    "page": "imanivated",
-   "clip_id": "EI0016",
-   "asset_name": "EI0016.zip",
-   "bundle_sha256": "1d0ea5eacc1bdc13f92449c3e3f31f8a0ee5830e73c3ef3d72157bde9f8b0127",
+   "clip_id": "EI0116",
+   "asset_name": "EI0116.zip",
+   "bundle_sha256": "d306935b42c163b288c73eb635db4badbbd7e91962ee88baebf572eb0fc4e7c8",
    "due_at": "2026-12-21T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -198,11 +198,11 @@
    "title": "The Quran reads you"
   },
   {
-   "key": "imanivated:EI0017",
+   "key": "imanivated:EI0117",
    "page": "imanivated",
-   "clip_id": "EI0017",
-   "asset_name": "EI0017.zip",
-   "bundle_sha256": "bfe0e2d5fa9df3b55a37441c7882dd5ac898821bab0ac9eeb75266138ca45c5b",
+   "clip_id": "EI0117",
+   "asset_name": "EI0117.zip",
+   "bundle_sha256": "5c4b3e17ed488a1647070efbcd77ca3e4d232d133127c7a3cafeafea2c7ca7ef",
    "due_at": "2026-12-21T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -210,11 +210,11 @@
    "title": "Why we run from our tests | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0018",
+   "key": "imanivated:EI0118",
    "page": "imanivated",
-   "clip_id": "EI0018",
-   "asset_name": "EI0018.zip",
-   "bundle_sha256": "776144596c5088c76e2a2a3ce8d3df87e9af2c5853d79545dc9aba33e541cf61",
+   "clip_id": "EI0118",
+   "asset_name": "EI0118.zip",
+   "bundle_sha256": "c09814d435c0ddedbc55465d0cbab83d97a0331f2555c8aa47d82ac0fd13fd8a",
    "due_at": "2026-12-21T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -222,11 +222,11 @@
    "title": "A letter from Allah to you | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0019",
+   "key": "imanivated:EI0119",
    "page": "imanivated",
-   "clip_id": "EI0019",
-   "asset_name": "EI0019.zip",
-   "bundle_sha256": "2b9b8ae79ce79e7109f70fe805cf55c30043cea97294641209c8bbd31e1da08c",
+   "clip_id": "EI0119",
+   "asset_name": "EI0119.zip",
+   "bundle_sha256": "3a0ac82b66c6064340bf81c8ae478fb422922cea84e6660c1b4f0666e86dda93",
    "due_at": "2026-12-21T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -234,11 +234,11 @@
    "title": "Your iman is a garden"
   },
   {
-   "key": "imanivated:EI0020",
+   "key": "imanivated:EI0120",
    "page": "imanivated",
-   "clip_id": "EI0020",
-   "asset_name": "EI0020.zip",
-   "bundle_sha256": "75773692078d290a705ad75de3b15d3ffd02419bd568ba9f7298efd26e73db60",
+   "clip_id": "EI0120",
+   "asset_name": "EI0120.zip",
+   "bundle_sha256": "5b18d121e23fc9ff1a6d2b2a459827005b5b62b346c10fc13a36b72d9511a853",
    "due_at": "2026-12-21T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -246,11 +246,11 @@
    "title": "Alhamdulillah for everything"
   },
   {
-   "key": "imanivated:EI0021",
+   "key": "imanivated:EI0121",
    "page": "imanivated",
-   "clip_id": "EI0021",
-   "asset_name": "EI0021.zip",
-   "bundle_sha256": "36a075e7ec85cc7339c2ac96f7a021b26340a5cb33b524c96407fffdd98808a7",
+   "clip_id": "EI0121",
+   "asset_name": "EI0121.zip",
+   "bundle_sha256": "11ccb83e1bed539d218cfdd02ed4864bee0e8d6a650379b04607367d94beab89",
    "due_at": "2026-12-22T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -258,11 +258,11 @@
    "title": "The secret to victory | Hisham Abu Yusuf"
   },
   {
-   "key": "imanivated:EI0022",
+   "key": "imanivated:EI0122",
    "page": "imanivated",
-   "clip_id": "EI0022",
-   "asset_name": "EI0022.zip",
-   "bundle_sha256": "fcbe42bba17b3630680b878a97e72813a65a4e97b04ddf30f4e302a3c5bc1606",
+   "clip_id": "EI0122",
+   "asset_name": "EI0122.zip",
+   "bundle_sha256": "b5c393053ef7841a007e6a12cf140a0eab84bf2deef0a7c060bea1abcd55da10",
    "due_at": "2026-12-22T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -270,11 +270,11 @@
    "title": "The five prayers fix your schedule"
   },
   {
-   "key": "imanivated:EI0023",
+   "key": "imanivated:EI0123",
    "page": "imanivated",
-   "clip_id": "EI0023",
-   "asset_name": "EI0023.zip",
-   "bundle_sha256": "87c380ec001f873295f0f834f93e410a516711ccfd8c362d5a83a633a791253f",
+   "clip_id": "EI0123",
+   "asset_name": "EI0123.zip",
+   "bundle_sha256": "b1b1722102c1aa9600e5a170bce899dd9184bb0003bf1fe9563bf5b1fefc8239",
    "due_at": "2026-12-22T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -282,11 +282,11 @@
    "title": "Lost? Go back to your beliefs"
   },
   {
-   "key": "imanivated:EI0024",
+   "key": "imanivated:EI0124",
    "page": "imanivated",
-   "clip_id": "EI0024",
-   "asset_name": "EI0024.zip",
-   "bundle_sha256": "6000c0280cd4bcdde8438ae9681db9c55468485413f87ee6aa033ce23d2c2856",
+   "clip_id": "EI0124",
+   "asset_name": "EI0124.zip",
+   "bundle_sha256": "966f154e021c260441993b565a9c81b68d98381523262c03c36f4eda9d047730",
    "due_at": "2026-12-22T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -294,11 +294,11 @@
    "title": "The key to the heavens"
   },
   {
-   "key": "motivtated:EM0001",
+   "key": "motivtated:EM0101",
    "page": "motivtated",
-   "clip_id": "EM0001",
-   "asset_name": "EM0001.zip",
-   "bundle_sha256": "a074b88b39cd9b945fe1bab9c9fbed277a99ec3425dd2fc97116b5cc098c912c",
+   "clip_id": "EM0101",
+   "asset_name": "EM0101.zip",
+   "bundle_sha256": "64d3369b61b30c6afa6a17c2c7b6d1bcb9529be0fbf287d9c24062d158fa76d5",
    "due_at": "2026-12-18T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -306,11 +306,11 @@
    "title": "It's about how hard you can get hit"
   },
   {
-   "key": "motivtated:EM0002",
+   "key": "motivtated:EM0102",
    "page": "motivtated",
-   "clip_id": "EM0002",
-   "asset_name": "EM0002.zip",
-   "bundle_sha256": "af22f4f05fd77bd95eac6c3da8ef8b56aa6809c583180a0c95de3250592bb191",
+   "clip_id": "EM0102",
+   "asset_name": "EM0102.zip",
+   "bundle_sha256": "db1ac307f6350907accd440e232f026944f0e30ea6c23f51d315c4d0667ac502",
    "due_at": "2026-12-18T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -318,11 +318,11 @@
    "title": "Discipline is the best addiction | Khabib Nurmagomedov"
   },
   {
-   "key": "motivtated:EM0003",
+   "key": "motivtated:EM0103",
    "page": "motivtated",
-   "clip_id": "EM0003",
-   "asset_name": "EM0003.zip",
-   "bundle_sha256": "073b65cf4ccfba4b0c205abaeac3d76c6fc6c749066d460ff4444abb3aae31fd",
+   "clip_id": "EM0103",
+   "asset_name": "EM0103.zip",
+   "bundle_sha256": "ff7fca775d42879a42b30cf4cb29f7e275c42a08621e617d879479a4121e0e33",
    "due_at": "2026-12-18T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -330,11 +330,11 @@
    "title": "It's never too late to figure it out"
   },
   {
-   "key": "motivtated:EM0004",
+   "key": "motivtated:EM0104",
    "page": "motivtated",
-   "clip_id": "EM0004",
-   "asset_name": "EM0004.zip",
-   "bundle_sha256": "6991f4077e88379402bc5a37c1a59280889d5fb16d1bd71cfe8b578cf6c9c475",
+   "clip_id": "EM0104",
+   "asset_name": "EM0104.zip",
+   "bundle_sha256": "87727b31e15f7cba63a4eeac31dfdac258817fefa9f10c11a87f5e84ba03c127",
    "due_at": "2026-12-18T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -342,11 +342,11 @@
    "title": "Don't wish it was easier, wish you were better"
   },
   {
-   "key": "motivtated:EM0005",
+   "key": "motivtated:EM0105",
    "page": "motivtated",
-   "clip_id": "EM0005",
-   "asset_name": "EM0005.zip",
-   "bundle_sha256": "77df020528ba4b19e5358969ade40a680811061de37f60ac4c76d0e5cc679c36",
+   "clip_id": "EM0105",
+   "asset_name": "EM0105.zip",
+   "bundle_sha256": "a56e82db542ebbf23e374e83059793be909d842b21683b41f09236d8c5709183",
    "due_at": "2026-12-18T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -354,11 +354,11 @@
    "title": "It was once a dream"
   },
   {
-   "key": "motivtated:EM0006",
+   "key": "motivtated:EM0106",
    "page": "motivtated",
-   "clip_id": "EM0006",
-   "asset_name": "EM0006.zip",
-   "bundle_sha256": "3809a64cbcbdbdd6c5251e0fff0dfb16857279787659107560279afb29c3bf11",
+   "clip_id": "EM0106",
+   "asset_name": "EM0106.zip",
+   "bundle_sha256": "ea69ce95205b3401d7d70390e507f6689b22a22f5bf8a90d1dc06ac6e9e2d5ce",
    "due_at": "2026-12-19T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -366,11 +366,11 @@
    "title": "How addiction starts | Joe Dispenza"
   },
   {
-   "key": "motivtated:EM0007",
+   "key": "motivtated:EM0107",
    "page": "motivtated",
-   "clip_id": "EM0007",
-   "asset_name": "EM0007.zip",
-   "bundle_sha256": "692ebf2b333731be28453170b5c79038dc36d59e36043442f1473de22edcf9db",
+   "clip_id": "EM0107",
+   "asset_name": "EM0107.zip",
+   "bundle_sha256": "5d7f5b154ccfa48f3252f02c00b57c6a727bca7e5256e1a8b7f8d1cae542b324",
    "due_at": "2026-12-19T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -378,11 +378,11 @@
    "title": "You don't want it bad enough"
   },
   {
-   "key": "motivtated:EM0008",
+   "key": "motivtated:EM0108",
    "page": "motivtated",
-   "clip_id": "EM0008",
-   "asset_name": "EM0008.zip",
-   "bundle_sha256": "997dc0f5c44fb0eb303a9fc7e6d4185e393e247762822cfd4f0d903b45366424",
+   "clip_id": "EM0108",
+   "asset_name": "EM0108.zip",
+   "bundle_sha256": "dc7eab51cb301cb77cfef7f71e954474b7717a7f0811739b84491c0383eef2a2",
    "due_at": "2026-12-19T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -390,11 +390,11 @@
    "title": "My father wouldn't let me quit | Khabib Nurmagomedov"
   },
   {
-   "key": "motivtated:EM0009",
+   "key": "motivtated:EM0109",
    "page": "motivtated",
-   "clip_id": "EM0009",
-   "asset_name": "EM0009.zip",
-   "bundle_sha256": "9b559fb49a730ba4372748a71a65ff0d52f27081836d09072422c948ba27f277",
+   "clip_id": "EM0109",
+   "asset_name": "EM0109.zip",
+   "bundle_sha256": "5c8cb3aa96256339b0308649f0aa775787be176fabb3705fbe193ff43a000252",
    "due_at": "2026-12-19T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -402,11 +402,11 @@
    "title": "Disconnect from the end goal"
   },
   {
-   "key": "motivtated:EM0010",
+   "key": "motivtated:EM0110",
    "page": "motivtated",
-   "clip_id": "EM0010",
-   "asset_name": "EM0010.zip",
-   "bundle_sha256": "b1cfc71f7b9f6a14a43918b718391045d5b5497ade5dac055c850b46d1345342",
+   "clip_id": "EM0110",
+   "asset_name": "EM0110.zip",
+   "bundle_sha256": "f72dc12aacbd017765d5011fd9539695a9450481d327907c44854b85aacb01a0",
    "due_at": "2026-12-19T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -414,11 +414,11 @@
    "title": "Hard work beats lazy talent"
   },
   {
-   "key": "motivtated:EM0011",
+   "key": "motivtated:EM0111",
    "page": "motivtated",
-   "clip_id": "EM0011",
-   "asset_name": "EM0011.zip",
-   "bundle_sha256": "775eb5adc0f66a5eaa76563a5be7a0d6407efee50af087d2b1e4b3819d2eae7a",
+   "clip_id": "EM0111",
+   "asset_name": "EM0111.zip",
+   "bundle_sha256": "c9e64c50e49cc34aad62d19de2597400a6060705fe019dda5487c964bf1bcc21",
    "due_at": "2026-12-20T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -426,11 +426,11 @@
    "title": "Take ownership of your thoughts"
   },
   {
-   "key": "motivtated:EM0012",
+   "key": "motivtated:EM0112",
    "page": "motivtated",
-   "clip_id": "EM0012",
-   "asset_name": "EM0012.zip",
-   "bundle_sha256": "ab61607cce58f1a8779b4a8315306361488abb64dcf4f759a8ae9c85bb429bbe",
+   "clip_id": "EM0112",
+   "asset_name": "EM0112.zip",
+   "bundle_sha256": "4f9cdfff0f80c1bdd5308654388ec258735e94164bb2cc0ff49a7b61847de713",
    "due_at": "2026-12-20T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -438,11 +438,11 @@
    "title": "What gaming does to your brain | Joe Dispenza"
   },
   {
-   "key": "motivtated:EM0013",
+   "key": "motivtated:EM0113",
    "page": "motivtated",
-   "clip_id": "EM0013",
-   "asset_name": "EM0013.zip",
-   "bundle_sha256": "e40dcca004a6ac741b4287a7c80cbe5179a7127dc362e763866c17ef593bfa4c",
+   "clip_id": "EM0113",
+   "asset_name": "EM0113.zip",
+   "bundle_sha256": "9a9ea064395edf7bb1751ec7d480c46becce5c5ca5533ea33b27d23c28b7e265",
    "due_at": "2026-12-20T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -450,11 +450,11 @@
    "title": "Skill is built in hours"
   },
   {
-   "key": "motivtated:EM0014",
+   "key": "motivtated:EM0114",
    "page": "motivtated",
-   "clip_id": "EM0014",
-   "asset_name": "EM0014.zip",
-   "bundle_sha256": "dc8a50c6fa81557affff6e79407177b88b1dd23907ae68c2b5d10dc8751eda9d",
+   "clip_id": "EM0114",
+   "asset_name": "EM0114.zip",
+   "bundle_sha256": "21d3129c34df15af7cf6a836674e390dc16adf5f4205f2f45abf7d35492422f3",
    "due_at": "2026-12-20T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -462,11 +462,11 @@
    "title": "Success is perseverance, not potential"
   },
   {
-   "key": "motivtated:EM0015",
+   "key": "motivtated:EM0115",
    "page": "motivtated",
-   "clip_id": "EM0015",
-   "asset_name": "EM0015.zip",
-   "bundle_sha256": "4dd76b4f22e04fe9be8fdae494bc1daa20bcedc9444e283545ca362b427b3b2e",
+   "clip_id": "EM0115",
+   "asset_name": "EM0115.zip",
+   "bundle_sha256": "a397d14095c1350638b5b48d05bd8eac7a4598e3e6d860efda282190babd6be4",
    "due_at": "2026-12-20T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -474,11 +474,11 @@
    "title": "Fight back like Buster Douglas"
   },
   {
-   "key": "motivtated:EM0016",
+   "key": "motivtated:EM0116",
    "page": "motivtated",
-   "clip_id": "EM0016",
-   "asset_name": "EM0016.zip",
-   "bundle_sha256": "cbbdd576354abdfd4f8b7b8860297582680bf8b7976221922f5efc4b34f45129",
+   "clip_id": "EM0116",
+   "asset_name": "EM0116.zip",
+   "bundle_sha256": "9452e424bc2a34fc1714af7809f7b7ae5669b343e1f54c7234aa6202ff3cc2b0",
    "due_at": "2026-12-21T11:00:00+01:00",
    "platforms": [
     "youtube"
@@ -486,11 +486,11 @@
    "title": "Learning should be its own reward | Joe Dispenza"
   },
   {
-   "key": "motivtated:EM0017",
+   "key": "motivtated:EM0117",
    "page": "motivtated",
-   "clip_id": "EM0017",
-   "asset_name": "EM0017.zip",
-   "bundle_sha256": "8b0471917f2c6a658b45af9a5dca8d5c2548e886cd92dd59fb3f370c240a8734",
+   "clip_id": "EM0117",
+   "asset_name": "EM0117.zip",
+   "bundle_sha256": "bdad0cce6001867882ce12242592278f377fefb9b1d9391004ea1c3ccfd028fc",
    "due_at": "2026-12-21T13:00:00+01:00",
    "platforms": [
     "youtube"
@@ -498,11 +498,11 @@
    "title": "I dare you to keep dreaming"
   },
   {
-   "key": "motivtated:EM0018",
+   "key": "motivtated:EM0118",
    "page": "motivtated",
-   "clip_id": "EM0018",
-   "asset_name": "EM0018.zip",
-   "bundle_sha256": "aff784e1563e28a19160ca2ce979b2fb69b9f1d3314fa10f047147ba369068ef",
+   "clip_id": "EM0118",
+   "asset_name": "EM0118.zip",
+   "bundle_sha256": "26d5cddc8f115b9fb43281a5c180565b9ab8138fafc42440424c069f545ae706",
    "due_at": "2026-12-21T15:00:00+01:00",
    "platforms": [
     "youtube"
@@ -510,11 +510,11 @@
    "title": "Why don't you start tomorrow? | Joe Dispenza"
   },
   {
-   "key": "motivtated:EM0019",
+   "key": "motivtated:EM0119",
    "page": "motivtated",
-   "clip_id": "EM0019",
-   "asset_name": "EM0019.zip",
-   "bundle_sha256": "523e2a637d8bf8235e21dc7ce26c43204eb283f90ab35de17f6c0871b83c1003",
+   "clip_id": "EM0119",
+   "asset_name": "EM0119.zip",
+   "bundle_sha256": "fd990c06018af663eb85d81395b239d0012b835289a1a49651fd1ff9f400f8e7",
    "due_at": "2026-12-21T19:00:00+01:00",
    "platforms": [
     "youtube"
@@ -522,11 +522,11 @@
    "title": "My glory happens in the dark"
   },
   {
-   "key": "motivtated:EM0020",
+   "key": "motivtated:EM0120",
    "page": "motivtated",
-   "clip_id": "EM0020",
-   "asset_name": "EM0020.zip",
-   "bundle_sha256": "a1e56b74138012917e0fd15c97231740d37e8f1165ca47fca551e0f3e692ed65",
+   "clip_id": "EM0120",
+   "asset_name": "EM0120.zip",
+   "bundle_sha256": "b75595dd82d4d4e6c00c89497562d8fe2b6d35cd386ffe2db0b4692ece42c27c",
    "due_at": "2026-12-21T21:00:00+01:00",
    "platforms": [
     "youtube"
@@ -534,17 +534,16 @@
    "title": "What commitment really means"
   },
   {
-   "key": "motivtated:EM0021",
+   "key": "motivtated:EM0121",
    "page": "motivtated",
-   "clip_id": "EM0021",
-   "asset_name": "EM0021.zip",
-   "bundle_sha256": "37d06fcf8bae06734e44e70d02496d6f19f6c56b411ff7dad0df5840585aef77",
+   "clip_id": "EM0121",
+   "asset_name": "EM0121.zip",
+   "bundle_sha256": "4ce4fc7132eadf1faf4384d17ad89f7844633354300079a4c16f78900759e032",
    "due_at": "2026-12-22T11:00:00+01:00",
    "platforms": [
     "youtube"
    ],
    "title": "The grind is the process"
   }
- ],
- "cancel_all": true
+ ]
 }
