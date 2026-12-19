@@ -14,7 +14,7 @@ class Lane9Plan(unittest.TestCase):
     def test_committed_plan_validates(self):
         plan = json.loads(Path('lane9-schedule.json').read_text(encoding='utf-8'))
         rows = lane9.validate_plan(plan)
-        self.assertEqual(len(rows), 45)
+        self.assertEqual(len(rows), 68)
         self.assertTrue(all(r['platforms'] == ['youtube'] for r in rows))
 
     def test_rejects_wrong_slot_and_forbidden_title(self):

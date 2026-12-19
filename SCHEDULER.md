@@ -179,3 +179,8 @@ channel at 11:00, 13:00, 15:00, 19:00, 21:00 Europe/Budapest from 2026-12-18. Cl
 left out (Musa rain story, "It's the tenth round"; checked by transcript against the posted shorts), and so were the
 Albanian-language lecture clips. Plan: lane9-schedule.json, ledger: lane9-state.json, bundles: english-yt release.
 The Albanian versions must never go on YouTube; lane 8 stays disabled.
+- 2026-12-19 (asked by Blert): 23 more English Shorts from the same downloaded sources (EI0125-EI0133 on imanivated,
+  EM0122-EM0135 on motivtated), same five slots, continuing after the existing rows (Dec 22 to Dec 24). Clips whose
+  moment is already scheduled or posted on the channel were left out (checked by transcript and by audio against the
+  lane 9 videos and the lane 5 titles), as were the 4:3 compilations (not a Shorts shape). Bundles came in through
+  branch `claude-bundles-english`.
