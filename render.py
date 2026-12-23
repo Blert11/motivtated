@@ -390,18 +390,29 @@ def reader(path, t, d, grade, w=1280, h=720, interp=False):
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 
 MINTERP_FAST = "minterpolate=fps=60:mi_mode=mci:mc_mode=obmc:me_mode=bidir"
+# 2026-12-24 (Blert): more saturation + contrast on every clip. Grades that already push saturation get less,
+# and teal/emerald/vivid/rich get a red-skin guard (he flagged skin going too red on teal and emerald).
+POP_CURVE = "curves=all='0/0 0.22/0.185 0.78/0.83 1/1'"
+POP_SAT = {'warm': 1.30, 'lift': 1.30, 'golden': 1.30, 'moody': 1.30, 'teal': 1.12, 'emerald': 1.12, 'vivid': 1.14, 'rich': 1.06}
+POP_FIX = {'teal': "colorbalance=rh=-0.06:gh=0.01:bh=0.03", 'emerald': "colorbalance=rh=-0.04:rm=-0.02"}
+POP_SKIN = "huesaturation=saturation=-0.18:colors=r:strength=2"
+def pop_chain(grade):
+    p = f"eq=contrast=1.12:saturation={POP_SAT.get(grade, 1.2)},{POP_CURVE}"
+    if grade in POP_FIX: p += ',' + POP_FIX[grade]
+    if grade in ('teal', 'emerald', 'vivid', 'rich'): p += ',' + POP_SKIN
+    return p
 VIG_RE = re.compile(r",?vignette=PI/([0-9.]+)")
 
 def grade_cube(grade):
     """eq/colorbalance/curves of a grade (+ the caption darkening) baked into one 3D LUT; vignette is applied on the output frame."""
     dk = "eq=brightness=0.05:gamma=1.12" if grade == 'lift' else DARKEN.rstrip(',')
     g = GRADES['warm'] if grade == 'lift' else GRADES[grade]
-    chain = VIG_RE.sub('', g + ',' + dk).strip(',')
-    path = f"{OUT}/_lut_{grade}.cube"
+    chain = VIG_RE.sub('', g + ',' + dk).strip(',') + ',' + pop_chain(grade)
+    path = f"{OUT}/_lut_{grade}_pop.cube"
     if not os.path.exists(path):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'haldclutsrc=8', '-vf', chain, '-frames:v', '1',
-                        '-pix_fmt', 'rgb24', f"{OUT}/_lut_{grade}.png"], check=True)
-        im = cv2.imread(f"{OUT}/_lut_{grade}.png")[:, :, ::-1].reshape(-1, 3) / 255.0
+                        '-pix_fmt', 'rgb24', f"{OUT}/_lut_{grade}_pop.png"], check=True)
+        im = cv2.imread(f"{OUT}/_lut_{grade}_pop.png")[:, :, ::-1].reshape(-1, 3) / 255.0
         with open(path, 'w') as f:
             f.write("LUT_3D_SIZE 64\n"); f.write('\n'.join(f"{r:.5f} {g_:.5f} {b:.5f}" for r, g_, b in im)); f.write('\n')
     angs = [float(a) for a in VIG_RE.findall(g)] + ([] if grade == 'lift' else [4.2])
