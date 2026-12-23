@@ -1,0 +1,55 @@
+name: V4 re-outro
+# 2026-12-23: swap the old follow outro (finger tap, 3 s) on already rendered v4 clips for the simple 2 s one.
+'on':
+  push:
+    branches: [v4-work]
+    paths: ['reoutro4.txt']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            clips_v4.json
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/releases/tags/v4-final -q '.assets[]|select(.label!="o2")|.name' > old.txt
+          echo "ids=$(python3 -c "import json;o=set(open('old.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_v4.json')) if c['id']+'.mp4' in o]))")" >> "$GITHUB_OUTPUT"
+  fix:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /outro.py
+            /clips_v4.json
+            /fonts/
+            /logos/
+      - run: |
+          for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep 20; done
+          pip install -q "opencv-python-headless<5" numpy pillow
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=${{ matrix.id }}
+          gh release download v4-final -R ${{ github.repository }} -p "$ID.mp4" -D old
+          read PAGE LOGO DUR < <(python3 -c "import json;c=next(x for x in json.load(open('clips_v4.json')) if x['id']=='$ID');print(c['page'],c['logo'],c['dur'])")
+          mkdir -p fin && python outro.py old/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO --trim $DUR
+          gh release upload v4-final "fin/$ID.mp4#o2" --clobber

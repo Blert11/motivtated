@@ -61,4 +61,4 @@ jobs:
           ID=${{ matrix.id }}
           read PAGE LOGO < <(python3 -c "import json;c=next(x for x in json.load(open('clips_v4.json')) if x['id']=='$ID');print(c['page'],c['logo'])")
           mkdir -p fin && python outro.py out/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO
-          gh release upload v4-final fin/$ID.mp4 --clobber
+          gh release upload v4-final "fin/$ID.mp4#o2" --clobber
