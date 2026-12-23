@@ -357,6 +357,38 @@ def reader(path, t, d, grade, w=1280, h=720, interp=False):
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 
+MINTERP_FAST = "minterpolate=fps=60:mi_mode=mci:mc_mode=obmc:me_mode=bidir"
+VIG_RE = re.compile(r",?vignette=PI/([0-9.]+)")
+
+def grade_cube(grade):
+    """eq/colorbalance/curves of a grade (+ the caption darkening) baked into one 3D LUT; vignette is applied on the output frame."""
+    dk = "eq=brightness=0.05:gamma=1.12" if grade == 'lift' else DARKEN.rstrip(',')
+    g = GRADES['warm'] if grade == 'lift' else GRADES[grade]
+    chain = VIG_RE.sub('', g + ',' + dk).strip(',')
+    path = f"{OUT}/_lut_{grade}.cube"
+    if not os.path.exists(path):
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'haldclutsrc=8', '-vf', chain, '-frames:v', '1',
+                        '-pix_fmt', 'rgb24', f"{OUT}/_lut_{grade}.png"], check=True)
+        im = cv2.imread(f"{OUT}/_lut_{grade}.png")[:, :, ::-1].reshape(-1, 3) / 255.0
+        with open(path, 'w') as f:
+            f.write("LUT_3D_SIZE 64\n"); f.write('\n'.join(f"{r:.5f} {g_:.5f} {b:.5f}" for r, g_, b in im)); f.write('\n')
+    angs = [float(a) for a in VIG_RE.findall(g)] + ([] if grade == 'lift' else [4.2])
+    return path, (math.pi / min(angs) if angs else None)
+
+def vignette_mask(fw, fh, ang):
+    yy, xx = np.mgrid[0:fh, 0:fw].astype(np.float32)
+    d = np.sqrt((xx - fw / 2) ** 2 + (yy - fh / 2) ** 2) / math.sqrt((fw / 2) ** 2 + (fh / 2) ** 2)
+    v = np.cos(np.clip(d * ang, 0, math.pi / 2)) ** 4
+    return cv2.merge([np.clip(v * 255, 0, 255).astype(np.uint8)] * 3)
+
+def fast_reader(path, t, d, grade, w, h, box):
+    cube, _ = grade_cube(grade)
+    bx, by, bw, bh = box
+    vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},crop={bw}:{bh}:{bx}:{by},"
+          f"hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.9:5:5:0.0,lut3d=file={cube},{MINTERP_FAST},fps={FPS}")
+    return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
+                             '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
+
 def prerender(path, t, d, grade, w, h, parts):
     """Motion interpolation is single-threaded, so long 1080p sources are split into time chunks that are
     interpolated side by side (each chunk reads 0.6 s of extra context on both sides and is trimmed back to
@@ -382,9 +414,12 @@ def prerender(path, t, d, grade, w, h, parts):
     return f"{tmp}/list.txt"
 
 class Stream:
-    def __init__(self, path, t, d, grade, w=1280, h=720, interp=False, parts=1):
+    def __init__(self, path, t, d, grade, w=1280, h=720, interp=False, parts=1, box=None):
         self.w, self.h = w, h; self.last = None
-        if interp and parts > 1:
+        if box is not None:
+            self.w, self.h = box[2], box[3]
+            self.p = fast_reader(path, t, d, grade, w, h, box)
+        elif interp and parts > 1:
             lst = prerender(path, t, d, grade, w, h, parts)
             self.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
         else:
@@ -411,7 +446,7 @@ def cover(img, cx, cy, z, fw, fh):
 # filled, and the track is smoothed with a short centred window per shot (no lag, no jitter). The crop
 # then follows the face exactly, so the head stays pinned in the same place on screen.
 STATIC_LOCK = False
-PARTS = int(os.environ.get('PARTS', str(max(1, (os.cpu_count() or 2) - 1))))
+PARTS = int(os.environ.get('PARTS', '1'))
 TRACK_HZ = 15
 LOCKZ = 1.16          # extra zoom so the crop has room to follow the head without hitting the frame edge
 
@@ -516,6 +551,11 @@ def render(c):
     global IGC
     IGC = c.get('igc', 0)
     cid = c['id']; os.makedirs(OUT, exist_ok=True)
+    if c.get('ss') is not None:     # a part of a longer cut: cut it frame-accurately from the parent first
+        part = f"_part_{cid}.mp4"
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f"{c['ss']:.3f}", '-t', f"{c['dur'] + 0.5:.3f}", '-i', f"in/{c['src']}",
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', f"in/{part}"], check=True)
+        c = dict(c); c['src'] = part
     dur = c['dur']; N = int(round(dur * FPS))
     xexpr = "(W-w)/2"
     HANDLE_EVENTS.clear()
@@ -561,15 +601,21 @@ def render(c):
                             '-i', f'{OUT}/{cid}.wav'] + (['-i', f"logos/{c['logo']}"] if c.get('logo') else []) + ['-filter_complex', fc, '-map', '[v]', '-map', '1:a',
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '14M', '-bufsize', '28M', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
                             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{dur:.3f}', outp], stdin=subprocess.PIPE)
-    main = None; tx = ty = None
+    main = None; tx = ty = None; BOX = (0, 0, 0, 0); VIG = None
     if c['src'].endswith('.mp4'):     # speaker footage (Islamic clips, non-Tate motivation clips); otherwise b-roll only     # Islamic clips without speaker video run on calm b-roll
         SW, SH = c.get('srcwh', [1280, 720])
-        import threading
-        trk = {}
-        th = threading.Thread(target=lambda: trk.update(r=head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, SW, SH]), SW / 640)))
-        th.start()      # the face track runs while the chunks are interpolated
-        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], SW, SH, interp=True, parts=PARTS)
-        th.join(); tx, ty = trk['r']
+        tx, ty = head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, SW, SH]), SW / 640)
+        # only the part of the picture the head-locked window can ever show goes through the (slow) filters
+        bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, SW, SH])
+        ch1 = min(by1 - by0, (bx1 - bx0) / (fw / fh)) / c.get('lockz', 1.0 if land else LOCKZ); cw1 = ch1 * fw / fh
+        cxs = np.clip(tx, bx0 + cw1 / 2, bx1 - cw1 / 2); cys = np.clip(ty + ch1 * 0.17, by0 + ch1 / 2, by1 - ch1 / 2)
+        X0 = max(0, int(cxs.min() - cw1 / 2) - 12) // 2 * 2; X1 = min(SW, int(math.ceil(cxs.max() + cw1 / 2)) + 12)
+        Y0 = max(0, int(cys.min() - ch1 / 2) - 12) // 2 * 2; Y1 = min(SH, int(math.ceil(cys.max() + ch1 / 2)) + 12)
+        BOX = (X0, Y0, (X1 - X0) // 2 * 2, (Y1 - Y0) // 2 * 2)
+        print('box', BOX, 'of', SW, SH, flush=True)
+        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], SW, SH, interp=True, box=BOX)
+        _, vang = grade_cube(c['grade'])
+        VIG = vignette_mask(fw, fh, vang) if vang else None
     cur_br = None; cur_key = None
     cuts = sorted({round(b[0], 3) for b in brs} | {round(b[0] + b[1], 3) for b in brs})
     bg_cache = None
@@ -601,8 +647,9 @@ def render(c):
             cw = ch * fw / fh
             cx = float(np.clip(fx, bx0 + cw / 2, bx1 - cw / 2)); cy = float(np.clip(fy + ch * 0.17, by0 + ch / 2, by1 - ch / 2))
             s = fw / cw
-            M = np.array([[s, 0, -(cx - cw / 2) * s], [0, s, -(cy - ch / 2) * s]], np.float32)
+            M = np.array([[s, 0, -(cx - cw / 2 - BOX[0]) * s], [0, s, -(cy - ch / 2 - BOX[1]) * s]], np.float32)
             content = cv2.warpAffine(img, M, (fw, fh), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+            if VIG is not None: content = cv2.multiply(content, VIG, scale=1 / 255)
         # whip blur around cuts
         for ct in (cuts if c.get('whip') else []):
             d = T - ct

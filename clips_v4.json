@@ -1,6 +1,6 @@
 [
 {
-"id": "MAN1",
+"id": "MAN1_1",
 "page": "islam",
 "srcname": "MAN",
 "src": "src4/MAN1.mp4",
@@ -8,13 +8,9 @@
 1920,
 1080
 ],
-"dur": 128.1,
-"pieces": [
-[
-0.3,
-128.4
-]
-],
+"dur": 60.35,
+"base": "MAN1",
+"ss": 0.0,
 "style": "srf_rise",
 "frame": "full",
 "grade": "lift",
@@ -34,9 +30,7 @@
 "music_t": 14,
 "zooms": [
 7.6,
-50.0,
-80.02,
-117.02
+50.0
 ],
 "broll": [],
 "stars": false,
@@ -166,167 +160,25 @@ null
 ],
 [
 57.62,
-60.34,
+60.3,
 "dhe po përpiqem ta luftoj varësinë time.",
-null
-],
-[
-60.34,
-62.42,
-"Vallahi, këtë e çmoj. Shiko,",
-null
-],
-[
-62.42,
-64.38,
-"burri e di që ka problem. Jo,",
-null
-],
-[
-64.38,
-67.12,
-"por kur ke një varësi dhe je",
-null
-],
-[
-67.12,
-70.04,
-"në mohim për varësinë tënde, dhe përpiqesh",
-null
-],
-[
-70.04,
-73.16,
-"ta përdorësh fenë për t'i justifikuar veprimet e tua...",
-null
-],
-[
-74.78,
-76.46,
-"Pra, vëllezërit fryhen,",
-null
-],
-[
-76.46,
-78.04,
-"e di, ngre në stol njëqind,",
-null
-],
-[
-78.04,
-80.16,
-"njëqind e njëzet kilogramë, Allahu xh.sh. e di çfarë ngrenë.",
-null
-],
-[
-80.16,
-83.28,
-"Ngre pesha të mahnitshme, e filmon",
-null
-],
-[
-83.28,
-87.1,
-"dhe e poston në Snapchat. Por i njëjti vëlla s'mund ta ngrejë",
-null
-],
-[
-87.1,
-90.38,
-"një batanije për sabah. E di,",
-null
-],
-[
-90.38,
-95.16,
-"vëllezërit e mi, rixhali nuk matet",
-null
-],
-[
-95.16,
-97.2,
-"me aftësinë për t'u rrahur apo me fizikun,",
-null
-],
-[
-97.2,
-100.22,
-"apo me këtë e atë. Kështu nuk matet rixhali.",
-null
-],
-[
-100.22,
-103.44,
-"Por për mua, mbi të gjitha, mbi të gjitha,",
-null
-],
-[
-103.44,
-109.94,
-"burri i vërtetë është realist, me këmbë në tokë, dhe e kupton",
-null
-],
-[
-111.0,
-113.36,
-"që s'mund ta kesh tortën",
-null
-],
-[
-113.36,
-115.68,
-"dhe ta hash njëkohësisht.",
-null
-],
-[
-115.68,
-117.64,
-"E keni dëgjuar këtë thënie?",
-null
-],
-[
-117.64,
-119.7,
-"Është thënie angleze, thonë: s'mund",
-null
-],
-[
-119.7,
-122.32,
-"ta kesh tortën dhe ta hash njëkohësisht.",
-null
-],
-[
-122.32,
-126.02,
-"Po, s'mund t'i kesh të gjitha, vëlla. E",
-null
-],
-[
-126.02,
-128.05,
-"ne përpiqemi t'i kemi të gjitha.",
 null
 ]
 ],
 "name": "26. Rruga s'të bën burrë"
 },
 {
-"id": "HON1",
+"id": "MAN1_2",
 "page": "islam",
-"srcname": "HON",
-"src": "src4/HON1.mp4",
+"srcname": "MAN",
+"src": "src4/MAN1.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 133.5,
-"pieces": [
-[
-0.2,
-133.7
-]
-],
+"dur": 67.95,
+"base": "MAN1",
+"ss": 60.15,
 "style": "twotone",
 "frame": "full",
 "grade": "lift",
@@ -345,18 +197,195 @@ null
 "music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
 "music_t": 10,
 "zooms": [
-6.66,
-33.52,
-56.97,
-81.17,
-104.01,
-127.33
+19.87,
+56.87
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
+[
+0.19,
+2.27,
+"Vallahi, këtë e çmoj. Shiko,",
+null
+],
+[
+2.27,
+4.23,
+"burri e di që ka problem. Jo,",
+null
+],
+[
+4.23,
+6.97,
+"por kur ke një varësi dhe je",
+null
+],
+[
+6.97,
+9.89,
+"në mohim për varësinë tënde, dhe përpiqesh",
+null
+],
+[
+9.89,
+13.01,
+"ta përdorësh fenë për t'i justifikuar veprimet e tua...",
+null
+],
+[
+14.63,
+16.31,
+"Pra, vëllezërit fryhen,",
+null
+],
+[
+16.31,
+17.89,
+"e di, ngre në stol njëqind,",
+null
+],
+[
+17.89,
+20.01,
+"njëqind e njëzet kilogramë, Allahu xh.sh. e di çfarë ngrenë.",
+null
+],
+[
+20.01,
+23.13,
+"Ngre pesha të mahnitshme, e filmon",
+null
+],
+[
+23.13,
+26.95,
+"dhe e poston në Snapchat. Por i njëjti vëlla s'mund ta ngrejë",
+null
+],
+[
+26.95,
+30.23,
+"një batanije për sabah. E di,",
+null
+],
+[
+30.23,
+35.01,
+"vëllezërit e mi, rixhali nuk matet",
+null
+],
+[
+35.01,
+37.05,
+"me aftësinë për t'u rrahur apo me fizikun,",
+null
+],
+[
+37.05,
+40.07,
+"apo me këtë e atë. Kështu nuk matet rixhali.",
+null
+],
+[
+40.07,
+43.29,
+"Por për mua, mbi të gjitha, mbi të gjitha,",
+null
+],
+[
+43.29,
+49.79,
+"burri i vërtetë është realist, me këmbë në tokë, dhe e kupton",
+null
+],
+[
+50.85,
+53.21,
+"që s'mund ta kesh tortën",
+null
+],
+[
+53.21,
+55.53,
+"dhe ta hash njëkohësisht.",
+null
+],
+[
+55.53,
+57.49,
+"E keni dëgjuar këtë thënie?",
+null
+],
+[
+57.49,
+59.55,
+"Është thënie angleze, thonë: s'mund",
+null
+],
+[
+59.55,
+62.17,
+"ta kesh tortën dhe ta hash njëkohësisht.",
+null
+],
+[
+62.17,
+65.87,
+"Po, s'mund t'i kesh të gjitha, vëlla. E",
+null
+],
+[
+65.87,
+67.9,
+"ne përpiqemi t'i kemi të gjitha.",
+null
+]
+],
+"name": "27. Mos e përdor fenë për të justifikuar veten"
+},
+{
+"id": "HON1_1",
+"page": "islam",
+"srcname": "HON",
+"src": "src4/HON1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 68.34,
+"base": "HON1",
+"ss": 0.0,
+"style": "srf_letter",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+800
+],
+"crop_land": [
+0,
+0,
+1920,
+800
+],
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 10,
+"zooms": [
+6.66,
+33.52,
+56.97
+],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.04,
@@ -528,213 +557,256 @@ null
 ],
 [
 66.87,
-68.69,
+68.29,
 "Çfarë po ndodh, vëlla?",
 null
+]
 ],
+"name": "28. Nëna gjeti plumba nën dyshekun e djalit"
+},
+{
+"id": "HON1_2",
+"page": "islam",
+"srcname": "HON",
+"src": "src4/HON1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 65.0,
+"base": "HON1",
+"ss": 68.5,
+"style": "box",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+800
+],
+"crop_land": [
+0,
+0,
+1920,
+800
+],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 18,
+"zooms": [
+7.19,
+33.23,
+58.83
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-68.69,
-70.79,
+0.19,
+2.29,
 "Prindërit e tu bëjnë gjithçka në këtë botë",
 null
 ],
 [
-70.79,
-72.33,
+2.29,
+3.83,
 "për ty, që ti të bësh çfarë?",
 null
 ],
 [
-72.33,
-74.07,
+3.83,
+5.57,
 "T'i hidhërosh.",
 null
 ],
 [
-74.07,
-76.99,
+5.57,
+8.49,
 "Vëllezër që vijnë nga shtëpi të mira.",
 null
 ],
 [
-76.99,
-78.25,
+8.49,
+9.75,
 "Një nënë më thërret,",
 null
 ],
 [
-78.25,
-81.41,
+9.75,
+12.91,
 "e di, më shkroi në Instagram.",
 null
 ],
 [
-81.41,
-83.29,
+12.91,
+14.79,
 "Selam alejkum, alejkum selam.",
 null
 ],
 [
-83.29,
-84.97,
+14.79,
+16.47,
 "Kush është?",
 null
 ],
 [
-84.97,
-86.57,
+16.47,
+18.07,
 "Jam thjesht një nga tezet e tua,",
 null
 ],
 [
-86.57,
-88.05,
+18.07,
+19.55,
 "por djali im do të vijë",
 null
 ],
 [
-88.05,
-89.83,
+19.55,
+21.33,
 "në ligjëratën tënde sot.",
 null
 ],
 [
-89.83,
-90.79,
+21.33,
+22.29,
 "I thashë: fol, teze,",
 null
 ],
 [
-90.79,
-91.81,
+22.29,
+23.31,
 "si mund të të ndihmoj?",
 null
 ],
 [
-91.81,
-93.49,
+23.31,
+24.99,
 "Do të flas me djalin tënd?",
 null
 ],
 [
-93.49,
-94.39,
+24.99,
+25.89,
 "Më tha:",
 null
 ],
 [
-94.39,
-98.83,
+25.89,
+30.33,
 "Ajmen, gjeta drogë nën dyshekun e tij.",
 null
 ],
 [
-98.83,
-102.65,
+30.33,
+34.15,
 "Gjeta plumba nën dyshekun e tij.",
 null
 ],
 [
-102.65,
-104.03,
+34.15,
+35.53,
 "Gjeta një thikë.",
 null
 ],
 [
-104.03,
-105.01,
+35.53,
+36.51,
 "Armën nuk e gjeta,",
 null
 ],
 [
-105.01,
-106.45,
+36.51,
+37.95,
 "por i gjeta plumbat",
 null
 ],
 [
-106.45,
-108.17,
+37.95,
+39.67,
 "dhe thikën nën dyshekun e tij.",
 null
 ],
 [
-108.17,
-112.31,
+39.67,
+43.81,
 "Si duhet të reagoj tani?",
 null
 ],
 [
-112.31,
-113.25,
+43.81,
+44.75,
 "I thashë: teze,",
 null
 ],
 [
-113.25,
-114.35,
+44.75,
+45.85,
 "çfarë bëre me drogën",
 null
 ],
 [
-114.35,
-116.05,
+45.85,
+47.55,
 "dhe plumbat e të tjerat?",
 null
 ],
 [
-116.05,
-117.55,
+47.55,
+49.05,
 "Sepse kam shumë frikë",
 null
 ],
 [
-117.55,
-119.25,
+49.05,
+50.75,
 "të bëj diçka ndaj djalit tim.",
 null
 ],
 [
-119.25,
-121.67,
+50.75,
+53.17,
 "As sytë s'guxoj t'i hap. As gojën s'guxoj ta hap.",
 null
 ],
 [
-121.67,
-123.91,
+53.17,
+55.41,
 "Çfarë thotë hadithi?",
 null
 ],
 [
-123.91,
-124.89,
+55.41,
+56.39,
 "Një nga shenjat",
 null
 ],
 [
-124.89,
-127.95,
+56.39,
+59.45,
 "e Ditës së Kiametit është cila?",
 null
 ],
 [
-127.95,
-131.89,
+59.45,
+63.39,
 "Kur gratë do të lindin zotërinjtë e tyre.",
 null
 ],
 [
-131.89,
-133.45,
+63.39,
+64.95,
 "Çfarë po ndodh mes nesh, o njeri?",
 null
 ]
 ],
-"name": "27. Nëna gjeti plumba nën dyshekun e djalit"
+"name": "29. Mesazhi i një nëne për djalin e saj"
 },
 {
-"id": "ADV2",
+"id": "ADV2_1",
 "page": "islam",
 "srcname": "ADV",
 "src": "src4/ADV2.mp4",
@@ -742,16 +814,12 @@ null
 1920,
 1080
 ],
-"dur": 125.4,
-"pieces": [
-[
-111.0,
-236.4
-]
-],
-"style": "srf_letter",
+"dur": 60.82,
+"base": "ADV2",
+"ss": 0.0,
+"style": "srf_two",
 "frame": "full",
-"grade": "emerald",
+"grade": "teal",
 "crop": [
 0,
 0,
@@ -764,18 +832,16 @@ null
 1920,
 840
 ],
-"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
-"music_t": 10,
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 14,
 "zooms": [
-35.15,
-75.37,
-98.43
+35.15
 ],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.08,
@@ -905,153 +971,195 @@ null
 ],
 [
 58.89,
-61.41,
+60.77,
 "atë cigare apo atë bar.",
 null
+]
 ],
+"name": "30. Ku ka shkuar turpi, vëlla?"
+},
+{
+"id": "ADV2_2",
+"page": "islam",
+"srcname": "ADV",
+"src": "src4/ADV2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 64.18,
+"base": "ADV2",
+"ss": 61.22,
+"style": "glitch",
+"frame": "full",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1920,
+840
+],
+"crop_land": [
+0,
+0,
+1920,
+840
+],
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 16,
+"zooms": [
+14.15,
+37.21
+],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"units": [
 [
-61.41,
-63.21,
+0.19,
+1.99,
 "Ose e ndalnim muzikën,",
 null
 ],
 [
-63.21,
-64.93,
+1.99,
+3.71,
 "ndalnim së dëgjuari, vëlla, e ndalnim",
 null
 ],
 [
-64.93,
-67.09,
+3.71,
+5.87,
 "atë muzikën që po dëgjonim,",
 null
 ],
 [
-67.09,
-69.53,
+5.87,
+8.31,
 "edhe pse ishim te qoshja afër xhamisë. Sot",
 null
 ],
 [
-69.53,
-73.47,
+8.31,
+12.25,
 "nuk të bëhet vonë fare. Vazhdon.",
 null
 ],
 [
-73.47,
-76.15,
+12.25,
+14.93,
 "Ku ka shkuar frika nga Allahu, vëlla?",
 null
 ],
 [
-76.15,
-78.05,
+14.93,
+16.83,
 "Jemi muslimanë.",
 null
 ],
 [
-78.05,
-82.33,
+16.83,
+21.11,
 "Që kur Islami u bë diçka e dorës së dytë?",
 null
 ],
 [
-82.33,
-84.05,
+21.11,
+22.83,
 "Që kur?",
 null
 ],
 [
-86.55,
-88.53,
+25.33,
+27.31,
 "E pastaj çuditemi pse jemi të mjerë.",
 null
 ],
 [
-88.53,
-90.37,
+27.31,
+29.15,
 "Të gjithë vuajmë nga diçka",
 null
 ],
 [
-90.37,
-93.47,
+29.15,
+32.25,
 "me \"-izma\", vëlla,",
 null
 ],
 [
-93.47,
-95.63,
+32.25,
+34.41,
 "stres post-traumatik e kështu me radhë.",
 null
 ],
 [
-95.63,
-98.37,
+34.41,
+37.15,
 "Djemtë janë të stresuar, djemtë janë në depresion. Pse?",
 null
 ],
 [
-98.37,
-101.81,
+37.15,
+40.59,
 "Sepse gjithçka e vure përpara",
 null
 ],
 [
-101.81,
-104.37,
+40.59,
+43.15,
 "Allahut subhanehu ve teala. Përpara Allahut.",
 null
 ],
 [
-104.37,
-106.85,
+43.15,
+45.63,
 "Zgjodhe të dashurën,",
 null
 ],
 [
-106.85,
-108.39,
+45.63,
+47.17,
 "zgjodhe shkollën,",
 null
 ],
 [
-108.39,
-111.65,
+47.17,
+50.43,
 "punën, përpara Allahut subhanehu ve teala.",
 null
 ],
 [
-112.79,
-115.19,
+51.57,
+53.97,
 "Le të jemi të sinqertë me veten, vëlla.",
 null
 ],
 [
-117.24,
-119.81,
+56.02,
+58.59,
 "Çfarë po ndodh me ne, o njeri?",
 null
 ],
 [
-119.81,
-123.23,
+58.59,
+62.01,
 "Këtu ka jomuslimanë që kanë ardhur për herë të parë.",
 null
 ],
 [
-123.23,
-125.35,
+62.01,
+64.13,
 "Kështu sillen muslimanët?",
 null
 ]
 ],
-"name": "28. Ku ka shkuar turpi, vëlla?"
+"name": "31. Ku ka shkuar frika nga Allahu, vëlla?"
 },
 {
-"id": "PWR1",
+"id": "PWR1_1",
 "page": "islam",
 "srcname": "PWR",
 "src": "src4/PWR1.mp4",
@@ -1059,16 +1167,12 @@ null
 1920,
 1080
 ],
-"dur": 120.4,
-"pieces": [
-[
-0.0,
-120.4
-]
-],
-"style": "box",
+"dur": 65.81,
+"base": "PWR1",
+"ss": 0.0,
+"style": "srf_glow",
 "frame": "full",
-"grade": "warm",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -1081,11 +1185,10 @@ null
 1920,
 1080
 ],
-"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
-"music_t": 18,
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 16,
 "zooms": [
-37.52,
-96.56
+37.52
 ],
 "broll": [],
 "stars": false,
@@ -1227,176 +1330,28 @@ null
 ],
 [
 63.8,
-66.12,
+65.76,
 "me mëshirën e Allahut subhanehu ve teala.",
-null
-],
-[
-66.12,
-67.5,
-"Nuk do të hysh në Xhenet",
-null
-],
-[
-67.5,
-69.76,
-"për shkak të mendimit të dikujt tjetër. Nuk do të",
-null
-],
-[
-69.76,
-72.38,
-"hysh në Xhenet sepse ky mendon kështu për",
-null
-],
-[
-72.38,
-74.72,
-"ty, apo ai mendon se nuk ka rol.",
-null
-],
-[
-74.72,
-76.14,
-"Do të hysh në Xhenet me",
-null
-],
-[
-76.14,
-78.96,
-"mëshirën e Allahut subhanehu ve teala. Pejgamberi Muhamed",
-null
-],
-[
-78.96,
-81.7,
-"a.s. e tha këtë, dhe sahabët i thanë:",
-null
-],
-[
-81.7,
-84.66,
-"Edhe ti, o i Dërguar i Allahut?",
-null
-],
-[
-84.66,
-87.64,
-"Edhe pse je më i miri i krijesave?",
-null
-],
-[
-87.64,
-90.54,
-"Edhe ti? Tha: edhe unë.",
-null
-],
-[
-90.54,
-91.4,
-"Edhe unë do të hyj",
-null
-],
-[
-91.4,
-93.6,
-"në Xhenet me mëshirën e Allahut subhanehu ve teala.",
-null
-],
-[
-93.6,
-94.7,
-"Atëherë çfarë të bën të mendosh,",
-null
-],
-[
-94.7,
-96.82,
-"vetëm pse ke më shumë dije se unë,",
-null
-],
-[
-96.82,
-99.1,
-"e ke mësuar gjysmën e Kuranit, ke studiuar",
-null
-],
-[
-99.1,
-101.2,
-"disa vjet në Lindjen e Mesme, e kthehesh",
-null
-],
-[
-101.2,
-102.8,
-"në Perëndim,",
-null
-],
-[
-102.8,
-104.8,
-"mendon se je më i mirë se të gjithë të tjerët?",
-null
-],
-[
-106.62,
-109.44,
-"Por karakteri yt dhe sjellja jote",
-null
-],
-[
-109.44,
-111.2,
-"dhe mënyra si lëviz,",
-null
-],
-[
-111.2,
-113.6,
-"dhe mendon se duke i poshtëruar të tjerët...",
-null
-],
-[
-113.6,
-115.08,
-"Më lejo ta bëj të qartë për të dy ne:",
-null
-],
-[
-115.08,
-118.32,
-"nuk je asgjë më shumë se një njeri i thjeshtë si unë.",
-null
-],
-[
-118.32,
-120.35,
-"Nuk je asgjë më shumë se një njeri i zakonshëm si unë.",
 null
 ]
 ],
-"name": "29. Në Xhenet hyn vetëm me mëshirën e Allahut"
+"name": "32. Në Xhenet hyn vetëm me mëshirën e Allahut"
 },
 {
-"id": "STB1",
+"id": "PWR1_2",
 "page": "islam",
-"srcname": "STB",
-"src": "src4/STB1.mp4",
+"srcname": "PWR",
+"src": "src4/PWR1.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 138.75,
-"pieces": [
-[
-76.8,
-215.55
-]
-],
-"style": "srf_two",
+"dur": 54.47,
+"base": "PWR1",
+"ss": 65.93,
+"style": "srf_rise",
 "frame": "full",
-"grade": "teal",
+"grade": "golden",
 "crop": [
 0,
 0,
@@ -1409,14 +1364,199 @@ null
 1920,
 1080
 ],
-"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
-"music_t": 14,
-"zooms": [],
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 18,
+"zooms": [
+30.63
+],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
+[
+0.19,
+1.57,
+"Nuk do të hysh në Xhenet",
+null
+],
+[
+1.57,
+3.83,
+"për shkak të mendimit të dikujt tjetër. Nuk do të",
+null
+],
+[
+3.83,
+6.45,
+"hysh në Xhenet sepse ky mendon kështu për",
+null
+],
+[
+6.45,
+8.79,
+"ty, apo ai mendon se nuk ka rol.",
+null
+],
+[
+8.79,
+10.21,
+"Do të hysh në Xhenet me",
+null
+],
+[
+10.21,
+13.03,
+"mëshirën e Allahut subhanehu ve teala. Pejgamberi Muhamed",
+null
+],
+[
+13.03,
+15.77,
+"a.s. e tha këtë, dhe sahabët i thanë:",
+null
+],
+[
+15.77,
+18.73,
+"Edhe ti, o i Dërguar i Allahut?",
+null
+],
+[
+18.73,
+21.71,
+"Edhe pse je më i miri i krijesave?",
+null
+],
+[
+21.71,
+24.61,
+"Edhe ti? Tha: edhe unë.",
+null
+],
+[
+24.61,
+25.47,
+"Edhe unë do të hyj",
+null
+],
+[
+25.47,
+27.67,
+"në Xhenet me mëshirën e Allahut subhanehu ve teala.",
+null
+],
+[
+27.67,
+28.77,
+"Atëherë çfarë të bën të mendosh,",
+null
+],
+[
+28.77,
+30.89,
+"vetëm pse ke më shumë dije se unë,",
+null
+],
+[
+30.89,
+33.17,
+"e ke mësuar gjysmën e Kuranit, ke studiuar",
+null
+],
+[
+33.17,
+35.27,
+"disa vjet në Lindjen e Mesme, e kthehesh",
+null
+],
+[
+35.27,
+36.87,
+"në Perëndim,",
+null
+],
+[
+36.87,
+38.87,
+"mendon se je më i mirë se të gjithë të tjerët?",
+null
+],
+[
+40.69,
+43.51,
+"Por karakteri yt dhe sjellja jote",
+null
+],
+[
+43.51,
+45.27,
+"dhe mënyra si lëviz,",
+null
+],
+[
+45.27,
+47.67,
+"dhe mendon se duke i poshtëruar të tjerët...",
+null
+],
+[
+47.67,
+49.15,
+"Më lejo ta bëj të qartë për të dy ne:",
+null
+],
+[
+49.15,
+52.39,
+"nuk je asgjë më shumë se një njeri i thjeshtë si unë.",
+null
+],
+[
+52.39,
+54.42,
+"Nuk je asgjë më shumë se një njeri i zakonshëm si unë.",
+null
+]
+],
+"name": "33. Në Xhenet hyjmë vetëm me mëshirën e Allahut"
+},
+{
+"id": "STB1_1",
+"page": "islam",
+"srcname": "STB",
+"src": "src4/STB1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 62.81,
+"base": "STB1",
+"ss": 0.0,
+"style": "twotone",
+"frame": "full",
+"grade": "rich",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 14,
+"zooms": [],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.0,
@@ -1594,216 +1734,255 @@ null
 ],
 [
 61.05,
-62.79,
+62.76,
 "apo të bënin emër.",
 null
+]
 ],
+"name": "34. Nga rrugët e Londrës në burg"
+},
+{
+"id": "STB1_2",
+"page": "islam",
+"srcname": "STB",
+"src": "src4/STB1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 75.87,
+"base": "STB1",
+"ss": 62.88,
+"style": "srf_letter",
+"frame": "full",
+"grade": "emerald",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 12,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-62.79,
-64.15,
+0.0,
+1.27,
 "Por vij nga një zonë",
 null
 ],
 [
-64.15,
-67.29,
+1.27,
+4.41,
 "ku çdo zonë, çdo bllok, çdo",
 null
 ],
 [
-67.29,
-70.33,
+4.41,
+7.45,
 "lagje kishte bandat e veta, sa të duash,",
 null
 ],
 [
-70.33,
-73.05,
+7.45,
+10.17,
 "dhe ne ishim në mes. Të tjerët",
 null
 ],
 [
-73.05,
-74.93,
+10.17,
+12.05,
 "vinin të na sulmonin, edhe pse ne",
 null
 ],
 [
-74.93,
-77.57,
+12.05,
+14.69,
 "s'kishim probleme me ta. Betejë pas beteje,",
 null
 ],
 [
-77.57,
-79.79,
+14.69,
+16.91,
 "çdo ditë ishte betejë. Ndonjëherë s'e dije",
 null
 ],
 [
-79.79,
-81.31,
+16.91,
+18.43,
 "nga do të vinin armiqtë, ndaj",
 null
 ],
 [
-81.31,
-83.27,
+18.43,
+20.39,
 "mbroheshim, dhe gjatë kësaj binim",
 null
 ],
 [
-83.27,
-85.11,
+20.39,
+22.23,
 "në telashe me policinë, shkonim në burg",
 null
 ],
 [
-85.11,
-87.03,
+22.23,
+24.15,
 "dhe mësonim prej tij. A mund të na çosh",
 null
 ],
 [
-87.03,
-88.75,
+24.15,
+25.87,
 "te momenti kur the: prit",
 null
 ],
 [
-88.75,
-90.59,
+25.87,
+27.71,
 "një minutë, çfarë po bëj? Te dita",
 null
 ],
 [
-90.59,
-92.75,
+27.71,
+29.87,
 "kur jeta jote filloi të ndryshojë? Më kujtohet",
 null
 ],
 [
-92.75,
-94.59,
+29.87,
+31.71,
 "kur isha në burg rreth",
 null
 ],
 [
-94.59,
-97.09,
+31.71,
+34.21,
 "dy vjet, mbi dy vjet, rreth asaj kohe,",
 null
 ],
 [
-97.09,
-99.49,
+34.21,
+36.61,
 "më kujtohet kur erdhi nëna në burg.",
 null
 ],
 [
-99.49,
-101.49,
+36.61,
+38.61,
 "Kjo ishte rreth një vit pasi hyra në burg,",
 null
 ],
 [
-101.49,
-102.75,
+38.61,
+39.87,
 "pra ende s'e kisha parë nënën,",
 null
 ],
 [
-102.75,
-104.03,
+39.87,
+41.15,
 "vetëm flisja me të në telefon.",
 null
 ],
 [
-104.03,
-105.35,
+41.15,
+42.47,
 "Nëna ime erdhi në burg,",
 null
 ],
 [
-105.35,
-108.17,
+42.47,
+45.29,
 "dhe më kujtohet që e pashë me hixhab,",
 null
 ],
 [
-108.17,
-111.45,
+45.29,
+48.57,
 "me abaja, si një grua e devotshme, grua",
 null
 ],
 [
-111.45,
-113.61,
+48.57,
+50.73,
 "që i frikësohet Allahut. Më kujtohet si ishte",
 null
 ],
 [
-113.61,
-116.27,
+50.73,
+53.39,
 "kështu, dhe po e kontrollonin, po",
 null
 ],
 [
-116.27,
-118.93,
+53.39,
+56.05,
 "e kontrollonin. Dhe në atë moment,",
 null
 ],
 [
-118.93,
-119.83,
+56.05,
+56.95,
 "kur e pashë nënën,",
 null
 ],
 [
-119.83,
-121.41,
+56.95,
+58.53,
 "kur erdhi të më shihte, s'munda",
 null
 ],
 [
-121.41,
-123.17,
+58.53,
+60.29,
 "ta përqafoja, s'munda ta puthja, s'munda,",
 null
 ],
 [
-123.17,
-125.05,
+60.29,
+62.17,
 "sepse kishte një xham mes nesh,",
 null
 ],
 [
-125.05,
-126.81,
+62.17,
+63.93,
 "s'munda as ta nuhasja nënën time,",
 null
 ],
 [
-126.81,
-129.83,
+63.93,
+66.95,
 "dhe më kujtohet kur e pashë nënën duke qarë.",
 null
 ],
 [
-131.97,
-136.29,
+69.09,
+73.41,
 "Po, ajo ishte kthesa,",
 null
 ],
 [
-136.29,
-138.7,
+73.41,
+75.82,
 "ajo ishte kthesa për mua.",
 null
 ]
 ],
-"name": "30. Nga rrugët e Londrës në burg"
+"name": "35. Betejë pas beteje çdo ditë"
 },
 {
 "id": "MAN2",
@@ -1815,13 +1994,9 @@ null
 1080
 ],
 "dur": 106.85,
-"pieces": [
-[
-129.1,
-235.95
-]
-],
-"style": "glitch",
+"base": "MAN2",
+"ss": null,
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -1836,8 +2011,8 @@ null
 1920,
 800
 ],
-"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
-"music_t": 16,
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 12,
 "zooms": [
 10.78,
 42.2,
@@ -1845,10 +2020,10 @@ null
 90.84
 ],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.16,
@@ -2121,10 +2296,10 @@ null
 null
 ]
 ],
-"name": "31. Djem të vegjël në trupa të mëdhenj"
+"name": "36. Djem të vegjël në trupa të mëdhenj"
 },
 {
-"id": "HON2",
+"id": "HON2_1",
 "page": "islam",
 "srcname": "HON",
 "src": "src4/HON2.mp4",
@@ -2132,14 +2307,10 @@ null
 1920,
 1080
 ],
-"dur": 128.8,
-"pieces": [
-[
-134.4,
-263.2
-]
-],
-"style": "srf_glow",
+"dur": 61.42,
+"base": "HON2",
+"ss": 0.0,
+"style": "srf_two",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -2154,20 +2325,17 @@ null
 1920,
 800
 ],
-"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
-"music_t": 16,
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 14,
 "zooms": [
 8.55,
-32.89,
-56.15,
-78.67,
-100.77
+32.89
 ],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.13,
@@ -2363,225 +2531,268 @@ null
 ],
 [
 59.47,
-61.91,
+61.37,
 "gjithçka është në rregull?",
 null
+]
 ],
+"name": "37. 19 vjet duke i hidhëruar prindërit"
+},
+{
+"id": "HON2_2",
+"page": "islam",
+"srcname": "HON",
+"src": "src4/HON2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 67.08,
+"base": "HON2",
+"ss": 61.72,
+"style": "glitch",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+800
+],
+"crop_land": [
+0,
+0,
+1920,
+800
+],
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 16,
+"zooms": [
+6.91,
+29.37,
+52.41
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-61.91,
-65.51,
+0.19,
+3.79,
 "Dhe tezja, nga frika e Allahut xh.sh.,",
 null
 ],
 [
-65.51,
-67.01,
+3.79,
+5.29,
 "nga frika e Allahut,",
 null
 ],
 [
-67.01,
-69.25,
+5.29,
+7.53,
 "nuk do ta turpërojë fëmijën e saj.",
 null
 ],
 [
-69.25,
-70.43,
+7.53,
+8.71,
 "Dhe shiko deri ku",
 null
 ],
 [
-70.43,
-72.87,
+8.71,
+11.15,
 "po shkon nëna, vëlla,",
 null
 ],
 [
-72.87,
-75.95,
+11.15,
+15.23,
 "vetëm që të të mbrojë ty.",
 null
 ],
 [
-76.95,
-79.13,
+15.23,
+17.41,
 "Do t'jua them të vërtetën në fytyrë, vëlla.",
 null
 ],
 [
-79.13,
-81.37,
+17.41,
+19.65,
 "Imamët po e bëjnë pjesën e tyre.",
 null
 ],
 [
-81.37,
-84.09,
+19.65,
+22.37,
 "Por asgjë nuk do të përmirësohet",
 null
 ],
 [
-84.09,
-86.27,
+22.37,
+24.55,
 "nëse nuk përmirësohesh ti vetë.",
 null
 ],
 [
-86.27,
-87.15,
+24.55,
+25.43,
 "Dhe tani do të",
 null
 ],
 [
-87.15,
-89.01,
+25.43,
+27.29,
 "them disa gjëra, po.",
 null
 ],
 [
-89.01,
-91.09,
+27.29,
+29.37,
 "Sepse që kur më thirri kjo teze",
 null
 ],
 [
-91.09,
-92.41,
+29.37,
+30.69,
 "dhe më tregoi për djalin e saj",
 null
 ],
 [
-92.41,
-93.87,
+30.69,
+32.15,
 "që shet drogë,",
 null
 ],
 [
-93.87,
-96.11,
+32.15,
+34.39,
 "dhe gjeti plumba nën dyshek,",
 null
 ],
 [
-96.11,
-97.15,
+34.39,
+35.43,
 "dhe gjeti një thikë",
 null
 ],
 [
-97.15,
-98.87,
+35.43,
+37.15,
 "që nuk është nga kuzhina e saj...",
 null
 ],
 [
-98.87,
-100.83,
+37.15,
+39.11,
 "Kalova afro sa?",
 null
 ],
 [
-100.83,
-103.23,
+39.11,
+41.51,
 "Tani jam 30 vjeç.",
 null
 ],
 [
-103.23,
-105.73,
+41.51,
+44.01,
 "Kalova afro 18, 19",
 null
 ],
 [
-105.73,
-106.95,
+44.01,
+45.23,
 "vjet",
 null
 ],
 [
-106.95,
-108.71,
+45.23,
+46.99,
 "duke e hidhëruar Allahun.",
 null
 ],
 [
-109.97,
-111.69,
+48.25,
+49.97,
 "19 vjet",
 null
 ],
 [
-111.69,
-113.59,
+49.97,
+51.87,
 "duke i hidhëruar prindërit e mi.",
 null
 ],
 [
-113.59,
-115.05,
+51.87,
+53.33,
 "Vëlla,",
 null
 ],
 [
-115.05,
-116.83,
+53.33,
+55.11,
 "mendoja se isha burrë i fortë",
 null
 ],
 [
-116.83,
-118.65,
+55.11,
+56.93,
 "derisa përfundova në burg.",
 null
 ],
 [
-118.65,
-119.83,
+56.93,
+58.11,
 "As nuk po mendoj...",
 null
 ],
 [
-119.83,
-120.53,
+58.11,
+58.81,
 "E di çfarë, vëlla?",
 null
 ],
 [
-120.53,
-121.95,
+58.81,
+60.23,
 "Ai ishte zgjimi yt.",
 null
 ],
 [
-121.95,
-122.87,
+60.23,
+61.15,
 "Përfundove në burg.",
 null
 ],
 [
-122.87,
-126.63,
+61.15,
+64.91,
 "Përfundova në burg për shkak të marrëzisë.",
 null
 ],
 [
-126.63,
-127.65,
+64.91,
+65.93,
 "Duke e hidhëruar Allahun.",
 null
 ],
 [
-127.65,
-128.75,
+65.93,
+67.03,
 "Duke i hidhëruar prindërit e mi.",
 null
 ]
 ],
-"name": "32. 19 vjet duke i hidhëruar prindërit"
+"name": "38. Asgjë s'përmirësohet nëse s'përmirësohesh ti"
 },
 {
-"id": "ADV3",
+"id": "ADV3_1",
 "page": "islam",
 "srcname": "ADV",
 "src": "src4/ADV3.mp4",
@@ -2589,20 +2800,12 @@ null
 1920,
 1080
 ],
-"dur": 171.4,
-"pieces": [
-[
-244.7,
-303.9
-],
-[
-392.0,
-504.2
-]
-],
-"style": "srf_rise",
+"dur": 85.18,
+"base": "ADV3",
+"ss": 0.0,
+"style": "srf_glow",
 "frame": "full",
-"grade": "golden",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -2616,14 +2819,10 @@ null
 840
 ],
 "music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
-"music_t": 18,
+"music_t": 10,
 "zooms": [
 36.3,
-59.2,
-81.85,
-106.94,
-129.17,
-151.38
+59.2
 ],
 "broll": [],
 "stars": false,
@@ -2849,249 +3048,293 @@ null
 ],
 [
 81.95,
-86.05,
+85.13,
 "S'e përmbaj dot, por jam i varur nga pornografia.",
 null
+]
 ],
+"name": "39. Kë po mashtron me namazin?"
+},
+{
+"id": "ADV3_2",
+"page": "islam",
+"srcname": "ADV",
+"src": "src4/ADV3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 85.54,
+"base": "ADV3",
+"ss": 85.86,
+"style": "srf_rise",
+"frame": "full",
+"grade": "golden",
+"crop": [
+0,
+0,
+1920,
+840
+],
+"crop_land": [
+0,
+0,
+1920,
+840
+],
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 12,
+"zooms": [
+6.55,
+31.38,
+54.64,
+77.84
+],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"units": [
 [
-86.05,
-88.53,
+0.19,
+2.67,
 "Një tjetër: jam i varur nga bari.",
 null
 ],
 [
-88.53,
-90.73,
+2.67,
+4.87,
 "Jam i varur nga zinaja.",
 null
 ],
 [
-90.73,
-93.01,
+4.87,
+7.15,
 "Këto janë sprovat dhe vështirësitë e tyre.",
 null
 ],
 [
-94.23,
-95.07,
+8.37,
+9.21,
 "Kjo është fitneja e tyre.",
 null
 ],
 [
-95.07,
-97.21,
+9.21,
+11.35,
 "Nuk mund ta poshtëroj për këtë, vëlla.",
 null
 ],
 [
-97.21,
-98.51,
+11.35,
+12.65,
 "Kam frikë se mund të",
 null
 ],
 [
-98.51,
-99.95,
+12.65,
+14.09,
 "bie edhe unë në të.",
 null
 ],
 [
-99.95,
-101.19,
+14.09,
+15.33,
 "Kurrë s'e di.",
 null
 ],
 [
-101.19,
-104.27,
+15.33,
+18.41,
 "Allahu mund ta sprovojë secilin prej nesh këtu.",
 null
 ],
 [
-105.98,
-108.2,
+20.12,
+22.34,
 "Por sot,",
 null
 ],
 [
-108.2,
-110.5,
+22.34,
+24.64,
 "ajo që është më e keqe dhe që po vjen,",
 null
 ],
 [
-110.5,
-113.8,
+24.64,
+27.94,
 "po bëhet vërtet e neveritshme dhe shqetësuese:",
 null
 ],
 [
-113.8,
-115.54,
+27.94,
+29.68,
 "muslimanët po kërkojnë",
 null
 ],
 [
-115.54,
-117.84,
+29.68,
+31.98,
 "të metat e vëllait të tyre musliman.",
 null
 ],
 [
-119.89,
-121.81,
+34.03,
+35.95,
 "Dhe ke guximin të mendosh",
 null
 ],
 [
-121.81,
-123.63,
+35.95,
+37.77,
 "se Allahu të dha dritën jeshile,",
 null
 ],
 [
-123.63,
-126.15,
+37.77,
+40.29,
 "se Allahu nuk do të të turpërojë ty",
 null
 ],
 [
-127.93,
-129.11,
+42.07,
+43.25,
 "dhe nuk do ta nxjerrë në shesh",
 null
 ],
 [
-129.11,
-130.37,
+43.25,
+44.51,
 "këtë ndyrësi dhe fëlliqësi",
 null
 ],
 [
-130.37,
-131.23,
+44.51,
+45.37,
 "që bën",
 null
 ],
 [
-131.23,
-133.65,
+45.37,
+47.79,
 "pas dyerve të mbyllura.",
 null
 ],
 [
-135.08,
-138.14,
+49.22,
+52.28,
 "Dhe atë që bën në telefon.",
 null
 ],
 [
-138.14,
-139.48,
+52.28,
+53.62,
 "E kur prindërit të thërrasin",
 null
 ],
 [
-139.48,
-140.58,
+53.62,
+54.72,
 "ta falësh namazin,",
 null
 ],
 [
-140.58,
-141.84,
+54.72,
+55.98,
 "çfarë po bën, vëlla?",
 null
 ],
 [
-141.84,
-144.46,
+55.98,
+58.6,
 "Në fakt, dikur edhe unë isha aty.",
 null
 ],
 [
-144.46,
-147.48,
+58.6,
+61.62,
 "Bëjmë sikur i falim namazet.",
 null
 ],
 [
-147.48,
-150.16,
+61.62,
+64.3,
 "Nëna, babai: Ajmen, sigurohu që po falesh.",
 null
 ],
 [
-150.16,
-151.92,
+64.3,
+66.06,
 "Po vjen akshami.",
 null
 ],
 [
-151.92,
-153.74,
+66.06,
+67.88,
 "S'ka problem, mama.",
 null
 ],
 [
-153.74,
-155.54,
+67.88,
+69.68,
 "Po më shpërqendrohet mendja.",
 null
 ],
 [
-155.54,
-157.14,
+69.68,
+71.28,
 "Shejtani po më shpërqendron.",
 null
 ],
 [
-157.14,
-161.2,
+71.28,
+75.34,
 "Sapo dëgjoj hapat që ngjiten shkallëve,",
 null
 ],
 [
-161.2,
-162.04,
+75.34,
+76.18,
 "çfarë bëj?",
 null
 ],
 [
-162.04,
-164.16,
+76.18,
+78.3,
 "Menjëherë bie në sexhde.",
 null
 ],
 [
-164.16,
-166.22,
+78.3,
+80.36,
 "Bëj sikur kam qenë duke u falur.",
 null
 ],
 [
-166.22,
-167.6,
+80.36,
+81.74,
 "Kë po mashtroj, vëlla?",
 null
 ],
 [
-167.6,
-168.96,
+81.74,
+83.1,
 "Prindërit e mi?",
 null
 ],
 [
-168.96,
-171.35,
+83.1,
+85.49,
 "Apo po mendoj se e mashtroj Allahun subhanehu ve teala?",
 null
 ]
 ],
-"name": "33. Kë po mashtron me namazin?"
+"name": "40. Allahu mund ta sprovojë secilin prej nesh"
 },
 {
-"id": "PWR2",
+"id": "PWR2_1",
 "page": "islam",
 "srcname": "PWR",
 "src": "src4/PWR2.mp4",
@@ -3099,13 +3342,9 @@ null
 1920,
 1080
 ],
-"dur": 118.25,
-"pieces": [
-[
-121.2,
-239.45
-]
-],
+"dur": 55.15,
+"base": "PWR2",
+"ss": 0.0,
 "style": "twotone",
 "frame": "full",
 "grade": "rich",
@@ -3121,18 +3360,17 @@ null
 1920,
 1080
 ],
-"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
-"music_t": 14,
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 18,
 "zooms": [
 10.36,
-38.5,
-78.78
+38.5
 ],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-White-Transparent.png",
 "units": [
 [
 0.08,
@@ -3280,179 +3518,25 @@ null
 ],
 [
 53.0,
-55.4,
+55.1,
 "Sa burra njoh që e bëjnë këtë?",
-null
-],
-[
-57.1,
-58.18,
-"Ta duash për vëllain tënd",
-null
-],
-[
-58.18,
-59.88,
-"atë që do për veten, nuk ekziston më,",
-null
-],
-[
-59.88,
-63.54,
-"dhe nëse e pretendon, atëherë po gënjen.",
-null
-],
-[
-63.54,
-65.4,
-"Mënyra më e mirë ta tregosh",
-null
-],
-[
-65.4,
-68.88,
-"këtë është me veprat e tua, vëlla, me edukatën",
-null
-],
-[
-68.88,
-72.58,
-"dhe sjelljen tënde, duke i lënë mënjanë dallimet.",
-null
-],
-[
-72.58,
-74.9,
-"Ka njerëz që po vdesin për asgjë tjetër",
-null
-],
-[
-74.9,
-77.64,
-"përveç La ilahe il-lallah.",
-null
-],
-[
-77.64,
-78.9,
-"Ti për çfarë po vdes, vëlla?",
-null
-],
-[
-78.9,
-80.74,
-"Ka njerëz që janë alkoolistë.",
-null
-],
-[
-80.74,
-82.52,
-"Po vdesin në aksidente me makina.",
-null
-],
-[
-82.52,
-87.22,
-"Njerëz që marrin mbidozë, njerëz që injektojnë drogë.",
-null
-],
-[
-87.22,
-90.22,
-"Njerëz që... vetëm dy ditë",
-null
-],
-[
-90.22,
-92.76,
-"më parë, dy ditë më parë, një 16-vjeçar",
-null
-],
-[
-92.76,
-95.96,
-"vrau nënën e vet",
-null
-],
-[
-95.96,
-97.78,
-"në Britani.",
-null
-],
-[
-97.78,
-99.06,
-"Prandaj mos më thuaj çfarë",
-null
-],
-[
-99.06,
-100.82,
-"të jep droga, vëlla.",
-null
-],
-[
-100.82,
-102.76,
-"Mos më thuaj çfarë të jep ndjekja e",
-null
-],
-[
-102.76,
-105.56,
-"shoqërisë sate. Të bëri",
-null
-],
-[
-105.56,
-108.06,
-"ta lëndosh nënën tënde, dhe",
-null
-],
-[
-110.25,
-112.35,
-"pastaj vjen tek unë, vëlla,",
-null
-],
-[
-112.35,
-116.16,
-"vjen mes muslimanëve dhe",
-null
-],
-[
-116.16,
-117.16,
-"pretendon se je gati",
-null
-],
-[
-117.16,
-118.2,
-"të dalësh para Allahut xh.sh.",
 null
 ]
 ],
-"name": "34. Besimtari i vërtetë"
+"name": "41. Besimtari i vërtetë"
 },
 {
-"id": "STB2",
+"id": "PWR2_2",
 "page": "islam",
-"srcname": "STB",
-"src": "src4/STB2.mp4",
+"srcname": "PWR",
+"src": "src4/PWR2.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 136.9,
-"pieces": [
-[
-215.6,
-352.5
-]
-],
+"dur": 61.34,
+"base": "PWR2",
+"ss": 56.91,
 "style": "srf_letter",
 "frame": "full",
 "grade": "emerald",
@@ -3468,14 +3552,205 @@ null
 1920,
 1080
 ],
-"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
-"music_t": 12,
-"zooms": [],
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 16,
+"zooms": [
+21.87
+],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
+[
+0.19,
+1.27,
+"Ta duash për vëllain tënd",
+null
+],
+[
+1.27,
+2.97,
+"atë që do për veten, nuk ekziston më,",
+null
+],
+[
+2.97,
+6.63,
+"dhe nëse e pretendon, atëherë po gënjen.",
+null
+],
+[
+6.63,
+8.49,
+"Mënyra më e mirë ta tregosh",
+null
+],
+[
+8.49,
+11.97,
+"këtë është me veprat e tua, vëlla, me edukatën",
+null
+],
+[
+11.97,
+15.67,
+"dhe sjelljen tënde, duke i lënë mënjanë dallimet.",
+null
+],
+[
+15.67,
+17.99,
+"Ka njerëz që po vdesin për asgjë tjetër",
+null
+],
+[
+17.99,
+20.73,
+"përveç La ilahe il-lallah.",
+null
+],
+[
+20.73,
+21.99,
+"Ti për çfarë po vdes, vëlla?",
+null
+],
+[
+21.99,
+23.83,
+"Ka njerëz që janë alkoolistë.",
+null
+],
+[
+23.83,
+25.61,
+"Po vdesin në aksidente me makina.",
+null
+],
+[
+25.61,
+30.31,
+"Njerëz që marrin mbidozë, njerëz që injektojnë drogë.",
+null
+],
+[
+30.31,
+33.31,
+"Njerëz që... vetëm dy ditë",
+null
+],
+[
+33.31,
+35.85,
+"më parë, dy ditë më parë, një 16-vjeçar",
+null
+],
+[
+35.85,
+39.05,
+"vrau nënën e vet",
+null
+],
+[
+39.05,
+40.87,
+"në Britani.",
+null
+],
+[
+40.87,
+42.15,
+"Prandaj mos më thuaj çfarë",
+null
+],
+[
+42.15,
+43.91,
+"të jep droga, vëlla.",
+null
+],
+[
+43.91,
+45.85,
+"Mos më thuaj çfarë të jep ndjekja e",
+null
+],
+[
+45.85,
+48.65,
+"shoqërisë sate. Të bëri",
+null
+],
+[
+48.65,
+51.15,
+"ta lëndosh nënën tënde, dhe",
+null
+],
+[
+53.34,
+55.44,
+"pastaj vjen tek unë, vëlla,",
+null
+],
+[
+55.44,
+59.25,
+"vjen mes muslimanëve dhe",
+null
+],
+[
+59.25,
+60.25,
+"pretendon se je gati",
+null
+],
+[
+60.25,
+61.29,
+"të dalësh para Allahut xh.sh.",
+null
+]
+],
+"name": "42. Ti për çfarë po vdes, vëlla?"
+},
+{
+"id": "STB2_1",
+"page": "islam",
+"srcname": "STB",
+"src": "src4/STB2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 55.53,
+"base": "STB2",
+"ss": 0.0,
+"style": "box",
+"frame": "full",
+"grade": "warm",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 10,
+"zooms": [],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.0,
@@ -3617,237 +3892,276 @@ null
 ],
 [
 53.19,
-55.51,
+55.48,
 "fal që ndoqa epshet e mia.",
 null
+]
 ],
+"name": "43. Lutja e heshtur në qelinë e burgut"
+},
+{
+"id": "STB2_2",
+"page": "islam",
+"srcname": "STB",
+"src": "src4/STB2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 81.3,
+"base": "STB2",
+"ss": 55.6,
+"style": "srf_two",
+"frame": "full",
+"grade": "teal",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 10,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-55.51,
-57.79,
+0.0,
+2.19,
 "O Zot, më mungon nëna. Më mungonin",
 null
 ],
 [
-57.79,
-59.11,
+2.19,
+3.51,
 "përqafimet e saj, më mungonte",
 null
 ],
 [
-59.11,
-62.11,
+3.51,
+6.51,
 "ushqimi i saj, më mungonin puthjet e saj, më mungonte",
 null
 ],
 [
-62.11,
-63.23,
+6.51,
+7.63,
 "ajo... si ta them? Më mungonte",
 null
 ],
 [
-63.23,
-65.91,
+7.63,
+10.31,
 "kur kalonte pranë dhomës sime dhe më",
 null
 ],
 [
-65.91,
-67.55,
+10.31,
+11.95,
 "thoshte: natën e mirë, Ajmen. E di çfarë",
 null
 ],
 [
-67.55,
-69.37,
+11.95,
+13.77,
 "dua të them? Isha në qeli, mora",
 null
 ],
 [
-69.37,
-71.23,
+13.77,
+15.63,
 "abdest sërish, fala dy rekate",
 null
 ],
 [
-71.23,
-74.59,
+15.63,
+18.99,
 "dhe thashë: kërkoj faljen Tënde, më",
 null
 ],
 [
-74.59,
-76.45,
+18.99,
+20.85,
 "vjen keq, më vjen keq për njerëzit që i kam lënduar,",
 null
 ],
 [
-76.45,
-78.05,
+20.85,
+22.45,
 "dhe mbi të gjitha më vjen keq që i lëndova",
 null
 ],
 [
-78.05,
-80.13,
+22.45,
+24.53,
 "prindërit e mi, sepse nuk e meritojnë të vijnë",
 null
 ],
 [
-80.13,
-81.39,
+24.53,
+25.79,
 "të më shohin në burg. Ata rritën",
 null
 ],
 [
-81.39,
-82.79,
+25.79,
+27.19,
 "një djalë të mirë, dhe unë jam djalë i mirë,",
 null
 ],
 [
-82.79,
-84.85,
+27.19,
+29.25,
 "por thjesht s'dija të thoja",
 null
 ],
 [
-84.85,
-87.17,
+29.25,
+31.57,
 "jo. Ndonjëherë kur bisedon me Allahun,",
 null
 ],
 [
-87.17,
-89.53,
+31.57,
+33.93,
 "s'ke nevojë të thuash asgjë. Është lutja",
 null
 ],
 [
-89.53,
-93.45,
+33.93,
+37.85,
 "e heshtur me Allahun që bëhet më e zëshmja.",
 null
 ],
 [
-93.45,
-94.91,
+37.85,
+39.31,
 "Dhe kjo ishte situata ime",
 null
 ],
 [
-94.91,
-97.31,
+39.31,
+41.71,
 "në atë moment: lutja e heshtur",
 null
 ],
 [
-97.31,
-99.93,
+41.71,
+44.33,
 "mes teje dhe Allahut bëhet më e zëshmja,",
 null
 ],
 [
-99.93,
-102.27,
+44.33,
+46.67,
 "sepse s'ke nevojë të thuash asgjë. Allahu e di",
 null
 ],
 [
-102.27,
-103.93,
+46.67,
+48.33,
 "çfarë ke në zemër. Ditën kur më në fund",
 null
 ],
 [
-103.93,
-105.93,
+48.33,
+50.33,
 "u lirova, më kujtohet ishte",
 null
 ],
 [
-105.93,
-108.53,
+50.33,
+52.93,
 "vëllai im i madh që erdhi të më marrë,",
 null
 ],
 [
-108.53,
-110.21,
+52.93,
+54.61,
 "dhe kur erdhi vëllai",
 null
 ],
 [
-110.21,
-111.81,
+54.61,
+56.21,
 "të më marrë, nëna s'e dinte,",
 null
 ],
 [
-111.81,
-113.89,
+56.21,
+58.29,
 "nëna s'e dinte që dola nga burgu.",
 null
 ],
 [
-113.89,
-117.17,
+58.29,
+61.57,
 "Shkova direkt të firmosja në shërbimin e provës,",
 null
 ],
 [
-117.17,
-118.89,
+61.57,
+63.29,
 "pastaj direkt",
 null
 ],
 [
-118.89,
-122.11,
+63.29,
+66.51,
 "në shtëpi. Ata u kthyen nga xhumaja,",
 null
 ],
 [
-122.11,
-122.99,
+66.51,
+67.39,
 "dhe kur erdhën në shtëpi,",
 null
 ],
 [
-122.99,
-125.61,
+67.39,
+70.01,
 "u habitën, dhe nëna",
 null
 ],
 [
-125.61,
-127.53,
+70.01,
+71.93,
 "dhe babai filluan të qajnë, u përqafuam,",
 null
 ],
 [
-127.53,
-129.13,
+71.93,
+73.53,
 "dhe nëna gatoi ushqim,",
 null
 ],
 [
-129.13,
-133.07,
+73.53,
+77.47,
 "dhe ishte e lumtur, dhe më kujtohet...",
 null
 ],
 [
-135.45,
-136.85,
+79.85,
+81.25,
 "ajo ishte dita më e bukur.",
 null
 ]
 ],
-"name": "35. Lutja e heshtur në qelinë e burgut"
+"name": "44. Në qeli, më mungonte nëna"
 },
 {
-"id": "MAN3",
+"id": "MAN3_1",
 "page": "islam",
 "srcname": "MAN",
 "src": "src4/MAN3.mp4",
@@ -3855,14 +4169,10 @@ null
 1920,
 1080
 ],
-"dur": 160.1,
-"pieces": [
-[
-235.9,
-396.0
-]
-],
-"style": "box",
+"dur": 80.06,
+"base": "MAN3",
+"ss": 0.0,
+"style": "glitch",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -3877,15 +4187,12 @@ null
 1920,
 800
 ],
-"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
-"music_t": 12,
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 10,
 "zooms": [
 6.62,
 29.75,
-55.46,
-79.71,
-101.89,
-124.15
+55.46
 ],
 "broll": [],
 "stars": false,
@@ -4075,222 +4382,26 @@ null
 ],
 [
 78.01,
-81.07,
+80.01,
 "Por askush nuk do të...",
-null
-],
-[
-81.07,
-83.39,
-"Askush nuk do të punojë, vëlla.",
-null
-],
-[
-83.39,
-85.35,
-"Prandaj",
-null
-],
-[
-85.35,
-87.39,
-"shitja e drogës dhe të qenit korrier",
-null
-],
-[
-87.39,
-90.83,
-"i duket kaq tërheqëse djalit të ri.",
-null
-],
-[
-90.83,
-92.75,
-"Të gjithë e duan Allahun xh.sh.",
-null
-],
-[
-93.91,
-96.65,
-"Por askush nuk do fenë.",
-null
-],
-[
-96.65,
-98.73,
-"Si mund ta duash Allahun xh.sh.",
-null
-],
-[
-99.77,
-101.15,
-"pa e pasur fenë?",
-null
-],
-[
-101.15,
-101.97,
-"Jo, jo, jo.",
-null
-],
-[
-101.97,
-104.19,
-"Tani ka këtë kulturë të sëmurë.",
-null
-],
-[
-104.19,
-105.51,
-"E keni vënë re këtë kulturë?",
-null
-],
-[
-105.51,
-107.17,
-"Vëlla, ti s'e di çfarë kam në zemër.",
-null
-],
-[
-107.17,
-110.33,
-"Imani im është në zemër, vëlla.",
-null
-],
-[
-110.33,
-112.67,
-"Lidhja ime me Allahun xh.sh. është në zemër.",
-null
-],
-[
-112.67,
-115.49,
-"Kjo ideja e zemrës",
-null
-],
-[
-116.77,
-118.45,
-"është shumë helmuese.",
-null
-],
-[
-118.45,
-119.91,
-"Pse? Sepse del në pah, vëlla.",
-null
-],
-[
-119.91,
-120.97,
-"A e di çfarë ka në zemër?",
-null
-],
-[
-120.97,
-121.89,
-"Jo, nuk e di çfarë ka brenda,",
-null
-],
-[
-121.89,
-124.15,
-"por në fakt ai po fshihet.",
-null
-],
-[
-124.15,
-127.79,
-"Po e fsheh hipokrizinë e tij me këtë.",
-null
-],
-[
-127.79,
-131.13,
-"Të gjithë thonë se e duan Pejgamberin.",
-null
-],
-[
-131.13,
-133.93,
-"Por askush nuk do Sunetin e tij.",
-null
-],
-[
-134.95,
-136.37,
-"E duam Xhenetin.",
-null
-],
-[
-136.37,
-139.59,
-"E duam Xhenetin.",
-null
-],
-[
-139.59,
-143.25,
-"Por askush nuk do të vdesë.",
-null
-],
-[
-143.25,
-144.45,
-"Më thoni, vëllezërit e mi,",
-null
-],
-[
-144.45,
-146.83,
-"a është kjo cilësi e burrit?",
-null
-],
-[
-148.26,
-150.28,
-"Nuk është cilësi e burrit.",
-null
-],
-[
-151.64,
-153.48,
-"Burri është realist.",
-null
-],
-[
-154.97,
-158.33,
-"Burri është realist.",
-null
-],
-[
-158.33,
-160.05,
-"Burri është i nderuar.",
 null
 ]
 ],
-"name": "36. I duam gratë, por jo martesën"
+"name": "45. I duam gratë, por jo martesën"
 },
 {
-"id": "HON3",
+"id": "MAN3_2",
 "page": "islam",
-"srcname": "HON",
-"src": "src4/HON3.mp4",
+"srcname": "MAN",
+"src": "src4/MAN3.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 135.0,
-"pieces": [
-[
-263.6,
-398.6
-]
-],
-"style": "srf_two",
+"dur": 79.22,
+"base": "MAN3",
+"ss": 80.88,
+"style": "srf_glow",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -4305,21 +4416,253 @@ null
 1920,
 800
 ],
-"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
-"music_t": 14,
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 16,
 "zooms": [
-6.95,
-31.23,
-53.73,
-77.32,
-100.62,
-123.18
+9.27,
+31.81,
+55.41
 ],
 "broll": [],
 "stars": true,
 "leaks": false,
 "igc": 0,
 "logo": "Seated-Prayer-White-Outline-Transparent.png",
+"units": [
+[
+0.19,
+2.51,
+"Askush nuk do të punojë, vëlla.",
+null
+],
+[
+2.51,
+4.47,
+"Prandaj",
+null
+],
+[
+4.47,
+6.51,
+"shitja e drogës dhe të qenit korrier",
+null
+],
+[
+6.51,
+9.95,
+"i duket kaq tërheqëse djalit të ri.",
+null
+],
+[
+9.95,
+11.87,
+"Të gjithë e duan Allahun xh.sh.",
+null
+],
+[
+13.03,
+15.77,
+"Por askush nuk do fenë.",
+null
+],
+[
+15.77,
+17.85,
+"Si mund ta duash Allahun xh.sh.",
+null
+],
+[
+18.89,
+20.27,
+"pa e pasur fenë?",
+null
+],
+[
+20.27,
+21.09,
+"Jo, jo, jo.",
+null
+],
+[
+21.09,
+23.31,
+"Tani ka këtë kulturë të sëmurë.",
+null
+],
+[
+23.31,
+24.63,
+"E keni vënë re këtë kulturë?",
+null
+],
+[
+24.63,
+26.29,
+"Vëlla, ti s'e di çfarë kam në zemër.",
+null
+],
+[
+26.29,
+29.45,
+"Imani im është në zemër, vëlla.",
+null
+],
+[
+29.45,
+31.79,
+"Lidhja ime me Allahun xh.sh. është në zemër.",
+null
+],
+[
+31.79,
+34.61,
+"Kjo ideja e zemrës",
+null
+],
+[
+35.89,
+37.57,
+"është shumë helmuese.",
+null
+],
+[
+37.57,
+39.03,
+"Pse? Sepse del në pah, vëlla.",
+null
+],
+[
+39.03,
+40.09,
+"A e di çfarë ka në zemër?",
+null
+],
+[
+40.09,
+41.01,
+"Jo, nuk e di çfarë ka brenda,",
+null
+],
+[
+41.01,
+43.27,
+"por në fakt ai po fshihet.",
+null
+],
+[
+43.27,
+46.91,
+"Po e fsheh hipokrizinë e tij me këtë.",
+null
+],
+[
+46.91,
+50.25,
+"Të gjithë thonë se e duan Pejgamberin.",
+null
+],
+[
+50.25,
+53.05,
+"Por askush nuk do Sunetin e tij.",
+null
+],
+[
+54.07,
+55.49,
+"E duam Xhenetin.",
+null
+],
+[
+55.49,
+58.71,
+"E duam Xhenetin.",
+null
+],
+[
+58.71,
+62.37,
+"Por askush nuk do të vdesë.",
+null
+],
+[
+62.37,
+63.57,
+"Më thoni, vëllezërit e mi,",
+null
+],
+[
+63.57,
+65.95,
+"a është kjo cilësi e burrit?",
+null
+],
+[
+67.38,
+69.4,
+"Nuk është cilësi e burrit.",
+null
+],
+[
+70.76,
+72.6,
+"Burri është realist.",
+null
+],
+[
+74.09,
+77.45,
+"Burri është realist.",
+null
+],
+[
+77.45,
+79.17,
+"Burri është i nderuar.",
+null
+]
+],
+"name": "46. Të gjithë e duan Allahun, por askush fenë"
+},
+{
+"id": "HON3_1",
+"page": "islam",
+"srcname": "HON",
+"src": "src4/HON3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 69.67,
+"base": "HON3",
+"ss": 0.0,
+"style": "srf_rise",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+800
+],
+"crop_land": [
+0,
+0,
+1920,
+800
+],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 16,
+"zooms": [
+6.95,
+31.23,
+53.73
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
 "units": [
 [
 0.07,
@@ -4509,213 +4852,256 @@ null
 ],
 [
 67.64,
-70.1,
+69.62,
 "varrosi 7 prej tyre.",
 null
+]
 ],
+"name": "47. Nëna ime erdhi në burg vetëm një herë"
+},
+{
+"id": "HON3_2",
+"page": "islam",
+"srcname": "HON",
+"src": "src4/HON3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 65.09,
+"base": "HON3",
+"ss": 69.91,
+"style": "twotone",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+800
+],
+"crop_land": [
+0,
+0,
+1920,
+800
+],
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 10,
+"zooms": [
+7.41,
+30.71,
+53.27
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
 [
-70.1,
-71.02,
+0.19,
+1.11,
 "Tani,",
 null
 ],
 [
-71.02,
-71.98,
+1.11,
+2.07,
 "a mendon se nëna jote",
 null
 ],
 [
-71.98,
-74.98,
+2.07,
+5.07,
 "dhe babai yt nuk kanë vuajtur, ndoshta nga një abort,",
 null
 ],
 [
-74.98,
-76.2,
+5.07,
+6.29,
 "apo nuk kanë varrosur fëmijë",
 null
 ],
 [
-76.2,
-77.74,
+6.29,
+7.83,
 "për të cilët s'të kanë treguar?",
 null
 ],
 [
-77.74,
-79.56,
+7.83,
+9.65,
 "Vetëm tani në moshë të madhe",
 null
 ],
 [
-79.56,
-81.72,
+9.65,
+11.81,
 "mësova që nëna ime kishte varrosur 7 fëmijë,",
 null
 ],
 [
-81.72,
-82.92,
+11.81,
+13.01,
 "vite më parë,",
 null
 ],
 [
-82.92,
-84.94,
+13.01,
+15.03,
 "kur fola me vëllain tim më të madh.",
 null
 ],
 [
-84.94,
-86.62,
+15.03,
+16.71,
 "Por do t'ju them këtë tani.",
 null
 ],
 [
-86.62,
-88.24,
+16.71,
+18.33,
 "Më kujtohet ndonjëherë i afrohesha",
 null
 ],
 [
-88.24,
-89.64,
+18.33,
+19.73,
 "nënës pa më parë.",
 null
 ],
 [
-89.64,
-90.7,
+19.73,
+20.79,
 "Dhe kjo është diçka",
 null
 ],
 [
-90.7,
-92.82,
+20.79,
+22.91,
 "që u kalon nënave tona nëpër mendje, po,",
 null
 ],
 [
-92.82,
-93.9,
+22.91,
+23.99,
 "dhe baballarëve tanë.",
 null
 ],
 [
-93.9,
-96.48,
+23.99,
+26.57,
 "Më kujtohet një herë",
 null
 ],
 [
-96.48,
-98.42,
+26.57,
+28.51,
 "që ma theu zemrën.",
 null
 ],
 [
-98.42,
-100.62,
+28.51,
+30.71,
 "Më kujtohet, ndërsa nëna po lante enët,",
 null
 ],
 [
-100.62,
-101.66,
+30.71,
+31.75,
 "tha,",
 null
 ],
 [
-101.66,
-102.7,
+31.75,
+32.79,
 "në kurdisht,",
 null
 ],
 [
-102.7,
-106.32,
+32.79,
+36.41,
 "tha: më mjafton, o Zot.",
 null
 ],
 [
-106.32,
-108.9,
+36.41,
+38.99,
 "Më nxirr nga kjo.",
 null
 ],
 [
-108.9,
-111.54,
+38.99,
+41.63,
 "Jam gati të të takoj, o Zot.",
 null
 ],
 [
-111.54,
-113.8,
+41.63,
+43.89,
 "Po pse?",
 null
 ],
 [
-113.8,
-116.04,
+43.89,
+46.13,
 "Për shkak të atyre fëmijëve maskarenj.",
 null
 ],
 [
-116.04,
-118.68,
+46.13,
+48.77,
 "Maskarenjtë që i traumatizuan.",
 null
 ],
 [
-118.68,
-121.3,
+48.77,
+51.39,
 "Kur armiqtë erdhën në oborr,",
 null
 ],
 [
-121.3,
-124.3,
+51.39,
+54.39,
 "u përpoqën ta thyejnë edhe nënën time.",
 null
 ],
 [
-124.3,
-125.74,
+54.39,
+55.83,
 "A është kjo lutje?",
 null
 ],
 [
-125.74,
-128.58,
+55.83,
+58.67,
 "Pavarësisht çfarë bën në jetë,",
 null
 ],
 [
-128.58,
-131.02,
+58.67,
+61.11,
 "nëse nuk e kënaq Allahun xh.sh.,",
 null
 ],
 [
-131.02,
-132.94,
+61.11,
+63.03,
 "nëse nuk i kënaq prindërit,",
 null
 ],
 [
-132.94,
-134.95,
+63.03,
+65.04,
 "do të të kthehet mbrapsht, pasha Allahun.",
 null
 ]
 ],
-"name": "37. Nëna ime erdhi në burg vetëm një herë"
+"name": "48. Nëna ime kishte varrosur 7 fëmijë"
 },
 {
-"id": "ADV4",
+"id": "ADV4_1",
 "page": "islam",
 "srcname": "ADV",
 "src": "src4/ADV4.mp4",
@@ -4723,16 +5109,12 @@ null
 1920,
 1080
 ],
-"dur": 161.2,
-"pieces": [
-[
-506.0,
-667.2
-]
-],
-"style": "glitch",
+"dur": 81.39,
+"base": "ADV4",
+"ss": 0.0,
+"style": "srf_letter",
 "frame": "full",
-"grade": "vivid",
+"grade": "emerald",
 "crop": [
 0,
 0,
@@ -4745,21 +5127,19 @@ null
 1920,
 840
 ],
-"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
-"music_t": 16,
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 18,
 "zooms": [
 6.19,
 28.85,
 51.34,
-74.79,
-99.43,
-124.27
+74.79
 ],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.09,
@@ -4979,216 +5359,259 @@ null
 ],
 [
 79.17,
-81.37,
+81.34,
 "Dhe sot është bërë e kundërta.",
 null
+]
 ],
+"name": "49. Islami nuk është modë"
+},
+{
+"id": "ADV4_2",
+"page": "islam",
+"srcname": "ADV",
+"src": "src4/ADV4.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 80.02,
+"base": "ADV4",
+"ss": 81.18,
+"style": "box",
+"frame": "full",
+"grade": "warm",
+"crop": [
+0,
+0,
+1920,
+840
+],
+"crop_land": [
+0,
+0,
+1920,
+840
+],
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 16,
+"zooms": [
+10.11,
+33.15,
+55.19
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-81.37,
-86.05,
+0.19,
+4.87,
 "Motrat po bëjnë të kundërtën.",
 null
 ],
 [
-86.05,
-87.57,
+4.87,
+6.39,
 "Veshin rroba të gjera,",
 null
 ],
 [
-87.57,
-88.63,
+6.39,
+7.45,
 "por janë xhinse të gjera,",
 null
 ],
 [
-88.63,
-91.37,
+7.45,
+10.19,
 "xhemper i gjerë, bluzë e gjerë.",
 null
 ],
 [
-91.37,
-93.47,
+10.19,
+12.29,
 "Ku ka shkuar hixhabi yt?",
 null
 ],
 [
-93.47,
-95.81,
+12.29,
+14.63,
 "Mendojnë se hixhabi është vetëm shami koke.",
 null
 ],
 [
-95.81,
-96.85,
+14.63,
+15.67,
 "Jo, vëlla.",
 null
 ],
 [
-96.85,
-99.77,
+15.67,
+18.59,
 "Hixhabi yt është gjithçka.",
 null
 ],
 [
-99.77,
-103.61,
+18.59,
+22.43,
 "Karakteri yt, edukata jote, si flet.",
 null
 ],
 [
-103.61,
-105.17,
+22.43,
+23.99,
 "Ky është hixhabi yt.",
 null
 ],
 [
-105.17,
-107.37,
+23.99,
+26.19,
 "Dhe mbi të gjitha, abaja jote.",
 null
 ],
 [
-108.47,
-110.65,
+27.29,
+29.47,
 "Dhe s'e di ku kemi arritur, vëlla.",
 null
 ],
 [
-110.65,
-111.77,
+29.47,
+30.59,
 "Oh, e di çfarë?",
 null
 ],
 [
-111.77,
-112.61,
+30.59,
+31.43,
 "E di çfarë?",
 null
 ],
 [
-112.61,
-114.33,
+31.43,
+33.15,
 "Ky po e tepron tani.",
 null
 ],
 [
-114.33,
-115.19,
+33.15,
+34.01,
 "Po na ngacmon.",
 null
 ],
 [
-115.19,
-117.69,
+34.01,
+35.51,
 "S'më bëhet vonë fare.",
 null
 ],
 [
-117.69,
-119.87,
+36.51,
+38.69,
 "Motrat sot veshin abaja.",
 null
 ],
 [
-119.87,
-121.83,
+38.69,
+40.65,
 "Allahu i bekoftë.",
 null
 ],
 [
-121.83,
-124.87,
+40.65,
+43.69,
 "Por kanë një rrip rreth belit.",
 null
 ],
 [
-124.87,
-127.39,
+43.69,
+46.21,
 "Pse po përpiqesh ta tregosh trupin, o njeri?",
 null
 ],
 [
-127.39,
-129.77,
+46.21,
+48.59,
 "Gruaja që e tregon trupin",
 null
 ],
 [
-129.77,
-134.75,
+48.59,
+53.57,
 "nuk do t'i afrohet Xhenetit as 500 vjet larg, vëlla,",
 null
 ],
 [
-134.75,
-136.61,
+53.57,
+55.43,
 "sepse po e tregon trupin.",
 null
 ],
 [
-136.61,
-138.75,
+55.43,
+57.57,
 "Si të duket?",
 null
 ],
 [
-138.75,
-141.21,
+57.57,
+60.03,
 "Ky është hadith.",
 null
 ],
 [
-141.21,
-145.79,
+60.03,
+64.61,
 "Grua e veshur, por njëkohësisht e zhveshur.",
 null
 ],
 [
-145.79,
-147.43,
+64.61,
+66.25,
 "Çfarë do të thotë kjo, vëlla?",
 null
 ],
 [
-148.92,
-150.76,
+67.74,
+69.58,
 "Grua e veshur me modesti,",
 null
 ],
 [
-150.76,
-153.26,
+69.58,
+72.08,
 "por i duket çdo formë e trupit.",
 null
 ],
 [
-153.26,
-154.5,
+72.08,
+73.32,
 "Për çfarë?",
 null
 ],
 [
-154.5,
-156.36,
+73.32,
+75.18,
 "Kë po mashtron?",
 null
 ],
 [
-157.81,
-159.59,
+76.63,
+78.41,
 "E pastaj ke vëllezër të etur:",
 null
 ],
 [
-159.59,
-161.15,
+78.41,
+79.97,
 "Oh, mashallah, motër.",
 null
 ]
 ],
-"name": "38. Islami nuk është modë"
+"name": "50. Hixhabi yt është gjithçka"
 },
 {
 "id": "PWR3",
@@ -5200,15 +5623,11 @@ null
 1080
 ],
 "dur": 70.2,
-"pieces": [
-[
-434.6,
-504.8
-]
-],
-"style": "srf_glow",
+"base": "PWR3",
+"ss": null,
+"style": "srf_two",
 "frame": "full",
-"grade": "moody",
+"grade": "teal",
 "crop": [
 0,
 0,
@@ -5222,7 +5641,7 @@ null
 1080
 ],
 "music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
-"music_t": 10,
+"music_t": 14,
 "zooms": [
 9.28,
 34.02,
@@ -5415,10 +5834,10 @@ null
 null
 ]
 ],
-"name": "39. Paguan para për të shkuar në Xhehenem"
+"name": "51. Paguan para për të shkuar në Xhehenem"
 },
 {
-"id": "STB3",
+"id": "STB3_1",
 "page": "islam",
 "srcname": "STB",
 "src": "src4/STB3.mp4",
@@ -5426,20 +5845,12 @@ null
 1920,
 1080
 ],
-"dur": 151.8,
-"pieces": [
-[
-352.6,
-403.6
-],
-[
-417.0,
-517.8
-]
-],
-"style": "srf_rise",
+"dur": 74.67,
+"base": "STB3",
+"ss": 0.0,
+"style": "glitch",
 "frame": "full",
-"grade": "golden",
+"grade": "vivid",
 "crop": [
 0,
 0,
@@ -5453,11 +5864,8 @@ null
 1080
 ],
 "music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
-"music_t": 12,
-"zooms": [
-117.02,
-143.2
-],
+"music_t": 10,
+"zooms": [],
 "broll": [],
 "stars": true,
 "leaks": false,
@@ -5688,258 +6096,300 @@ null
 ],
 [
 72.35,
-74.65,
+74.62,
 "me defibrilatorin, nuk po kthehesh.",
 null
+]
 ],
+"name": "52. Mjeku shënoi orën e vdekjes sime"
+},
+{
+"id": "STB3_2",
+"page": "islam",
+"srcname": "STB",
+"src": "src4/STB3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 77.06,
+"base": "STB3",
+"ss": 74.74,
+"style": "srf_glow",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 12,
+"zooms": [
+42.28,
+68.46
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-74.65,
-76.35,
+0.0,
+1.61,
 "Pra, mjeku e shikoi orën",
 null
 ],
 [
-76.35,
-78.29,
+1.61,
+3.55,
 "si orën e vdekjes, vallahi,",
 null
 ],
 [
-78.29,
-80.03,
+3.55,
+5.29,
 "dhe ma vuri çarçafin mbi kokë,",
 null
 ],
 [
-80.03,
-81.45,
+5.29,
+6.71,
 "dhe po dilte",
 null
 ],
 [
-81.45,
-82.49,
+6.71,
+7.75,
 "nga dhoma për t'i njoftuar",
 null
 ],
 [
-82.49,
-86.41,
+7.75,
+11.67,
 "nënën, babanë, vëllezërit, shokët",
 null
 ],
 [
-86.41,
-89.43,
+11.67,
+14.69,
 "që Ajmeni ka vdekur. Pak para se",
 null
 ],
 [
-89.43,
-91.95,
+14.69,
+17.21,
 "të dilte nga dhoma, makina u rikthye:",
 null
 ],
 [
-91.95,
-94.63,
+17.21,
+19.89,
 "bip, bip. Kjo është mëshirë nga Allahu",
 null
 ],
 [
-94.63,
-96.71,
+19.89,
+21.97,
 "subhanehu ve teala. Kjo tregon",
 null
 ],
 [
-96.71,
-99.69,
+21.97,
+24.95,
 "që makineritë e kësaj dunjaje, e kësaj bote,",
 null
 ],
 [
-99.69,
-102.01,
+24.95,
+27.27,
 "nuk mund të të kthejnë në jetë. Është Allahu",
 null
 ],
 [
-102.01,
-103.05,
+27.27,
+28.31,
 "ai që të kthen në jetë.",
 null
 ],
 [
-103.05,
-104.61,
+28.31,
+29.87,
 "Dhe ky mjek nuk ishte musliman,",
 null
 ],
 [
-104.61,
-106.79,
+29.87,
+32.05,
 "jo, as i krishterë, nuk beson në Zot,",
 null
 ],
 [
-106.79,
-109.53,
+32.05,
+34.79,
 "por kjo ia hapi sytë. Tha:",
 null
 ],
 [
-109.53,
-111.71,
+34.79,
+36.97,
 "në 40 vjet si mjek",
 null
 ],
 [
-111.71,
-114.07,
+36.97,
+39.33,
 "s'kam parë kurrë diçka të tillë. E morën",
 null
 ],
 [
-114.07,
-115.56,
+39.33,
+40.82,
 "nënën time, morën motrën time të vogël,",
 null
 ],
 [
-115.56,
-117.22,
+40.82,
+42.48,
 "dhe erdhën në spital.",
 null
 ],
 [
-117.22,
-119.76,
+42.48,
+45.02,
 "Pas një operacioni 18-orësh,",
 null
 ],
 [
-119.76,
-120.56,
+45.02,
+45.82,
 "isha i lidhur në aparate",
 null
 ],
 [
-120.56,
-122.48,
+45.82,
+47.74,
 "për nëntë ditë.",
 null
 ],
 [
-122.48,
-124.72,
+47.74,
+49.98,
 "Kur u zgjova, më kujtohet që u frikësova.",
 null
 ],
 [
-124.72,
-125.8,
+49.98,
+51.06,
 "Më kujtohet kur u zgjova",
 null
 ],
 [
-125.8,
-126.84,
+51.06,
+52.1,
 "i thashë mjekut,",
 null
 ],
 [
-126.84,
-128.28,
+52.1,
+53.54,
 "i thashë infermieres:",
 null
 ],
 [
-128.28,
-129.5,
+53.54,
+54.76,
 "shko thirre mjekun,",
 null
 ],
 [
-129.5,
-132.0,
+54.76,
+57.26,
 "ka harruar diçka në barkun tim,",
 null
 ],
 [
-132.0,
-133.04,
+57.26,
+58.3,
 "çfarë po bëni?",
 null
 ],
 [
-133.04,
-134.12,
+58.3,
+59.38,
 "Dhe pastaj më thanë:",
 null
 ],
 [
-134.12,
-135.92,
+59.38,
+61.18,
 "Ajmen, tani për tani do të jetosh",
 null
 ],
 [
-135.92,
-138.24,
+61.18,
+63.5,
 "me këtë për pak kohë,",
 null
 ],
 [
-138.24,
-140.62,
+63.5,
+65.88,
 "e pastaj do të shohim nëse",
 null
 ],
 [
-140.62,
-141.94,
+65.88,
+67.2,
 "mund ta kthejmë",
 null
 ],
 [
-141.94,
-143.14,
+67.2,
+68.4,
 "dhe të bëhesh si më parë.",
 null
 ],
 [
-143.14,
-143.98,
+68.4,
+69.24,
 "Pra, aktualisht jetoj",
 null
 ],
 [
-143.98,
-145.36,
+69.24,
+70.62,
 "me një qese në bark.",
 null
 ],
 [
-145.36,
-148.08,
+70.62,
+73.34,
 "Pra, këtu e kam një qese,",
 null
 ],
 [
-148.08,
-151.06,
+73.34,
+76.32,
 "që do të thotë se nuk shkoj në tualet",
 null
 ],
 [
-151.06,
-151.75,
+76.32,
+77.01,
 "për nevojë të madhe.",
 null
 ]
 ],
-"name": "40. Mjeku shënoi orën e vdekjes sime"
+"name": "53. Mjeku më shpalli të vdekur"
 },
 {
 "id": "MAN4",
@@ -5951,13 +6401,9 @@ null
 1080
 ],
 "dur": 100.7,
-"pieces": [
-[
-397.4,
-498.1
-]
-],
-"style": "twotone",
+"base": "MAN4",
+"ss": null,
+"style": "srf_rise",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -5972,8 +6418,8 @@ null
 1920,
 800
 ],
-"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
-"music_t": 18,
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 10,
 "zooms": [
 8.88,
 32.23,
@@ -5984,7 +6430,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.1,
@@ -6227,7 +6673,7 @@ null
 null
 ]
 ],
-"name": "41. Ky ymet vuan nga mungesa e burrave"
+"name": "54. Ky ymet vuan nga mungesa e burrave"
 },
 {
 "id": "PWR4",
@@ -6239,15 +6685,11 @@ null
 1080
 ],
 "dur": 92.1,
-"pieces": [
-[
-598.9,
-691.0
-]
-],
-"style": "srf_letter",
+"base": "PWR4",
+"ss": null,
+"style": "twotone",
 "frame": "full",
-"grade": "emerald",
+"grade": "rich",
 "crop": [
 0,
 0,
@@ -6260,8 +6702,8 @@ null
 1920,
 1080
 ],
-"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
-"music_t": 16,
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 18,
 "zooms": [
 9.09,
 31.37,
@@ -6269,10 +6711,10 @@ null
 80.06
 ],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.17,
@@ -6521,7 +6963,7 @@ null
 null
 ]
 ],
-"name": "42. Milionerët që blejnë në Primark"
+"name": "55. Milionerët që blejnë në Primark"
 },
 {
 "id": "STB4",
@@ -6533,15 +6975,11 @@ null
 1080
 ],
 "dur": 105.2,
-"pieces": [
-[
-518.0,
-623.2
-]
-],
-"style": "box",
+"base": "STB4",
+"ss": null,
+"style": "srf_letter",
 "frame": "full",
-"grade": "warm",
+"grade": "emerald",
 "crop": [
 0,
 0,
@@ -6554,8 +6992,8 @@ null
 1920,
 1080
 ],
-"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
-"music_t": 10,
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 14,
 "zooms": [
 9.68,
 33.26,
@@ -6563,10 +7001,10 @@ null
 85.74
 ],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-White-Transparent.png",
 "units": [
 [
 0.0,
@@ -6965,7 +7403,7 @@ null
 null
 ]
 ],
-"name": "43. Armiqtë e mi u bënë vëllezërit e mi"
+"name": "56. Armiqtë e mi u bënë vëllezërit e mi"
 },
 {
 "id": "PWR5",
@@ -6977,15 +7415,11 @@ null
 1080
 ],
 "dur": 72.9,
-"pieces": [
-[
-691.7,
-764.6
-]
-],
-"style": "srf_two",
+"base": "PWR5",
+"ss": null,
+"style": "box",
 "frame": "full",
-"grade": "teal",
+"grade": "warm",
 "crop": [
 0,
 0,
@@ -6998,8 +7432,8 @@ null
 1920,
 1080
 ],
-"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
-"music_t": 10,
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 12,
 "zooms": [
 7.48,
 31.1,
@@ -7009,7 +7443,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.04,
@@ -7240,7 +7674,7 @@ null
 null
 ]
 ],
-"name": "44. Kodi sekret i jetës: 2-4-4-3-4"
+"name": "57. Kodi sekret i jetës: 2-4-4-3-4"
 },
 {
 "id": "STB5",
@@ -7252,15 +7686,11 @@ null
 1080
 ],
 "dur": 104.75,
-"pieces": [
-[
-623.3,
-728.05
-]
-],
-"style": "glitch",
+"base": "STB5",
+"ss": null,
+"style": "srf_two",
 "frame": "full",
-"grade": "vivid",
+"grade": "teal",
 "crop": [
 0,
 0,
@@ -7273,18 +7703,18 @@ null
 1920,
 1080
 ],
-"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
-"music_t": 10,
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 18,
 "zooms": [
 12.42,
 34.58,
 61.0
 ],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.26,
@@ -7557,10 +7987,10 @@ null
 null
 ]
 ],
-"name": "45. Nëna jonë u kthye te Allahu"
+"name": "58. Nëna jonë u kthye te Allahu"
 },
 {
-"id": "PWR6",
+"id": "PWR6_1",
 "page": "islam",
 "srcname": "PWR",
 "src": "src4/PWR6.mp4",
@@ -7568,16 +7998,12 @@ null
 1920,
 1080
 ],
-"dur": 123.0,
-"pieces": [
-[
-765.0,
-888.0
-]
-],
-"style": "srf_glow",
+"dur": 66.75,
+"base": "PWR6",
+"ss": 0.0,
+"style": "glitch",
 "frame": "full",
-"grade": "moody",
+"grade": "vivid",
 "crop": [
 0,
 0,
@@ -7590,19 +8016,17 @@ null
 1920,
 1080
 ],
-"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
-"music_t": 16,
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 12,
 "zooms": [
 7.74,
-32.32,
-66.4,
-89.48
+32.32
 ],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-White-Transparent.png",
 "units": [
 [
 0.08,
@@ -7774,183 +8198,225 @@ null
 ],
 [
 62.82,
-67.3,
+66.7,
 "është përmes tatuazheve që i shkruajnë vetë.",
 null
+]
 ],
+"name": "59. Gjithçka në dunja të thyen zemrën"
+},
+{
+"id": "PWR6_2",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR6.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 55.89,
+"base": "PWR6",
+"ss": 67.11,
+"style": "srf_glow",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 14,
+"zooms": [
+7.81,
+30.97
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
 [
-67.3,
-69.14,
+0.19,
+2.03,
 "Vëllezërit e mi duan ta ndjekin Perëndimin",
 null
 ],
 [
-69.14,
-73.08,
+2.03,
+5.97,
 "dhe modën e Perëndimit e të bëjnë tatuazhe.",
 null
 ],
 [
-73.08,
-74.86,
+5.97,
+7.75,
 "Vëllai im ka një makinë të bukur.",
 null
 ],
 [
-74.86,
-75.68,
+7.75,
+8.57,
 "Allahu e bekoftë.",
 null
 ],
 [
-75.68,
-77.58,
+8.57,
+10.47,
 "Vëllai im, a mund ta nënshkruaj",
 null
 ],
 [
-77.58,
-79.74,
+10.47,
+12.63,
 "makinën tënde duke e gërvishtur?",
 null
 ],
 [
-79.74,
-80.86,
+12.63,
+13.75,
 "A më lejohet ta bëj këtë?",
 null
 ],
 [
-80.86,
-82.56,
+13.75,
+15.45,
 "Jo, vëlla. E porositur, vëlla.",
 null
 ],
 [
-82.56,
-83.7,
+15.45,
+16.59,
 "Më ka kushtuar, vëlla.",
 null
 ],
 [
-83.7,
-86.7,
+16.59,
+19.59,
 "Të ka kushtuar shumë para.",
 null
 ],
 [
-86.7,
-88.18,
+19.59,
+21.07,
 "Atëherë pse ia bën këtë trupit tënd",
 null
 ],
 [
-88.18,
-90.5,
+21.07,
+23.39,
 "që nuk të përket ty?",
 null
 ],
 [
-90.5,
-91.9,
+23.39,
+24.79,
 "Vëllezërit tani duan vathë",
 null
 ],
 [
-91.9,
-94.06,
+24.79,
+26.95,
 "që imitojnë gratë.",
 null
 ],
 [
-94.06,
-95.6,
+26.95,
+28.49,
 "Tatuazhe.",
 null
 ],
 [
-95.6,
-98.92,
+28.49,
+31.81,
 "Vëllai sot madje e ngjyros flokët.",
 null
 ],
 [
-98.92,
-100.44,
+31.81,
+33.33,
 "Çfarë vjen më pas, po?",
 null
 ],
 [
-100.44,
-101.68,
+33.33,
+34.57,
 "Çfarë vjen më pas?",
 null
 ],
 [
-101.68,
-105.9,
+34.57,
+38.79,
 "Cilën modë po ndjek me rrobat e ngushta?",
 null
 ],
 [
-105.9,
-107.04,
+38.79,
+39.93,
 "Djali shkon në palestër",
 null
 ],
 [
-107.04,
-108.12,
+39.93,
+41.01,
 "me rrobat më të ngushta.",
 null
 ],
 [
-108.12,
-109.04,
+41.01,
+41.93,
 "Allahu e bekoftë.",
 null
 ],
 [
-109.04,
-110.22,
+41.93,
+43.11,
 "S'mund as të lëvizë.",
 null
 ],
 [
-110.22,
-111.98,
+43.11,
+44.87,
 "Më ka kushtuar, vëlla.",
 null
 ],
 [
-113.81,
-115.91,
+46.7,
+48.8,
 "Por atë batanije, atë batanije",
 null
 ],
 [
-115.91,
-118.49,
+48.8,
+51.38,
 "që peshon më pak se 5 kg për sabah,",
 null
 ],
 [
-118.49,
-120.21,
+51.38,
+53.1,
 "s'mund ta ngresh dot.",
 null
 ],
 [
-121.47,
-122.95,
+54.36,
+55.84,
 "Vëlla, 120 kg në stol i ngre.",
 null
 ]
 ],
-"name": "46. Gjithçka në dunja të thyen zemrën"
+"name": "60. Trupi yt është emanet"
 },
 {
-"id": "STB6",
+"id": "STB6_1",
 "page": "islam",
 "srcname": "STB",
 "src": "src4/STB6.mp4",
@@ -7958,13 +8424,9 @@ null
 1920,
 1080
 ],
-"dur": 112.8,
-"pieces": [
-[
-728.1,
-840.9
-]
-],
+"dur": 58.57,
+"base": "STB6",
+"ss": 0.0,
 "style": "srf_rise",
 "frame": "full",
 "grade": "golden",
@@ -7980,19 +8442,17 @@ null
 1920,
 1080
 ],
-"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
-"music_t": 16,
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 18,
 "zooms": [
 8.5,
-34.76,
-58.22,
-84.64
+34.76
 ],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.04,
@@ -8092,209 +8552,25 @@ null
 ],
 [
 56.2,
-59.1,
+58.52,
 "dhe më tha: a më ke harruar, Ajmen?",
-null
-],
-[
-59.1,
-60.24,
-"Dhe unë po afrohem,",
-null
-],
-[
-60.24,
-61.28,
-"por sa herë që afrohem,",
-null
-],
-[
-61.28,
-62.78,
-"ajo largohet, larg, larg, larg.",
-null
-],
-[
-62.78,
-64.52,
-"Dhe nuk ia shoh dot fytyrën.",
-null
-],
-[
-64.52,
-66.06,
-"Fytyra e saj është vetëm dritë.",
-null
-],
-[
-66.06,
-67.4,
-"Nuk ia shoh dot fytyrën,",
-null
-],
-[
-67.4,
-69.56,
-"por po përpiqem të vrapoj drejt saj.",
-null
-],
-[
-69.56,
-73.14,
-"Ajo thjesht po tërhiqet, sikur po largohet.",
-null
-],
-[
-73.14,
-76.24,
-"A e di çfarë më kujtoi?",
-null
-],
-[
-76.24,
-79.06,
-"Ndonjëherë harroj të bëj dua për të.",
-null
-],
-[
-81.42,
-82.72,
-"Prandaj erdhi në ëndërr",
-null
-],
-[
-82.72,
-85.24,
-"e më tha: Ajmen, a më ke harruar?",
-null
-],
-[
-87.8,
-89.24,
-"Vallahi, do të vijë një kohë",
-null
-],
-[
-89.24,
-91.06,
-"kur do të dëshirosh të kishe",
-null
-],
-[
-91.06,
-92.42,
-"një telefonatë nga babai,",
-null
-],
-[
-92.42,
-93.8,
-"një telefonatë nga nëna,",
-null
-],
-[
-93.8,
-95.26,
-"vetëm që të përgjigjesh e të thuash:",
-null
-],
-[
-95.26,
-96.32,
-"po, mama, po, babi.",
-null
-],
-[
-96.32,
-97.08,
-"Çfarë do?",
-null
-],
-[
-97.08,
-98.52,
-"Ku do që të shkoj për ty?",
-null
-],
-[
-98.52,
-99.8,
-"Çfarë do që të të sjell?",
-null
-],
-[
-99.8,
-101.02,
-"Në cilin dyqan do",
-null
-],
-[
-101.02,
-101.88,
-"që të shkoj, mama?",
-null
-],
-[
-101.88,
-102.96,
-"Më thuaj çfarë do,",
-null
-],
-[
-102.96,
-103.88,
-"do të shkoj ta bëj.",
-null
-],
-[
-103.88,
-105.32,
-"E sheh, unë nuk e marr më atë telefonatë.",
-null
-],
-[
-105.32,
-107.32,
-"Nëna ime ka ikur.",
-null
-],
-[
-107.32,
-109.08,
-"Respektoji, respektoji prindërit.",
-null
-],
-[
-109.08,
-110.28,
-"Dhe Kurani thotë se nuk guxon",
-null
-],
-[
-110.28,
-112.75,
-"t'u thuash prindërve as \"of\".",
 null
 ]
 ],
-"name": "47. A më ke harruar, Ajmen?"
+"name": "61. A më ke harruar, Ajmen?"
 },
 {
-"id": "PWR7",
+"id": "STB6_2",
 "page": "islam",
-"srcname": "PWR",
-"src": "src4/PWR7.mp4",
+"srcname": "STB",
+"src": "src4/STB6.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 94.1,
-"pieces": [
-[
-952.2,
-1046.3
-]
-],
+"dur": 53.89,
+"base": "STB6",
+"ss": 58.91,
 "style": "twotone",
 "frame": "full",
 "grade": "rich",
@@ -8310,8 +8586,230 @@ null
 1920,
 1080
 ],
-"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
-"music_t": 10,
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 14,
+"zooms": [
+6.85,
+37.43
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
+[
+0.19,
+1.33,
+"Dhe unë po afrohem,",
+null
+],
+[
+1.33,
+2.37,
+"por sa herë që afrohem,",
+null
+],
+[
+2.37,
+3.87,
+"ajo largohet, larg, larg, larg.",
+null
+],
+[
+3.87,
+5.61,
+"Dhe nuk ia shoh dot fytyrën.",
+null
+],
+[
+5.61,
+7.15,
+"Fytyra e saj është vetëm dritë.",
+null
+],
+[
+7.15,
+8.49,
+"Nuk ia shoh dot fytyrën,",
+null
+],
+[
+8.49,
+10.65,
+"por po përpiqem të vrapoj drejt saj.",
+null
+],
+[
+10.65,
+14.23,
+"Ajo thjesht po tërhiqet, sikur po largohet.",
+null
+],
+[
+14.23,
+17.33,
+"A e di çfarë më kujtoi?",
+null
+],
+[
+17.33,
+20.15,
+"Ndonjëherë harroj të bëj dua për të.",
+null
+],
+[
+22.51,
+23.81,
+"Prandaj erdhi në ëndërr",
+null
+],
+[
+23.81,
+26.33,
+"e më tha: Ajmen, a më ke harruar?",
+null
+],
+[
+28.89,
+30.33,
+"Vallahi, do të vijë një kohë",
+null
+],
+[
+30.33,
+32.15,
+"kur do të dëshirosh të kishe",
+null
+],
+[
+32.15,
+33.51,
+"një telefonatë nga babai,",
+null
+],
+[
+33.51,
+34.89,
+"një telefonatë nga nëna,",
+null
+],
+[
+34.89,
+36.35,
+"vetëm që të përgjigjesh e të thuash:",
+null
+],
+[
+36.35,
+37.41,
+"po, mama, po, babi.",
+null
+],
+[
+37.41,
+38.17,
+"Çfarë do?",
+null
+],
+[
+38.17,
+39.61,
+"Ku do që të shkoj për ty?",
+null
+],
+[
+39.61,
+40.89,
+"Çfarë do që të të sjell?",
+null
+],
+[
+40.89,
+42.11,
+"Në cilin dyqan do",
+null
+],
+[
+42.11,
+42.97,
+"që të shkoj, mama?",
+null
+],
+[
+42.97,
+44.05,
+"Më thuaj çfarë do,",
+null
+],
+[
+44.05,
+44.97,
+"do të shkoj ta bëj.",
+null
+],
+[
+44.97,
+46.41,
+"E sheh, unë nuk e marr më atë telefonatë.",
+null
+],
+[
+46.41,
+48.41,
+"Nëna ime ka ikur.",
+null
+],
+[
+48.41,
+50.17,
+"Respektoji, respektoji prindërit.",
+null
+],
+[
+50.17,
+51.37,
+"Dhe Kurani thotë se nuk guxon",
+null
+],
+[
+51.37,
+53.84,
+"t'u thuash prindërve as \"of\".",
+null
+]
+],
+"name": "62. Nëna ime erdhi në ëndërr"
+},
+{
+"id": "PWR7",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR7.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 94.1,
+"base": "PWR7",
+"ss": null,
+"style": "srf_letter",
+"frame": "full",
+"grade": "emerald",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 18,
 "zooms": [
 6.35
 ],
@@ -8526,10 +9024,10 @@ null
 null
 ]
 ],
-"name": "48. Fillo ndryshimin nga shtëpia jote"
+"name": "63. Fillo ndryshimin nga shtëpia jote"
 },
 {
-"id": "STB7",
+"id": "STB7_1",
 "page": "islam",
 "srcname": "STB",
 "src": "src4/STB7.mp4",
@@ -8537,16 +9035,12 @@ null
 1920,
 1080
 ],
-"dur": 116.4,
-"pieces": [
-[
-841.6,
-958.0
-]
-],
-"style": "srf_letter",
+"dur": 57.78,
+"base": "STB7",
+"ss": 0.0,
+"style": "box",
 "frame": "full",
-"grade": "emerald",
+"grade": "warm",
 "crop": [
 0,
 0,
@@ -8559,13 +9053,11 @@ null
 1920,
 1080
 ],
-"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
-"music_t": 18,
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 14,
 "zooms": [
 13.44,
-43.02,
-67.3,
-90.66
+43.02
 ],
 "broll": [],
 "stars": true,
@@ -8773,260 +9265,28 @@ null
 ],
 [
 56.6,
-57.76,
+57.73,
 "Kam nevojë për familje.",
-null
-],
-[
-57.76,
-58.84,
-"Dhe Allahu ma dha.",
-null
-],
-[
-58.84,
-60.72,
-"Fillimi ishte shumë i vështirë.",
-null
-],
-[
-60.72,
-62.52,
-"Nuk do të gënjej. Të jesh njerk,",
-null
-],
-[
-62.52,
-64.36,
-"dhe s'më pëlqen fjala njerk.",
-null
-],
-[
-64.36,
-65.26,
-"Më pëlqen të them:",
-null
-],
-[
-65.26,
-67.36,
-"jam thjesht një baba që doli në krah.",
-null
-],
-[
-67.36,
-68.84,
-"Nuk jam njerk, e kupton?",
-null
-],
-[
-68.84,
-71.36,
-"Bëra diçka që një burrë tjetër s'mundi ta bënte.",
-null
-],
-[
-71.36,
-72.5,
-"Dhe jam mirënjohës për këtë.",
-null
-],
-[
-72.5,
-73.68,
-"Jam i lumtur për këtë.",
-null
-],
-[
-73.68,
-76.6,
-"Vendimi më i keq që ka marrë Ahi Ajmeni?",
-null
-],
-[
-76.6,
-77.5,
-"Të shkoj në burg.",
-null
-],
-[
-77.5,
-79.08,
-"Për këtë pendohem.",
-null
-],
-[
-79.08,
-80.22,
-"Dhe vendimi më i mirë?",
-null
-],
-[
-80.22,
-81.3,
-"Martesa.",
-null
-],
-[
-81.3,
-82.2,
-"Martesa.",
-null
-],
-[
-82.2,
-83.1,
-"Kurrë s'kam...",
-null
-],
-[
-83.1,
-84.74,
-"Komenti më i mirë dhe më i keq",
-null
-],
-[
-84.74,
-86.44,
-"që ka marrë ndonjëherë Ahi Ajmeni?",
-null
-],
-[
-86.44,
-88.84,
-"Më kujtohet një burrë.",
-null
-],
-[
-88.84,
-90.82,
-"Erdhi tek unë, më pa në një kafene.",
-null
-],
-[
-90.82,
-92.1,
-"Erdhi, më përqafoi",
-null
-],
-[
-92.1,
-93.16,
-"e të tjera.",
-null
-],
-[
-93.16,
-93.9,
-"Më tha: vëlla,",
-null
-],
-[
-93.9,
-94.72,
-"vetëm të ta di,",
-null
-],
-[
-94.72,
-97.58,
-"vajza ime 12-vjeçare e vuri hixhabin",
-null
-],
-[
-97.58,
-98.34,
-"për shkak teje.",
-null
-],
-[
-98.34,
-99.46,
-"Dhe kjo më bëri shumë të lumtur.",
-null
-],
-[
-99.46,
-101.64,
-"Tha: por s'është kjo ajo që dua të them.",
-null
-],
-[
-101.64,
-103.0,
-"Kjo nuk është, kjo",
-null
-],
-[
-103.0,
-104.48,
-"nuk është, kjo është gjëja më e vogël.",
-null
-],
-[
-104.48,
-106.0,
-"Tha: për shkak të vajzës sime,",
-null
-],
-[
-106.0,
-109.3,
-"tani edhe gruaja ime filloi ta mbajë hixhabin.",
-null
-],
-[
-109.3,
-110.56,
-"Unë s'jam këtu ta udhëzoj askënd.",
-null
-],
-[
-110.56,
-111.7,
-"Udhëzimi vjen nga Allahu.",
-null
-],
-[
-111.7,
-112.84,
-"Jam këtu vetëm të të them:",
-null
-],
-[
-112.84,
-114.68,
-"bëji bazat e Islamit",
-null
-],
-[
-114.68,
-116.35,
-"dhe pjesën tjetër lëria Allahut.",
 null
 ]
 ],
-"name": "49. Një baba që doli në krah"
+"name": "64. Një baba që doli në krah"
 },
 {
-"id": "PWR8",
+"id": "STB7_2",
 "page": "islam",
-"srcname": "PWR",
-"src": "src4/PWR8.mp4",
+"srcname": "STB",
+"src": "src4/STB7.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 110.4,
-"pieces": [
-[
-1075.8,
-1186.2
-]
-],
-"style": "box",
+"dur": 58.75,
+"base": "STB7",
+"ss": 57.65,
+"style": "srf_two",
 "frame": "full",
-"grade": "warm",
+"grade": "teal",
 "crop": [
 0,
 0,
@@ -9039,14 +9299,284 @@ null
 1920,
 1080
 ],
-"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
-"music_t": 16,
-"zooms": [],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 14,
+"zooms": [
+6.65,
+30.73
+],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
 "logo": "Seated-Prayer-White-Transparent.png",
+"units": [
+[
+0.11,
+1.19,
+"Dhe Allahu ma dha.",
+null
+],
+[
+1.19,
+3.07,
+"Fillimi ishte shumë i vështirë.",
+null
+],
+[
+3.07,
+4.87,
+"Nuk do të gënjej. Të jesh njerk,",
+null
+],
+[
+4.87,
+6.71,
+"dhe s'më pëlqen fjala njerk.",
+null
+],
+[
+6.71,
+7.61,
+"Më pëlqen të them:",
+null
+],
+[
+7.61,
+9.71,
+"jam thjesht një baba që doli në krah.",
+null
+],
+[
+9.71,
+11.19,
+"Nuk jam njerk, e kupton?",
+null
+],
+[
+11.19,
+13.71,
+"Bëra diçka që një burrë tjetër s'mundi ta bënte.",
+null
+],
+[
+13.71,
+14.85,
+"Dhe jam mirënjohës për këtë.",
+null
+],
+[
+14.85,
+16.03,
+"Jam i lumtur për këtë.",
+null
+],
+[
+16.03,
+18.95,
+"Vendimi më i keq që ka marrë Ahi Ajmeni?",
+null
+],
+[
+18.95,
+19.85,
+"Të shkoj në burg.",
+null
+],
+[
+19.85,
+21.43,
+"Për këtë pendohem.",
+null
+],
+[
+21.43,
+22.57,
+"Dhe vendimi më i mirë?",
+null
+],
+[
+22.57,
+23.65,
+"Martesa.",
+null
+],
+[
+23.65,
+24.55,
+"Martesa.",
+null
+],
+[
+24.55,
+25.45,
+"Kurrë s'kam...",
+null
+],
+[
+25.45,
+27.09,
+"Komenti më i mirë dhe më i keq",
+null
+],
+[
+27.09,
+28.79,
+"që ka marrë ndonjëherë Ahi Ajmeni?",
+null
+],
+[
+28.79,
+31.19,
+"Më kujtohet një burrë.",
+null
+],
+[
+31.19,
+33.17,
+"Erdhi tek unë, më pa në një kafene.",
+null
+],
+[
+33.17,
+34.45,
+"Erdhi, më përqafoi",
+null
+],
+[
+34.45,
+35.51,
+"e të tjera.",
+null
+],
+[
+35.51,
+36.25,
+"Më tha: vëlla,",
+null
+],
+[
+36.25,
+37.07,
+"vetëm të ta di,",
+null
+],
+[
+37.07,
+39.93,
+"vajza ime 12-vjeçare e vuri hixhabin",
+null
+],
+[
+39.93,
+40.69,
+"për shkak teje.",
+null
+],
+[
+40.69,
+41.81,
+"Dhe kjo më bëri shumë të lumtur.",
+null
+],
+[
+41.81,
+43.99,
+"Tha: por s'është kjo ajo që dua të them.",
+null
+],
+[
+43.99,
+45.35,
+"Kjo nuk është, kjo",
+null
+],
+[
+45.35,
+46.83,
+"nuk është, kjo është gjëja më e vogël.",
+null
+],
+[
+46.83,
+48.35,
+"Tha: për shkak të vajzës sime,",
+null
+],
+[
+48.35,
+51.65,
+"tani edhe gruaja ime filloi ta mbajë hixhabin.",
+null
+],
+[
+51.65,
+52.91,
+"Unë s'jam këtu ta udhëzoj askënd.",
+null
+],
+[
+52.91,
+54.05,
+"Udhëzimi vjen nga Allahu.",
+null
+],
+[
+54.05,
+55.19,
+"Jam këtu vetëm të të them:",
+null
+],
+[
+55.19,
+57.03,
+"bëji bazat e Islamit",
+null
+],
+[
+57.03,
+58.7,
+"dhe pjesën tjetër lëria Allahut.",
+null
+]
+],
+"name": "65. S'jam njerk, jam një baba që doli në krah"
+},
+{
+"id": "PWR8",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR8.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 110.4,
+"base": "PWR8",
+"ss": null,
+"style": "glitch",
+"frame": "full",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 18,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.11,
@@ -9295,10 +9825,10 @@ null
 null
 ]
 ],
-"name": "50. Ku ishit për të rinjtë?"
+"name": "66. Ku ishit për të rinjtë?"
 },
 {
-"id": "STB8",
+"id": "STB8_1",
 "page": "islam",
 "srcname": "STB",
 "src": "src4/STB8.mp4",
@@ -9306,16 +9836,12 @@ null
 1920,
 1080
 ],
-"dur": 141.4,
-"pieces": [
-[
-1036.6,
-1178.0
-]
-],
-"style": "srf_two",
+"dur": 70.75,
+"base": "STB8",
+"ss": 0.0,
+"style": "srf_glow",
 "frame": "full",
-"grade": "teal",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -9328,14 +9854,14 @@ null
 1920,
 1080
 ],
-"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
-"music_t": 14,
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 10,
 "zooms": [],
 "broll": [],
-"stars": false,
+"stars": true,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.02,
@@ -9531,206 +10057,28 @@ null
 ],
 [
 68.16,
-71.0,
+70.7,
 "qëllimet e drejta? A po bëj...",
-null
-],
-[
-72.22,
-74.42,
-"Kam frikë. Kemi një betejë brenda vetes,",
-null
-],
-[
-74.42,
-75.66,
-"dhe nuk e di ku po shkoj,",
-null
-],
-[
-75.66,
-77.82,
-"por të paktën mund të lë diçka",
-null
-],
-[
-77.82,
-80.22,
-"me të cilën njerëzit të më kujtojnë për mirë,",
-null
-],
-[
-80.22,
-81.78,
-"dhe të bëjnë dua për mua,",
-null
-],
-[
-81.78,
-83.56,
-"e pjesën tjetër ia lë Allahut, sepse vetëm",
-null
-],
-[
-83.56,
-86.16,
-"me mëshirën e Allahut do të",
-null
-],
-[
-86.16,
-88.02,
-"hyjmë në Xhenet. Por kam frikë, s'e",
-null
-],
-[
-88.02,
-91.0,
-"di. E di që është pothuajse e pamundur të zgjedhësh,",
-null
-],
-[
-91.0,
-92.2,
-"por cili është ai ajet",
-null
-],
-[
-92.2,
-97.74,
-"që të prek më shumë? I preferuari im:",
-null
-],
-[
-97.74,
-102.22,
-"vetëm Allahut ia ankoj dhimbjen dhe brengën time.",
-null
-],
-[
-102.22,
-103.56,
-"Jo gruas sime,",
-null
-],
-[
-103.56,
-105.24,
-"jo nënës, jo babait,",
-null
-],
-[
-105.24,
-107.24,
-"jo fëmijëve, askujt,",
-null
-],
-[
-107.24,
-109.6,
-"vetëm Allahut. Dhe ky është nga sureja",
-null
-],
-[
-109.6,
-113.18,
-"Jusuf. Ishte Jakubi, pasi e humbi Jusufin,",
-null
-],
-[
-113.18,
-115.36,
-"kur vëllezërit u përpoqën ta vrisnin",
-null
-],
-[
-115.36,
-117.76,
-"e thanë se kishte vdekur. Çfarë tha ai?",
-null
-],
-[
-119.42,
-121.84,
-"Dhe nëse të gjithë ne",
-null
-],
-[
-121.84,
-124.66,
-"e zbatojmë këtë ajet në jetën tonë, gjithçka do të ndryshojë.",
-null
-],
-[
-124.66,
-127.56,
-"Mos ua trego njerëzve problemet. Nuk u intereson, janë",
-null
-],
-[
-127.56,
-129.66,
-"të lumtur që kalon probleme, por nuk ta",
-null
-],
-[
-129.66,
-132.22,
-"thonë. Përveç të sinqertit, atij",
-null
-],
-[
-132.22,
-134.32,
-"që vërtet beson në Allahun dhe të do",
-null
-],
-[
-134.32,
-136.6,
-"të mirën, ai të këshillon. Të tjerët",
-null
-],
-[
-136.6,
-138.58,
-"nuk u intereson, u pëlqen fakti",
-null
-],
-[
-138.58,
-140.3,
-"që je i mjerë, u pëlqen fakti",
-null
-],
-[
-140.3,
-141.35,
-"që po kalon vështirësi.",
 null
 ]
 ],
-"name": "51. Vetëm Allahut ia ankoj brengën"
+"name": "67. Vetëm Allahut ia ankoj brengën"
 },
 {
-"id": "PWR9",
+"id": "STB8_2",
 "page": "islam",
-"srcname": "PWR",
-"src": "src4/PWR9.mp4",
+"srcname": "STB",
+"src": "src4/STB8.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 138.3,
-"pieces": [
-[
-1186.3,
-1324.6
-]
-],
-"style": "glitch",
+"dur": 69.37,
+"base": "STB8",
+"ss": 72.03,
+"style": "srf_rise",
 "frame": "full",
-"grade": "vivid",
+"grade": "golden",
 "crop": [
 0,
 0,
@@ -9743,14 +10091,227 @@ null
 1920,
 1080
 ],
-"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
-"music_t": 10,
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 16,
 "zooms": [],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
+[
+0.19,
+2.39,
+"Kam frikë. Kemi një betejë brenda vetes,",
+null
+],
+[
+2.39,
+3.63,
+"dhe nuk e di ku po shkoj,",
+null
+],
+[
+3.63,
+5.79,
+"por të paktën mund të lë diçka",
+null
+],
+[
+5.79,
+8.19,
+"me të cilën njerëzit të më kujtojnë për mirë,",
+null
+],
+[
+8.19,
+9.75,
+"dhe të bëjnë dua për mua,",
+null
+],
+[
+9.75,
+11.53,
+"e pjesën tjetër ia lë Allahut, sepse vetëm",
+null
+],
+[
+11.53,
+14.13,
+"me mëshirën e Allahut do të",
+null
+],
+[
+14.13,
+15.99,
+"hyjmë në Xhenet. Por kam frikë, s'e",
+null
+],
+[
+15.99,
+18.97,
+"di. E di që është pothuajse e pamundur të zgjedhësh,",
+null
+],
+[
+18.97,
+20.17,
+"por cili është ai ajet",
+null
+],
+[
+20.17,
+25.71,
+"që të prek më shumë? I preferuari im:",
+null
+],
+[
+25.71,
+30.19,
+"vetëm Allahut ia ankoj dhimbjen dhe brengën time.",
+null
+],
+[
+30.19,
+31.53,
+"Jo gruas sime,",
+null
+],
+[
+31.53,
+33.21,
+"jo nënës, jo babait,",
+null
+],
+[
+33.21,
+35.21,
+"jo fëmijëve, askujt,",
+null
+],
+[
+35.21,
+37.57,
+"vetëm Allahut. Dhe ky është nga sureja",
+null
+],
+[
+37.57,
+41.15,
+"Jusuf. Ishte Jakubi, pasi e humbi Jusufin,",
+null
+],
+[
+41.15,
+43.33,
+"kur vëllezërit u përpoqën ta vrisnin",
+null
+],
+[
+43.33,
+45.73,
+"e thanë se kishte vdekur. Çfarë tha ai?",
+null
+],
+[
+47.39,
+49.81,
+"Dhe nëse të gjithë ne",
+null
+],
+[
+49.81,
+52.63,
+"e zbatojmë këtë ajet në jetën tonë, gjithçka do të ndryshojë.",
+null
+],
+[
+52.63,
+55.53,
+"Mos ua trego njerëzve problemet. Nuk u intereson, janë",
+null
+],
+[
+55.53,
+57.63,
+"të lumtur që kalon probleme, por nuk ta",
+null
+],
+[
+57.63,
+60.19,
+"thonë. Përveç të sinqertit, atij",
+null
+],
+[
+60.19,
+62.29,
+"që vërtet beson në Allahun dhe të do",
+null
+],
+[
+62.29,
+64.57,
+"të mirën, ai të këshillon. Të tjerët",
+null
+],
+[
+64.57,
+66.55,
+"nuk u intereson, u pëlqen fakti",
+null
+],
+[
+66.55,
+68.27,
+"që je i mjerë, u pëlqen fakti",
+null
+],
+[
+68.27,
+69.32,
+"që po kalon vështirësi.",
+null
+]
+],
+"name": "68. Vetëm me mëshirën e Allahut hyjmë në Xhenet"
+},
+{
+"id": "PWR9_1",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR9.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 67.43,
+"base": "PWR9",
+"ss": 0.0,
+"style": "twotone",
+"frame": "full",
+"grade": "rich",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 12,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
 "units": [
 [
 0.01,
@@ -9886,183 +10447,222 @@ null
 ],
 [
 63.8,
-67.68,
+67.38,
 "e të tallen, por ti je një nga problemet. Dhe",
 null
+]
 ],
+"name": "69. Pëlqimet s'të çojnë në Xhenet"
+},
+{
+"id": "PWR9_2",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR9.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 69.42,
+"base": "PWR9",
+"ss": 68.88,
+"style": "srf_letter",
+"frame": "full",
+"grade": "emerald",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 16,
+"zooms": [],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"units": [
 [
-69.07,
-72.83,
-"pretendojmë se e adhurojmë Allahun,",
+0.19,
+3.95,
+"Pretendojmë se e adhurojmë Allahun,",
 null
 ],
 [
-72.83,
-76.05,
+3.95,
+7.17,
 "pretendojmë se i bindemi Allahut, pretendojmë",
 null
 ],
 [
-76.05,
-77.41,
+7.17,
+8.53,
 "se duam ta shohim Xhenetin",
 null
 ],
 [
-77.41,
-80.71,
+8.53,
+11.83,
 "dhe t'i shohim të dashurit tanë atje,",
 null
 ],
 [
-80.71,
-83.85,
+11.83,
+14.97,
 "por të gjithë gënjejmë. Nuk jam më i miri",
 null
 ],
 [
-83.85,
-86.05,
+14.97,
+17.17,
 "i bashkëshortëve, vëlla, nuk jam më i miri i baballarëve",
 null
 ],
 [
-86.05,
-89.03,
+17.17,
+20.15,
 "për fëmijët e mi. Përpiqem të jem. Duhet të",
 null
 ],
 [
-89.03,
-91.05,
+20.15,
+22.17,
 "përpiqesh të jesh mbret. Nuk je i martuar?",
 null
 ],
 [
-91.05,
-93.47,
+22.17,
+24.59,
 "Plotësoje gjysmën e fesë sate",
 null
 ],
 [
-93.47,
-96.45,
+24.59,
+27.57,
 "para se t'i humbësh kohën një vajze tjetër. Dua ta plotësoj",
 null
 ],
 [
-96.45,
-97.93,
+27.57,
+29.05,
 "gjysmën e fesë, vëlla, por dua të udhëtoj",
 null
 ],
 [
-97.93,
-100.15,
+29.05,
+31.27,
 "nëpër botë, dua, e di, të",
 null
 ],
 [
-100.15,
-102.71,
+31.27,
+33.83,
 "fluturoj me qilim. Oh, je xhind, vëlla?",
 null
 ],
 [
-102.71,
-104.43,
+33.83,
+35.55,
 "Po, jam. Dua të udhëtoj",
 null
 ],
 [
-104.43,
-106.09,
+35.55,
+37.21,
 "nëpër botë, dua ta shoh Dubain.",
 null
 ],
 [
-106.09,
-109.73,
+37.21,
+40.85,
 "Vëllai im do të shkojë të bëjë një foto:",
 null
 ],
 [
-109.73,
-112.01,
+40.85,
+43.13,
 "po, vëlla, ja ku jam te ndërtesa më e lartë.",
 null
 ],
 [
-112.01,
-115.37,
+43.13,
+46.49,
 "Mendoj se kjo s'ka asnjë vlerë.",
 null
 ],
 [
-116.39,
-118.29,
+47.51,
+49.41,
 "Vëllezërit e bëjnë vetëm për pëlqime",
 null
 ],
 [
-118.29,
-121.17,
+49.41,
+52.29,
 "dhe shpërndarje. Vallahi e kam parë, vëlla,",
 null
 ],
 [
-121.17,
-122.83,
+52.29,
+53.95,
 "vëllezërit më thonë: postova një video,",
 null
 ],
 [
-122.83,
-124.51,
+53.95,
+55.63,
 "a e di sa shikime mora?",
 null
 ],
 [
-124.51,
-125.89,
+55.63,
+57.01,
 "Këto shikime do të të çojnë në Xhenet?",
 null
 ],
 [
-125.89,
-131.43,
+57.01,
+62.55,
 "Vëlla, pëlqimet, shpërndarjet, apo çfarëdo",
 null
 ],
 [
-131.43,
-132.51,
+62.55,
+63.63,
 "qofshin, a do të të çojnë",
 null
 ],
 [
-132.51,
-133.75,
+63.63,
+64.87,
 "në Xhenet? S'do të të çojnë as",
 null
 ],
 [
-133.75,
-137.05,
+64.87,
+68.17,
 "afër. Kurani dhe Suneti janë",
 null
 ],
 [
-137.05,
-138.25,
+68.17,
+69.37,
 "ato që të çojnë në Xhenet.",
 null
 ]
 ],
-"name": "52. Pëlqimet s'të çojnë në Xhenet"
+"name": "70. Pretendojmë, por të gjithë gënjejmë"
 },
 {
-"id": "STB9",
+"id": "STB9_1",
 "page": "islam",
 "srcname": "STB",
 "src": "src4/STB9.mp4",
@@ -10070,16 +10670,12 @@ null
 1920,
 1080
 ],
-"dur": 138.35,
-"pieces": [
-[
-1177.85,
-1316.2
-]
-],
-"style": "srf_glow",
+"dur": 77.08,
+"base": "STB9",
+"ss": 0.0,
+"style": "box",
 "frame": "full",
-"grade": "moody",
+"grade": "warm",
 "crop": [
 0,
 0,
@@ -10093,7 +10689,7 @@ null
 1080
 ],
 "music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
-"music_t": 12,
+"music_t": 18,
 "zooms": [],
 "broll": [],
 "stars": false,
@@ -10307,176 +10903,28 @@ null
 ],
 [
 74.77,
-77.29,
+77.03,
 "por kur s'ke iman në zemër,",
-null
-],
-[
-77.29,
-78.27,
-"Allahu të bën ta harrosh",
-null
-],
-[
-78.27,
-80.47,
-"veten, siç thotë ajeti:",
-null
-],
-[
-83.61,
-85.81,
-"dhe mos u bëni si ata që e harruan",
-null
-],
-[
-85.81,
-88.97,
-"Allahun, e Allahu i bëri ta harrojnë veten.",
-null
-],
-[
-88.97,
-90.93,
-"Dhe si të bën ta harrosh veten? Duke",
-null
-],
-[
-90.93,
-93.01,
-"të zënë me punët e kësaj bote:",
-null
-],
-[
-93.01,
-95.81,
-"fitova këtë milion, mora këtë makinë,",
-null
-],
-[
-95.81,
-97.93,
-"mora këtë shtëpi, krijova këtë familje,",
-null
-],
-[
-97.93,
-101.17,
-"s'ishte Allahu, isha unë. Allahu të bën",
-null
-],
-[
-101.17,
-103.67,
-"ta thuash këtë sepse e harrove. Vërtet",
-null
-],
-[
-103.67,
-106.23,
-"Allahu të bëri ta harrosh veten. Shumë të rinj",
-null
-],
-[
-106.23,
-108.41,
-"thonë: jam mbytur në gjynahe, si",
-null
-],
-[
-108.41,
-110.99,
-"të dal nga kjo? Çfarë do t'u thuash?",
-null
-],
-[
-110.99,
-113.59,
-"Sado hapa të jesh larguar",
-null
-],
-[
-113.59,
-115.55,
-"nga Allahu, mjafton vetëm një",
-null
-],
-[
-115.55,
-118.11,
-"hap të thuash: o Zot, më fal. O Zot,",
-null
-],
-[
-118.11,
-120.71,
-"më fal, sinqerisht nga zemra, dhe Allahu do të",
-null
-],
-[
-120.71,
-123.49,
-"të falë. Allahu të fal menjëherë nëse je i sinqertë,",
-null
-],
-[
-123.49,
-127.07,
-"dhe do ta falë gjithçka. E sheh, shejtani të thotë:",
-null
-],
-[
-127.07,
-129.13,
-"ke bërë kaq shumë gjynahe, Allahu kurrë",
-null
-],
-[
-129.13,
-131.67,
-"s'do të të falë. Por Allahu të thotë: edhe sikur",
-null
-],
-[
-131.67,
-134.21,
-"gjynahet e tua të arrijnë deri në qiell",
-null
-],
-[
-134.21,
-136.79,
-"e të pendohesh, do të të fal, për sa kohë",
-null
-],
-[
-136.79,
-138.3,
-"që shpirti është në trupin tënd.",
 null
 ]
 ],
-"name": "53. Gjëja e parë që do të bëja në Xhenet"
+"name": "71. Gjëja e parë që do të bëja në Xhenet"
 },
 {
-"id": "PWR10",
+"id": "STB9_2",
 "page": "islam",
-"srcname": "PWR",
-"src": "src4/PWR10.mp4",
+"srcname": "STB",
+"src": "src4/STB9.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 71.7,
-"pieces": [
-[
-1399.5,
-1471.2
-]
-],
-"style": "srf_rise",
+"dur": 61.25,
+"base": "STB9",
+"ss": 77.1,
+"style": "srf_two",
 "frame": "full",
-"grade": "golden",
+"grade": "teal",
 "crop": [
 0,
 0,
@@ -10490,13 +10938,196 @@ null
 1080
 ],
 "music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
-"music_t": 10,
+"music_t": 16,
 "zooms": [],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
 "logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
+[
+0.19,
+1.17,
+"Allahu të bën ta harrosh",
+null
+],
+[
+1.17,
+3.37,
+"veten, siç thotë ajeti:",
+null
+],
+[
+6.51,
+8.71,
+"dhe mos u bëni si ata që e harruan",
+null
+],
+[
+8.71,
+11.87,
+"Allahun, e Allahu i bëri ta harrojnë veten.",
+null
+],
+[
+11.87,
+13.83,
+"Dhe si të bën ta harrosh veten? Duke",
+null
+],
+[
+13.83,
+15.91,
+"të zënë me punët e kësaj bote:",
+null
+],
+[
+15.91,
+18.71,
+"fitova këtë milion, mora këtë makinë,",
+null
+],
+[
+18.71,
+20.83,
+"mora këtë shtëpi, krijova këtë familje,",
+null
+],
+[
+20.83,
+24.07,
+"s'ishte Allahu, isha unë. Allahu të bën",
+null
+],
+[
+24.07,
+26.57,
+"ta thuash këtë sepse e harrove. Vërtet",
+null
+],
+[
+26.57,
+29.13,
+"Allahu të bëri ta harrosh veten. Shumë të rinj",
+null
+],
+[
+29.13,
+31.31,
+"thonë: jam mbytur në gjynahe, si",
+null
+],
+[
+31.31,
+33.89,
+"të dal nga kjo? Çfarë do t'u thuash?",
+null
+],
+[
+33.89,
+36.49,
+"Sado hapa të jesh larguar",
+null
+],
+[
+36.49,
+38.45,
+"nga Allahu, mjafton vetëm një",
+null
+],
+[
+38.45,
+41.01,
+"hap të thuash: o Zot, më fal. O Zot,",
+null
+],
+[
+41.01,
+43.61,
+"më fal, sinqerisht nga zemra, dhe Allahu do të",
+null
+],
+[
+43.61,
+46.39,
+"të falë. Allahu të fal menjëherë nëse je i sinqertë,",
+null
+],
+[
+46.39,
+49.97,
+"dhe do ta falë gjithçka. E sheh, shejtani të thotë:",
+null
+],
+[
+49.97,
+52.03,
+"ke bërë kaq shumë gjynahe, Allahu kurrë",
+null
+],
+[
+52.03,
+54.57,
+"s'do të të falë. Por Allahu të thotë: edhe sikur",
+null
+],
+[
+54.57,
+57.11,
+"gjynahet e tua të arrijnë deri në qiell",
+null
+],
+[
+57.11,
+59.69,
+"e të pendohesh, do të të fal, për sa kohë",
+null
+],
+[
+59.69,
+61.2,
+"që shpirti është në trupin tënd.",
+null
+]
+],
+"name": "72. Allahu të bën ta harrosh veten"
+},
+{
+"id": "PWR10",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR10.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 71.7,
+"base": "PWR10",
+"ss": null,
+"style": "glitch",
+"frame": "full",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
+"music_t": 12,
+"zooms": [],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.06,
@@ -10673,10 +11304,10 @@ null
 null
 ]
 ],
-"name": "54. Kultura ime është La ilahe il-lallah"
+"name": "73. Kultura ime është La ilahe il-lallah"
 },
 {
-"id": "PWR11",
+"id": "PWR11_1",
 "page": "islam",
 "srcname": "PWR",
 "src": "src4/PWR11.mp4",
@@ -10684,16 +11315,12 @@ null
 1920,
 1080
 ],
-"dur": 116.28,
-"pieces": [
-[
-1471.8,
-1588.08
-]
-],
-"style": "twotone",
+"dur": 60.88,
+"base": "PWR11",
+"ss": 0.0,
+"style": "srf_glow",
 "frame": "full",
-"grade": "rich",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -10706,16 +11333,14 @@ null
 1920,
 1080
 ],
-"music": "7d6461a4-eea6-4d83-9b42-d3202b974641.mp4",
-"music_t": 18,
-"zooms": [
-97.38
-],
+"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
+"music_t": 12,
+"zooms": [],
 "broll": [],
-"stars": true,
+"stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Outline-Transparent.png",
+"logo": "Seated-Prayer-White-Transparent.png",
 "units": [
 [
 0.02,
@@ -10869,200 +11494,28 @@ null
 ],
 [
 59.65,
-61.53,
+60.83,
 "tri gjëra në jetën e tij.",
-null
-],
-[
-61.53,
-65.5,
-"C-ja e parë është shoqëria. Zbulo",
-null
-],
-[
-65.5,
-68.0,
-"cilët janë vëllezërit rreth teje: vëllezërit",
-null
-],
-[
-68.0,
-69.72,
-"që të duan, vëllezërit që kujdesen për ty,",
-null
-],
-[
-69.72,
-71.48,
-"vëllezërit që duan të të shohin në Xhenet,",
-null
-],
-[
-71.48,
-72.66,
-"vëllezërit që duan të të tërheqin",
-null
-],
-[
-72.66,
-74.08,
-"në shtëpinë e Allahut",
-null
-],
-[
-74.08,
-75.64,
-"që t'i falësh namazet.",
-null
-],
-[
-75.64,
-77.08,
-"Fillo me një namaz në ditë",
-null
-],
-[
-77.08,
-78.5,
-"në xhami, vetëm një namaz,",
-null
-],
-[
-78.5,
-80.4,
-"dhe do ta shohësh ndryshimin në jetën tënde.",
-null
-],
-[
-80.4,
-81.58,
-"Mos më shkruaj në mesazhe:",
-null
-],
-[
-81.58,
-83.66,
-"kam këtë problem, këtë problem.",
-null
-],
-[
-83.66,
-85.52,
-"Nuk jam terapisti yt,",
-null
-],
-[
-85.52,
-86.52,
-"nuk jam këshilltari yt,",
-null
-],
-[
-86.52,
-88.44,
-"s'do të të ndihmoj. I vetmi",
-null
-],
-[
-88.44,
-90.44,
-"që mund të të ndihmojë është Allahu.",
-null
-],
-[
-90.44,
-92.94,
-"Vetëm Ai. Mos eja tek unë.",
-null
-],
-[
-92.94,
-94.62,
-"Do të të dëgjoj, por kam hallet e mia, vëlla,",
-null
-],
-[
-94.62,
-96.12,
-"kam problemet e mia.",
-null
-],
-[
-96.12,
-97.52,
-"Unë nuk shkoj te askush. Pse?",
-null
-],
-[
-97.52,
-100.12,
-"Sepse e zbatoj një ajet në jetën time:",
-null
-],
-[
-102.28,
-104.02,
-"vetëm Allahut ia ankoj dhimbjen",
-null
-],
-[
-104.02,
-104.96,
-"dhe brengat e mia.",
-null
-],
-[
-104.96,
-106.9,
-"Ky është ajeti që e zbatoj në jetën time.",
-null
-],
-[
-106.9,
-109.02,
-"Sapo e kuptova çfarë do të thotë ky ajet,",
-null
-],
-[
-109.02,
-111.22,
-"i harrova krejt problemet",
-null
-],
-[
-111.22,
-113.2,
-"që ua tregoja vëllezërve. Mbaroi,",
-null
-],
-[
-113.2,
-116.23,
-"mbaroi. Kjo është C-ja e parë: shoqëria.",
 null
 ]
 ],
-"name": "55. C-ja e parë: shoqëria"
+"name": "74. C-ja e parë: shoqëria"
 },
 {
-"id": "PWR12",
+"id": "PWR11_2",
 "page": "islam",
 "srcname": "PWR",
-"src": "src4/PWR12.mp4",
+"src": "src4/PWR11.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 160.94,
-"pieces": [
-[
-1587.96,
-1748.9
-]
-],
-"style": "srf_letter",
+"dur": 54.94,
+"base": "PWR11",
+"ss": 61.34,
+"style": "srf_rise",
 "frame": "full",
-"grade": "emerald",
+"grade": "golden",
 "crop": [
 0,
 0,
@@ -11075,14 +11528,223 @@ null
 1920,
 1080
 ],
-"music": "59705021-61f7-4a24-9331-a77ac048ce43.mp4",
-"music_t": 14,
-"zooms": [],
+"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
+"music_t": 12,
+"zooms": [
+36.04
+],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Seated-Prayer-White-Transparent.png",
+"logo": "Seated-Prayer-Bright-Orange-Transparent.png",
+"units": [
+[
+0.19,
+4.16,
+"C-ja e parë është shoqëria. Zbulo",
+null
+],
+[
+4.16,
+6.66,
+"cilët janë vëllezërit rreth teje: vëllezërit",
+null
+],
+[
+6.66,
+8.38,
+"që të duan, vëllezërit që kujdesen për ty,",
+null
+],
+[
+8.38,
+10.14,
+"vëllezërit që duan të të shohin në Xhenet,",
+null
+],
+[
+10.14,
+11.32,
+"vëllezërit që duan të të tërheqin",
+null
+],
+[
+11.32,
+12.74,
+"në shtëpinë e Allahut",
+null
+],
+[
+12.74,
+14.3,
+"që t'i falësh namazet.",
+null
+],
+[
+14.3,
+15.74,
+"Fillo me një namaz në ditë",
+null
+],
+[
+15.74,
+17.16,
+"në xhami, vetëm një namaz,",
+null
+],
+[
+17.16,
+19.06,
+"dhe do ta shohësh ndryshimin në jetën tënde.",
+null
+],
+[
+19.06,
+20.24,
+"Mos më shkruaj në mesazhe:",
+null
+],
+[
+20.24,
+22.32,
+"kam këtë problem, këtë problem.",
+null
+],
+[
+22.32,
+24.18,
+"Nuk jam terapisti yt,",
+null
+],
+[
+24.18,
+25.18,
+"nuk jam këshilltari yt,",
+null
+],
+[
+25.18,
+27.1,
+"s'do të të ndihmoj. I vetmi",
+null
+],
+[
+27.1,
+29.1,
+"që mund të të ndihmojë është Allahu.",
+null
+],
+[
+29.1,
+31.6,
+"Vetëm Ai. Mos eja tek unë.",
+null
+],
+[
+31.6,
+33.28,
+"Do të të dëgjoj, por kam hallet e mia, vëlla,",
+null
+],
+[
+33.28,
+34.78,
+"kam problemet e mia.",
+null
+],
+[
+34.78,
+36.18,
+"Unë nuk shkoj te askush. Pse?",
+null
+],
+[
+36.18,
+38.78,
+"Sepse e zbatoj një ajet në jetën time:",
+null
+],
+[
+40.94,
+42.68,
+"vetëm Allahut ia ankoj dhimbjen",
+null
+],
+[
+42.68,
+43.62,
+"dhe brengat e mia.",
+null
+],
+[
+43.62,
+45.56,
+"Ky është ajeti që e zbatoj në jetën time.",
+null
+],
+[
+45.56,
+47.68,
+"Sapo e kuptova çfarë do të thotë ky ajet,",
+null
+],
+[
+47.68,
+49.88,
+"i harrova krejt problemet",
+null
+],
+[
+49.88,
+51.86,
+"që ua tregoja vëllezërve. Mbaroi,",
+null
+],
+[
+51.86,
+54.89,
+"mbaroi. Kjo është C-ja e parë: shoqëria.",
+null
+]
+],
+"name": "75. Fillo me një namaz në ditë në xhami"
+},
+{
+"id": "PWR12_1",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR12.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 84.78,
+"base": "PWR12",
+"ss": 0.0,
+"style": "twotone",
+"frame": "full",
+"grade": "rich",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "ac4041fa-09b6-4b6e-9016-38c3f9aee5d1.mp4",
+"music_t": 18,
+"zooms": [],
+"broll": [],
+"stars": true,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Outline-Transparent.png",
 "units": [
 [
 0.04,
@@ -11284,198 +11946,237 @@ null
 ],
 [
 81.8,
-84.76,
+84.73,
 "dhe ti je i pari që do të hysh në Xhenet.",
 null
+]
 ],
+"name": "76. Ji i kënaqur dhe i sigurt"
+},
+{
+"id": "PWR12_2",
+"page": "islam",
+"srcname": "PWR",
+"src": "src4/PWR12.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 76.29,
+"base": "PWR12",
+"ss": 84.65,
+"style": "srf_letter",
+"frame": "full",
+"grade": "emerald",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "be2ebacb-011b-4de1-b985-2b611281cdbe.mp4",
+"music_t": 14,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Seated-Prayer-White-Transparent.png",
+"units": [
 [
-84.76,
-87.32,
+0.11,
+2.67,
 "Imagjinoje këtë, shiko nderin:",
 null
 ],
 [
-87.32,
-90.5,
+2.67,
+5.85,
 "miliarda e triliona njerëz që erdhën para nesh,",
 null
 ],
 [
-90.5,
-92.34,
+5.85,
+7.69,
 "e ne jemi të parët që do të hyjmë në Xhenet.",
 null
 ],
 [
-92.34,
-94.92,
+7.69,
+10.27,
 "Elhamdulilah. Dhe C-ja",
 null
 ],
 [
-94.92,
-96.96,
+10.27,
+12.31,
 "e fundit me të cilën do t'ju lë,",
 null
 ],
 [
-96.96,
-99.12,
+12.31,
+14.47,
 "por C-ja e fundit me të cilën jetoj,",
 null
 ],
 [
-99.12,
-100.4,
+14.47,
+15.75,
 "vetëm kështu jetoj unë, ju",
 null
 ],
 [
-100.4,
-102.14,
+15.75,
+17.49,
 "mund të jetoni me C-të tuaja, s'kam problem,",
 null
 ],
 [
-102.14,
-105.56,
+17.49,
+20.91,
 "vetëm mos u përpiqni",
 null
 ],
 [
-105.56,
-107.32,
+20.91,
+22.67,
 "të martoheni me katër gra që u fillon emri me C,",
 null
 ],
 [
-107.32,
-108.28,
+22.67,
+23.63,
 "le ta bëjmë të qartë këtë.",
 null
 ],
 [
-108.28,
-110.48,
+23.63,
+25.83,
 "Por C-ja e fundit",
 null
 ],
 [
-110.48,
-113.76,
+25.83,
+29.11,
 "që kam unë është siguria në vete:",
 null
 ],
 [
-113.76,
-117.36,
+29.11,
+32.71,
 "elhamdulilah që jam musliman,",
 null
 ],
 [
-117.36,
-121.16,
+32.71,
+36.51,
 "elhamdulilah që destinacioni im është Xheneti.",
 null
 ],
 [
-121.16,
-124.74,
+36.51,
+40.09,
 "Ji i sigurt në çdo njeri rreth teje,",
 null
 ],
 [
-124.74,
-127.16,
+40.09,
+42.51,
 "ji i sigurt që Allahu subhanehu ve teala",
 null
 ],
 [
-127.16,
-129.04,
+42.51,
+44.39,
 "ta caktoi nënën dhe babanë tënd,",
 null
 ],
 [
-129.04,
-130.78,
+44.39,
+46.13,
 "mund të kishe pasur çfarëdo nëne e babai,",
 null
 ],
 [
-130.78,
-132.8,
+46.13,
+48.15,
 "por ji i sigurt që ata",
 null
 ],
 [
-132.8,
-134.78,
+48.15,
+50.13,
 "t'u caktuan ty, t'u dhuruan",
 null
 ],
 [
-134.78,
-137.86,
+50.13,
+53.21,
 "ty. Ji i sigurt që ke këta vëllezër e motra,",
 null
 ],
 [
-137.86,
-140.7,
+53.21,
+56.05,
 "si vëllanë dhe motrën tënde.",
 null
 ],
 [
-140.7,
-144.44,
+56.05,
+59.79,
 "Ji i sigurt që Allahu subhanehu ve teala të ka caktuar",
 null
 ],
 [
-144.44,
-148.6,
+59.79,
+63.95,
 "të hysh në Xhenet para çdo populli tjetër.",
 null
 ],
 [
-148.6,
-150.34,
+63.95,
+65.69,
 "Ju dua të gjithëve për hir të Allahut,",
 null
 ],
 [
-150.34,
-152.2,
+65.69,
+67.55,
 "dhe lutem që secili",
 null
 ],
 [
-152.2,
-154.06,
+67.55,
+69.41,
 "prej jush të jetë me mua në Xhenet.",
 null
 ],
 [
-154.06,
-156.64,
+69.41,
+71.99,
 "Dhe nëse të kam bërë padrejtësi, vëllai im i nderuar,",
 null
 ],
 [
-156.64,
-158.34,
+71.99,
+73.69,
 "apo motër, më fal,",
 null
 ],
 [
-158.34,
-160.89,
+73.69,
+76.24,
 "dhe vallahi, nëse kam bërë ndonjë gabim, më falni.",
 null
 ]
 ],
-"name": "56. Ji i kënaqur dhe i sigurt"
+"name": "77. Të parët që do të hyjnë në Xhenet"
 },
 {
 "id": "PWR13",
@@ -11487,12 +12188,8 @@ null
 1080
 ],
 "dur": 74.0,
-"pieces": [
-[
-1749.0,
-1823.0
-]
-],
+"base": "PWR13",
+"ss": null,
 "style": "box",
 "frame": "full",
 "grade": "warm",
@@ -11508,8 +12205,8 @@ null
 1920,
 1080
 ],
-"music": "93f373be-2d85-4f56-9f0c-8bb5ef0d2ca8.mp4",
-"music_t": 12,
+"music": "20d7a6e9-8570-49d8-9ea0-7ea97c1e6c92.mp4",
+"music_t": 18,
 "zooms": [
 17.94
 ],
@@ -11700,10 +12397,10 @@ null
 null
 ]
 ],
-"name": "57. Ndryshimi fillon nga ti"
+"name": "78. Ndryshimi fillon nga ti"
 },
 {
-"id": "MCR1",
+"id": "MCR1_1",
 "page": "motiv",
 "srcname": "MCR",
 "src": "src4/MCR1.mp4",
@@ -11711,13 +12408,9 @@ null
 1920,
 1080
 ],
-"dur": 135.0,
-"pieces": [
-[
-0.3,
-135.3
-]
-],
+"dur": 67.63,
+"base": "MCR1",
+"ss": 0.0,
 "style": "box",
 "frame": "full",
 "grade": "lift",
@@ -11734,13 +12427,11 @@ null
 1080
 ],
 "music": "gravitational forces (slowed reverb).mp3",
-"music_t": 18,
+"music_t": 10,
 "zooms": [
 9.68,
 34.8,
-57.34,
-83.86,
-107.9
+57.34
 ],
 "broll": [],
 "stars": false,
@@ -11924,224 +12615,28 @@ null
 ],
 [
 65.68,
-67.92,
+67.58,
 "e palosur me kujdes në fund të shtratit.",
-null
-],
-[
-67.92,
-69.3,
-"Ishte një detyrë e thjeshtë,",
-null
-],
-[
-69.3,
-71.24,
-"e zakonshme në rastin më të mirë,",
-null
-],
-[
-71.24,
-73.46,
-"por çdo mëngjes duhej",
-null
-],
-[
-73.46,
-76.16,
-"ta rregullonim shtratin në mënyrë perfekte.",
-null
-],
-[
-76.16,
-78.12,
-"Dukej pak qesharake në atë kohë,",
-null
-],
-[
-78.12,
-79.1,
-"sidomos duke pasur parasysh",
-null
-],
-[
-79.1,
-81.98,
-"që ne synonim të bëheshim luftëtarë të vërtetë,",
-null
-],
-[
-81.98,
-84.42,
-"SEAL të fortë e të kalitur në betejë.",
-null
-],
-[
-84.42,
-86.04,
-"Por mençuria e këtij akti të thjeshtë",
-null
-],
-[
-86.04,
-90.62,
-"më është vërtetuar shumë herë.",
-null
-],
-[
-90.62,
-92.7,
-"Nëse e rregullon shtratin çdo mëngjes,",
-null
-],
-[
-92.7,
-93.92,
-"do ta kesh përmbushur",
-null
-],
-[
-93.92,
-96.22,
-"detyrën e parë të ditës.",
-null
-],
-[
-96.22,
-98.78,
-"Do të të japë pak krenari",
-null
-],
-[
-98.78,
-101.18,
-"dhe do të të nxisë të bësh një detyrë tjetër,",
-null
-],
-[
-101.18,
-103.58,
-"e një tjetër, e një tjetër.",
-null
-],
-[
-103.58,
-104.64,
-"Dhe deri në fund të ditës,",
-null
-],
-[
-104.64,
-106.08,
-"ajo një detyrë e përfunduar",
-null
-],
-[
-106.08,
-108.46,
-"do të jetë bërë shumë detyra të përfunduara.",
-null
-],
-[
-108.46,
-111.38,
-"Rregullimi i shtratit do të të kujtojë edhe",
-null
-],
-[
-111.38,
-113.6,
-"që gjërat e vogla në jetë kanë rëndësi.",
-null
-],
-[
-113.6,
-116.08,
-"Nëse s'i bën dot mirë gjërat e vogla,",
-null
-],
-[
-116.08,
-116.94,
-"kurrë nuk do të mundesh",
-null
-],
-[
-116.94,
-118.82,
-"t'i bësh mirë gjërat e mëdha.",
-null
-],
-[
-118.82,
-121.54,
-"Dhe nëse rastësisht ke një ditë të mjerë,",
-null
-],
-[
-121.54,
-122.88,
-"do të kthehesh në shtëpi te një shtrat",
-null
-],
-[
-122.88,
-125.2,
-"i rregulluar. Dhe nëse...",
-null
-],
-[
-125.2,
-127.38,
-"te një shtrat që e rregullove vetë.",
-null
-],
-[
-127.38,
-129.1,
-"Dhe një shtrat i rregulluar të jep kurajë",
-null
-],
-[
-129.1,
-131.4,
-"që e nesërmja do të jetë më mirë.",
-null
-],
-[
-131.4,
-133.58,
-"Pra, nëse do ta ndryshosh botën,",
-null
-],
-[
-133.58,
-134.95,
-"fillo duke e rregulluar shtratin.",
 null
 ]
 ],
 "name": "44. Fillo duke e rregulluar shtratin"
 },
 {
-"id": "DZL1",
+"id": "MCR1_2",
 "page": "motiv",
-"srcname": "DZL",
-"src": "src4/DZL1.mp4",
+"srcname": "MCR",
+"src": "src4/MCR1.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 67.2,
-"pieces": [
-[
-0.0,
-67.2
-]
-],
+"dur": 67.27,
+"base": "MCR1",
+"ss": 67.73,
 "style": "srf_two",
 "frame": "full",
-"grade": "vivid",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -12155,7 +12650,242 @@ null
 1080
 ],
 "music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
-"music_t": 12,
+"music_t": 14,
+"zooms": [
+7.89,
+35.27,
+58.35
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.19,
+1.57,
+"Ishte një detyrë e thjeshtë,",
+null
+],
+[
+1.57,
+3.51,
+"e zakonshme në rastin më të mirë,",
+null
+],
+[
+3.51,
+5.73,
+"por çdo mëngjes duhej",
+null
+],
+[
+5.73,
+8.43,
+"ta rregullonim shtratin në mënyrë perfekte.",
+null
+],
+[
+8.43,
+10.39,
+"Dukej pak qesharake në atë kohë,",
+null
+],
+[
+10.39,
+11.37,
+"sidomos duke pasur parasysh",
+null
+],
+[
+11.37,
+14.25,
+"që ne synonim të bëheshim luftëtarë të vërtetë,",
+null
+],
+[
+14.25,
+16.69,
+"SEAL të fortë e të kalitur në betejë.",
+null
+],
+[
+16.69,
+18.31,
+"Por mençuria e këtij akti të thjeshtë",
+null
+],
+[
+18.31,
+22.89,
+"më është vërtetuar shumë herë.",
+null
+],
+[
+22.89,
+24.97,
+"Nëse e rregullon shtratin çdo mëngjes,",
+null
+],
+[
+24.97,
+26.19,
+"do ta kesh përmbushur",
+null
+],
+[
+26.19,
+28.49,
+"detyrën e parë të ditës.",
+null
+],
+[
+28.49,
+31.05,
+"Do të të japë pak krenari",
+null
+],
+[
+31.05,
+33.45,
+"dhe do të të nxisë të bësh një detyrë tjetër,",
+null
+],
+[
+33.45,
+35.85,
+"e një tjetër, e një tjetër.",
+null
+],
+[
+35.85,
+36.91,
+"Dhe deri në fund të ditës,",
+null
+],
+[
+36.91,
+38.35,
+"ajo një detyrë e përfunduar",
+null
+],
+[
+38.35,
+40.73,
+"do të jetë bërë shumë detyra të përfunduara.",
+null
+],
+[
+40.73,
+43.65,
+"Rregullimi i shtratit do të të kujtojë edhe",
+null
+],
+[
+43.65,
+45.87,
+"që gjërat e vogla në jetë kanë rëndësi.",
+null
+],
+[
+45.87,
+48.35,
+"Nëse s'i bën dot mirë gjërat e vogla,",
+null
+],
+[
+48.35,
+49.21,
+"kurrë nuk do të mundesh",
+null
+],
+[
+49.21,
+51.09,
+"t'i bësh mirë gjërat e mëdha.",
+null
+],
+[
+51.09,
+53.81,
+"Dhe nëse rastësisht ke një ditë të mjerë,",
+null
+],
+[
+53.81,
+55.15,
+"do të kthehesh në shtëpi te një shtrat",
+null
+],
+[
+55.15,
+57.47,
+"i rregulluar. Dhe nëse...",
+null
+],
+[
+57.47,
+59.65,
+"te një shtrat që e rregullove vetë.",
+null
+],
+[
+59.65,
+61.37,
+"Dhe një shtrat i rregulluar të jep kurajë",
+null
+],
+[
+61.37,
+63.67,
+"që e nesërmja do të jetë më mirë.",
+null
+],
+[
+63.67,
+65.85,
+"Pra, nëse do ta ndryshosh botën,",
+null
+],
+[
+65.85,
+67.22,
+"fillo duke e rregulluar shtratin.",
+null
+]
+],
+"name": "45. Gjërat e vogla kanë rëndësi"
+},
+{
+"id": "DZL1",
+"page": "motiv",
+"srcname": "DZL",
+"src": "src4/DZL1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 67.2,
+"base": "DZL1",
+"ss": null,
+"style": "glitch",
+"frame": "full",
+"grade": "moody",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 10,
 "zooms": [
 9.02,
 35.53
@@ -12164,7 +12894,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.0,
@@ -12305,10 +13035,10 @@ null
 null
 ]
 ],
-"name": "45. Bie shtatë herë, ngrihu tetë"
+"name": "46. Bie shtatë herë, ngrihu tetë"
 },
 {
-"id": "PGF1",
+"id": "PGF1_1",
 "page": "motiv",
 "srcname": "PGF",
 "src": "src4/PGF1.mp4",
@@ -12316,14 +13046,10 @@ null
 1920,
 1080
 ],
-"dur": 130.1,
-"pieces": [
-[
-9.3,
-139.4
-]
-],
-"style": "glitch",
+"dur": 66.16,
+"base": "PGF1",
+"ss": 0.0,
+"style": "srf_glow",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -12338,20 +13064,18 @@ null
 1920,
 1040
 ],
-"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
-"music_t": 14,
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 10,
 "zooms": [
 6.12,
 37.14,
-60.04,
-82.06,
-104.59
+60.04
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.06,
@@ -12523,201 +13247,243 @@ null
 ],
 [
 64.82,
-66.14,
+66.11,
 "Thjesht më shikonte në sy.",
 null
+]
 ],
+"name": "47. Vëre Zotin të parin"
+},
+{
+"id": "PGF1_2",
+"page": "motiv",
+"srcname": "PGF",
+"src": "src4/PGF1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 64.15,
+"base": "PGF1",
+"ss": 65.95,
+"style": "srf_rise",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+128,
+1920,
+1040
+],
+"crop_land": [
+0,
+128,
+1920,
+1040
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 12,
+"zooms": [
+13.53,
+38.64
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
 [
-66.14,
-67.56,
+0.19,
+1.61,
 "S'e dija kush ishte.",
 null
 ],
 [
-67.56,
-69.28,
+1.61,
+3.33,
 "Dhe thashë, e di, ajo tha:",
 null
 ],
 [
-69.28,
-70.16,
+3.33,
+4.21,
 "më jepni një stilolaps.",
 null
 ],
 [
-70.16,
-72.82,
+4.21,
+6.87,
 "Më jepni një laps. Kam një profeci.",
 null
 ],
 [
-72.82,
-74.56,
+6.87,
+8.61,
 "27 mars 1975,",
 null
 ],
 [
-74.56,
-75.38,
+8.61,
+9.43,
 "tha: djalë,",
 null
 ],
 [
-75.38,
-76.98,
+9.43,
+11.03,
 "ti do të udhëtosh nëpër botë",
 null
 ],
 [
-76.98,
-80.34,
+11.03,
+14.39,
 "dhe do t'u flasësh miliona njerëzve.",
 null
 ],
 [
-80.34,
-82.8,
+14.39,
+16.85,
 "Tani, mbani parasysh, kisha mbetur në kolegj.",
 null
 ],
 [
-82.8,
-84.4,
+16.85,
+18.45,
 "Po mendoja të futesha në ushtri.",
 null
 ],
 [
-84.4,
-85.62,
+18.45,
+19.67,
 "S'e dija çfarë do të bëja.",
 null
 ],
 [
-85.62,
-88.32,
+19.67,
+22.37,
 "Dhe ajo po më thotë se do të udhëtoj nëpër botë",
 null
 ],
 [
-88.32,
-90.84,
+22.37,
+24.89,
 "dhe do t'u flas miliona njerëzve.",
 null
 ],
 [
-90.84,
-94.21,
+24.89,
+28.26,
 "Epo, kam udhëtuar nëpër botë dhe",
 null
 ],
 [
-94.21,
-97.17,
+28.26,
+31.22,
 "u kam folur miliona njerëzve.",
 null
 ],
 [
-97.17,
-99.05,
+31.22,
+33.1,
 "Por kjo nuk është gjëja më e rëndësishme,",
 null
 ],
 [
-99.05,
-100.03,
+33.1,
+34.08,
 "suksesi që pata.",
 null
 ],
 [
-100.03,
-101.41,
+34.08,
+35.46,
 "Më e rëndësishmja është që ajo që",
 null
 ],
 [
-101.41,
-102.93,
+35.46,
+36.98,
 "më mësoi dhe ajo që më tha",
 null
 ],
 [
-102.93,
-105.87,
+36.98,
+39.92,
 "atë ditë më ka mbetur që atëherë.",
 null
 ],
 [
-105.87,
-107.61,
+39.92,
+41.66,
 "Jam mbrojtur.",
 null
 ],
 [
-107.61,
-109.33,
+41.66,
+43.38,
 "Jam drejtuar.",
 null
 ],
 [
-109.33,
-111.93,
+43.38,
+45.98,
 "Jam korrigjuar.",
 null
 ],
 [
-111.93,
-113.43,
+45.98,
+47.48,
 "E kam mbajtur Zotin në jetën time",
 null
 ],
 [
-113.43,
-115.53,
+47.48,
+49.58,
 "dhe Ai më ka mbajtur të përulur.",
 null
 ],
 [
-115.53,
-117.05,
+49.58,
+51.1,
 "Unë nuk qëndrova gjithmonë me Të,",
 null
 ],
 [
-117.05,
-119.27,
+51.1,
+53.32,
 "por Ai qëndroi gjithmonë me mua.",
 null
 ],
 [
-119.27,
-123.11,
+53.32,
+57.16,
 "Ndaj qëndro me Të në çdo gjë që bën.",
 null
 ],
 [
-123.11,
-125.09,
+57.16,
+59.14,
 "Nëse mendon se do të",
 null
 ],
 [
-125.09,
-126.93,
+59.14,
+60.98,
 "bësh atë që mendon se kam bërë unë,",
 null
 ],
 [
-126.93,
-130.05,
+60.98,
+64.1,
 "atëherë bëj atë që bëra unë dhe qëndro me Zotin.",
 null
 ]
 ],
-"name": "46. Vëre Zotin të parin"
+"name": "48. Profecia në sallonin e bukurisë"
 },
 {
-"id": "INK1",
+"id": "INK1_1",
 "page": "motiv",
 "srcname": "INK",
 "src": "src4/INK1.mp4",
@@ -12725,14 +13491,10 @@ null
 1920,
 1080
 ],
-"dur": 163.7,
-"pieces": [
-[
-0.7,
-164.4
-]
-],
-"style": "srf_glow",
+"dur": 81.28,
+"base": "INK1",
+"ss": 0.0,
+"style": "twotone",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -12747,21 +13509,18 @@ null
 1920,
 1000
 ],
-"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 18,
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 14,
 "zooms": [
 12.79,
 38.55,
-61.97,
-87.69,
-113.47,
-139.53
+61.97
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.0,
@@ -12981,348 +13740,391 @@ null
 ],
 [
 79.03,
-82.01,
+81.23,
 "që mund ta bëj me sy mbyllur.",
 null
+]
 ],
+"name": "49. Dhjetë ndeshje larg ëndrrës"
+},
+{
+"id": "INK1_2",
+"page": "motiv",
+"srcname": "INK",
+"src": "src4/INK1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 81.88,
+"base": "INK1",
+"ss": 81.82,
+"style": "srf_letter",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+80,
+1920,
+1000
+],
+"crop_land": [
+0,
+80,
+1920,
+1000
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 18,
+"zooms": [
+11.57,
+34.69,
+57.71
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
 [
-82.01,
-83.09,
+0.19,
+1.27,
 "Dhe e godas këtë djalë,",
 null
 ],
 [
-83.09,
-84.11,
+1.27,
+2.29,
 "dhe sapo e godas,",
 null
 ],
 [
-84.11,
-85.57,
+2.29,
+3.75,
 "e dija që ishte problem,",
 null
 ],
 [
-85.57,
-86.55,
+3.75,
+4.73,
 "por s'mendoja se do të ishte",
 null
 ],
 [
-86.55,
-88.53,
+4.73,
+6.71,
 "problem i këtij lloji.",
 null
 ],
 [
-88.53,
-89.93,
+6.71,
+8.11,
 "E di si është kur ndodhin gjërat,",
 null
 ],
 [
-89.93,
-91.85,
+8.11,
+10.03,
 "thua, ah, s'e prisja këtë, por nuk",
 null
 ],
 [
-91.85,
-94.03,
+10.03,
+12.21,
 "mendoj se do të jetë diçka shumë e rëndë.",
 null
 ],
 [
-94.03,
-95.07,
+12.21,
+13.25,
 "Dhe kur e godas,",
 null
 ],
 [
-95.07,
-96.85,
+13.25,
+15.03,
 "çdo frymë më doli nga trupi,",
 null
 ],
 [
-96.85,
-98.73,
+15.03,
+16.91,
 "trupi më lëshohet krejtësisht,",
 null
 ],
 [
-98.73,
-99.81,
+16.91,
+17.99,
 "bie përtokë,",
 null
 ],
 [
-99.81,
-101.57,
+17.99,
+19.75,
 "humb ndjenjat, i hap sytë,",
 null
 ],
 [
-101.57,
-103.59,
+19.75,
+21.77,
 "ende nuk jam shumë i shqetësuar,",
 null
 ],
 [
-103.59,
-105.03,
+21.77,
+23.21,
 "sepse është futboll.",
 null
 ],
 [
-105.03,
-105.89,
+23.21,
+24.07,
 "I thashë pastorit,",
 null
 ],
 [
-105.89,
-107.75,
+24.07,
+25.93,
 "kurrë s'kisha menduar për një lëndim që t'i jepte fund karrierës.",
 null
 ],
 [
-107.75,
-109.99,
+25.93,
+28.17,
 "Lëndimet janë pjesë e lojës.",
 null
 ],
 [
-109.99,
-111.77,
+28.17,
+29.95,
 "Kur i hap sytë, djemtë vrapojnë:",
 null
 ],
 [
-111.77,
-112.77,
+29.95,
+30.95,
 "Inky, hajde, burrë, shkojmë,",
 null
 ],
 [
-112.77,
-113.49,
+30.95,
+31.67,
 "t'i mbarojmë.",
 null
 ],
 [
-113.49,
-115.29,
+31.67,
+33.47,
 "Dhe unë them: nuk mundem.",
 null
 ],
 [
-115.29,
-116.47,
+33.47,
+34.65,
 "Ata thonë: si s'mundesh?",
 null
 ],
 [
-116.47,
-117.57,
+34.65,
+35.75,
 "Je mbrojtësi ynë kryesor, ngrihu.",
 null
 ],
 [
-117.57,
-119.71,
+35.75,
+37.89,
 "Lëndimin e kuron pas ndeshjes.",
 null
 ],
 [
-119.71,
-120.71,
+37.89,
+38.89,
 "Them: jo, nuk mundem.",
 null
 ],
 [
-120.71,
-122.11,
+38.89,
+40.29,
 "Thanë: si s'mundesh?",
 null
 ],
 [
-122.11,
-124.23,
+40.29,
+42.41,
 "Thashë: nuk lëviz dot.",
 null
 ],
 [
-124.23,
-125.13,
+42.41,
+43.31,
 "Ishte tronditje.",
 null
 ],
 [
-125.13,
-126.03,
+43.31,
+44.21,
 "Nga qafa deri te gishtat e këmbëve.",
 null
 ],
 [
-126.03,
-128.35,
+44.21,
+46.53,
 "Nuk ndiej asgjë.",
 null
 ],
 [
-128.35,
-130.45,
+46.53,
+48.63,
 "Tronditja largohet. Mbetet në krahun dhe dorën e djathtë.",
 null
 ],
 [
-130.45,
-132.99,
+48.63,
+51.17,
 "Them: ndoshta është një goditje e keqe nervi.",
 null
 ],
 [
-132.99,
-134.39,
+51.17,
+52.57,
 "Më vendosin në barelë",
 null
 ],
 [
-134.39,
-135.69,
+52.57,
+53.87,
 "e më nxjerrin nga fusha.",
 null
 ],
 [
-135.69,
-137.89,
+53.87,
+56.07,
 "Mjeku më thotë, duke ecur pranë meje:",
 null
 ],
 [
-137.89,
-139.55,
+56.07,
+57.73,
 "s'e di si je ende gjallë, bir.",
 null
 ],
 [
-139.55,
-140.61,
+57.73,
+58.79,
 "Nuk ke puls.",
 null
 ],
 [
-140.61,
-141.57,
+58.79,
+59.75,
 "Arrijmë te ambulanca.",
 null
 ],
 [
-141.57,
-142.47,
+59.75,
+60.65,
 "Babai im qëndron aty.",
 null
 ],
 [
-142.47,
-143.85,
+60.65,
+62.03,
 "Them: baba, e godita fort, apo jo?",
 null
 ],
 [
-143.85,
-144.83,
+62.03,
+63.01,
 "E godita mirë, apo jo?",
 null
 ],
 [
-144.83,
-145.77,
+63.01,
+63.95,
 "Babai thotë: po,",
 null
 ],
 [
-145.77,
-148.77,
+63.95,
+66.95,
 "por mendoj se ti e more pjesën më të keqe këtë herë.",
 null
 ],
 [
-148.77,
-150.07,
+66.95,
+68.25,
 "Mjeku tha: do të të çojmë,",
 null
 ],
 [
-150.07,
-151.69,
+68.25,
+69.87,
 "do të bëjmë disa analiza, do të të kthejmë në dhomë,",
 null
 ],
 [
-151.69,
-152.85,
+69.87,
+71.03,
 "gjithçka do të jetë mirë.",
 null
 ],
 [
-152.85,
-153.69,
+71.03,
+71.87,
 "Bëjnë analizat,",
 null
 ],
 [
-153.69,
-154.81,
+71.87,
+72.99,
 "më kthejnë në dhomë.",
 null
 ],
 [
-154.81,
-156.95,
+72.99,
+75.13,
 "Vjen nëna, më puth, lutet.",
 null
 ],
 [
-156.95,
-158.07,
+75.13,
+76.25,
 "Bir, do të jesh mirë.",
 null
 ],
 [
-158.07,
-158.99,
+76.25,
+77.17,
 "Ajo sa po del.",
 null
 ],
 [
-158.99,
-159.99,
+77.17,
+78.17,
 "Mjekët hyjnë me vrap.",
 null
 ],
 [
-159.99,
-161.69,
+78.17,
+79.87,
 "Kirurgu thotë: hej,",
 null
 ],
 [
-161.69,
-162.83,
+79.87,
+81.01,
 "duhet ta çoj menjëherë në operacion.",
 null
 ],
 [
-162.83,
-163.65,
+81.01,
+81.83,
 "Është gati të vdesë.",
 null
 ]
 ],
-"name": "47. Dhjetë ndeshje larg ëndrrës"
+"name": "50. Goditja që ndryshoi gjithçka"
 },
 {
 "id": "ROK1",
@@ -13334,15 +14136,11 @@ null
 1080
 ],
 "dur": 78.7,
-"pieces": [
-[
-1.5,
-80.2
-]
-],
-"style": "srf_rise",
+"base": "ROK1",
+"ss": null,
+"style": "box",
 "frame": "full",
-"grade": "vivid",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -13355,8 +14153,8 @@ null
 1920,
 1000
 ],
-"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 14,
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 16,
 "zooms": [
 6.69,
 57.2
@@ -13572,10 +14370,10 @@ null
 null
 ]
 ],
-"name": "48. Kujto kohët e vështira"
+"name": "51. Kujto kohët e vështira"
 },
 {
-"id": "JOB1",
+"id": "JOB1_1",
 "page": "motiv",
 "srcname": "JOB",
 "src": "src4/JOB1.mp4",
@@ -13583,14 +14381,10 @@ null
 1280,
 720
 ],
-"dur": 159.4,
-"pieces": [
-[
-12.3,
-171.7
-]
-],
-"style": "twotone",
+"dur": 78.28,
+"base": "JOB1",
+"ss": 0.0,
+"style": "srf_two",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -13605,15 +14399,12 @@ null
 1280,
 720
 ],
-"music": "gravitational forces (slowed reverb).mp3",
-"music_t": 18,
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 12,
 "zooms": [
 9.23,
 32.6,
-55.43,
-77.93,
-105.57,
-128.71
+55.43
 ],
 "broll": [],
 "stars": false,
@@ -13785,238 +14576,417 @@ null
 ],
 [
 77.19,
-79.05,
+78.23,
 "dhe gruaja e tij.",
 null
+]
 ],
+"name": "52. Tri histori nga jeta ime",
+"lockz": 1.06
+},
+{
+"id": "JOB1_2",
+"page": "motiv",
+"srcname": "JOB",
+"src": "src4/JOB1.mp4",
+"srcwh": [
+1280,
+720
+],
+"dur": 80.54,
+"base": "JOB1",
+"ss": 78.86,
+"style": "glitch",
+"frame": "land",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 12,
+"zooms": [
+13.73,
+36.83,
+64.71
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
 [
-79.05,
-80.75,
+0.19,
+1.89,
 "Përveç se kur linda,",
 null
 ],
 [
-80.75,
-82.35,
+1.89,
+3.49,
 "ata vendosën në minutën e fundit",
 null
 ],
 [
-82.35,
-85.01,
+3.49,
+6.15,
 "që në fakt donin një vajzë.",
 null
 ],
 [
-85.01,
-86.23,
+6.15,
+7.37,
 "Kështu prindërit e mi,",
 null
 ],
 [
-86.23,
-87.41,
+7.37,
+8.55,
 "që ishin në listë pritjeje,",
 null
 ],
 [
-87.41,
-88.61,
+8.55,
+9.75,
 "morën një telefonatë në mes",
 null
 ],
 [
-88.61,
-90.53,
+9.75,
+11.67,
 "të natës që i pyeste:",
 null
 ],
 [
-90.53,
-92.79,
+11.67,
+13.93,
 "kemi një djalë të papritur.",
 null
 ],
 [
-92.79,
-94.53,
+13.93,
+15.67,
 "A e doni?",
 null
 ],
 [
-94.53,
-96.89,
+15.67,
+18.03,
 "Ata thanë: sigurisht.",
 null
 ],
 [
-97.97,
-100.41,
+19.11,
+21.55,
 "Nëna ime biologjike zbuloi më vonë",
 null
 ],
 [
-100.41,
-103.43,
+21.55,
+24.57,
 "që nëna ime s'ishte diplomuar kurrë në kolegj dhe",
 null
 ],
 [
-103.43,
-106.39,
+24.57,
+27.53,
 "që babai im s'e kishte mbaruar kurrë shkollën e mesme.",
 null
 ],
 [
-106.39,
-110.63,
+27.53,
+31.77,
 "Ajo refuzoi t'i nënshkruante letrat përfundimtare të birësimit.",
 null
 ],
 [
-110.63,
-112.45,
+31.77,
+33.59,
 "U zbut vetëm disa muaj më vonë,",
 null
 ],
 [
-112.45,
-113.81,
+33.59,
+34.95,
 "kur prindërit e mi premtuan",
 null
 ],
 [
-113.81,
-116.67,
+34.95,
+37.81,
 "që unë do të shkoja në kolegj.",
 null
 ],
 [
-116.67,
-119.53,
+37.81,
+40.67,
 "Ky ishte fillimi i jetës sime.",
 null
 ],
 [
-121.03,
-124.53,
+42.17,
+45.67,
 "Dhe 17 vjet më vonë, shkova vërtet në kolegj.",
 null
 ],
 [
-124.53,
-126.61,
+45.67,
+47.75,
 "Por naivisht zgjodha një kolegj",
 null
 ],
 [
-126.61,
-129.75,
+47.75,
+50.89,
 "që ishte pothuajse aq i shtrenjtë sa Stanford.",
 null
 ],
 [
-129.75,
-132.03,
+50.89,
+53.17,
 "Dhe të gjitha kursimet e prindërve të mi punëtorë",
 null
 ],
 [
-132.03,
-134.71,
+53.17,
+55.85,
 "po shkonin për shkollimin tim.",
 null
 ],
 [
-134.71,
-135.99,
+55.85,
+57.13,
 "Pas gjashtë muajsh,",
 null
 ],
 [
-135.99,
-137.85,
+57.13,
+58.99,
 "nuk ia shihja vlerën.",
 null
 ],
 [
-137.85,
-139.11,
+58.99,
+60.25,
 "S'e kisha idenë çfarë",
 null
 ],
 [
-139.11,
-140.81,
+60.25,
+61.95,
 "doja të bëja me jetën time,",
 null
 ],
 [
-140.81,
-142.53,
+61.95,
+63.67,
 "as si do të më ndihmonte",
 null
 ],
 [
-142.53,
-143.97,
+63.67,
+65.11,
 "kolegji ta kuptoja.",
 null
 ],
 [
-143.97,
-146.21,
+65.11,
+67.35,
 "Dhe ja ku isha, duke shpenzuar gjithë paratë",
 null
 ],
 [
-146.21,
-148.71,
+67.35,
+69.85,
 "që prindërit i kishin kursyer gjithë jetën.",
 null
 ],
 [
-149.73,
-151.43,
+70.87,
+72.57,
 "Kështu vendosa ta lë,",
 null
 ],
 [
-151.43,
-154.73,
+72.57,
+75.87,
 "dhe të besoj që gjithçka do të dilte mirë.",
 null
 ],
 [
-154.73,
-156.49,
+75.87,
+77.63,
 "Ishte mjaft e frikshme në atë kohë,",
 null
 ],
 [
-156.49,
-157.45,
+77.63,
+78.59,
 "por duke parë pas,",
 null
 ],
 [
-157.45,
-158.47,
+78.59,
+79.61,
 "ishte një nga vendimet",
 null
 ],
 [
-158.47,
-159.35,
+79.61,
+80.49,
 "më të mira që kam marrë ndonjëherë.",
 null
 ]
 ],
-"name": "49. Tri histori nga jeta ime",
+"name": "53. Vendimi më i mirë që mora ndonjëherë",
 "lockz": 1.06
 },
 {
-"id": "MCR2",
+"id": "KVH1",
+"page": "motiv",
+"srcname": "KVH",
+"src": "src4/KVH1.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 36.6,
+"base": "KVH1",
+"ss": null,
+"style": "srf_glow",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 10,
+"zooms": [],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
+[
+0.0,
+1.6,
+"Është e lehtë të heqësh dorë, e di, është",
+null
+],
+[
+1.6,
+2.94,
+"e lehtë, është gjëja më e lehtë në botë",
+null
+],
+[
+2.94,
+5.62,
+"për ta bërë: mbarova, s'po shkoj, oh",
+null
+],
+[
+5.62,
+6.8,
+"po, s'do të vazhdoj më,",
+null
+],
+[
+6.8,
+8.0,
+"po, s'kam qejf të shkoj në punë.",
+null
+],
+[
+8.0,
+10.28,
+"Po, është e lehtë, është shumë e lehtë,",
+null
+],
+[
+10.28,
+14.26,
+"por ajo që është e vështirë është të thuash: dje s'mora",
+null
+],
+[
+14.26,
+17.22,
+"asgjë duke punuar sa më shumë që munda, asgjë",
+null
+],
+[
+17.22,
+19.62,
+"s'ndodhi nga ajo, do ta bëj të njëjtën gjë",
+null
+],
+[
+19.62,
+21.0,
+"sërish sot, por do të përpiqem ta bëj",
+null
+],
+[
+21.0,
+22.96,
+"më fort. Kjo është gjëja më e vështirë në botë:",
+null
+],
+[
+22.96,
+25.54,
+"të ngrihesh çdo ditë e të japësh 100 për qind,",
+null
+],
+[
+25.54,
+28.64,
+"dhe të jesh në të njëjtën pozitë",
+null
+],
+[
+28.64,
+31.56,
+"që ishe çdo ditë, por mendërisht ta dish",
+null
+],
+[
+31.56,
+33.22,
+"që po përpiqesh, po përpiqesh e po përpiqesh.",
+null
+],
+[
+33.22,
+36.55,
+"Kjo është një mundim i vërtetë.",
+null
+]
+],
+"name": "54. Është e lehtë të heqësh dorë"
+},
+{
+"id": "MCR2_1",
 "page": "motiv",
 "srcname": "MCR",
 "src": "src4/MCR2.mp4",
@@ -14024,14 +14994,10 @@ null
 1920,
 1080
 ],
-"dur": 149.1,
-"pieces": [
-[
-135.4,
-284.5
-]
-],
-"style": "srf_letter",
+"dur": 71.33,
+"base": "MCR2",
+"ss": 0.0,
+"style": "srf_rise",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -14050,16 +15016,13 @@ null
 "music_t": 14,
 "zooms": [
 12.56,
-36.38,
-67.26,
-91.64,
-121.58
+36.38
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 7.06,
@@ -14237,234 +15200,28 @@ null
 ],
 [
 69.56,
-71.58,
+71.28,
 "gjej dikë që të ndihmon të vozisësh.",
-null
-],
-[
-72.84,
-75.02,
-"Pas disa javësh stërvitje të vështirë,",
-null
-],
-[
-75.02,
-76.1,
-"klasa ime SEAL,",
-null
-],
-[
-76.1,
-78.18,
-"që filloi me 150 burra,",
-null
-],
-[
-78.18,
-80.36,
-"kishte mbetur vetëm 42.",
-null
-],
-[
-80.36,
-81.34,
-"Tani kishte gjashtë",
-null
-],
-[
-81.34,
-83.6,
-"ekuipazhe me nga shtatë burra.",
-null
-],
-[
-83.6,
-86.08,
-"Unë isha në varkë me djemtë e gjatë,",
-null
-],
-[
-86.08,
-87.38,
-"por ekuipazhi më i mirë",
-null
-],
-[
-87.38,
-89.78,
-"që kishim ishte ai i djemve të vegjël,",
-null
-],
-[
-89.78,
-92.02,
-"ekuipazhi i xhuxhëve, siç i quanim.",
-null
-],
-[
-92.02,
-94.84,
-"Askush nuk ishte mbi 1.65 metra.",
-null
-],
-[
-94.84,
-98.26,
-"Ekuipazhi i xhuxhëve kishte një indian amerikan,",
-null
-],
-[
-98.26,
-100.8,
-"një afroamerikan, një amerikan polak,",
-null
-],
-[
-100.8,
-102.4,
-"një amerikan grek, një amerikan italian,",
-null
-],
-[
-102.4,
-104.88,
-"dhe dy djem të fortë nga Midwesti.",
-null
-],
-[
-104.88,
-107.16,
-"Ata i kalonin në vozitje, në vrapim",
-null
-],
-[
-107.16,
-109.82,
-"dhe në not të gjitha ekuipazhet e tjera.",
-null
-],
-[
-109.82,
-112.06,
-"Burrat e mëdhenj të ekuipazheve të tjera",
-null
-],
-[
-112.06,
-114.8,
-"talleshin miqësisht",
-null
-],
-[
-114.8,
-118.52,
-"me lopatat e vogla të notit që xhuxhët i vinin",
-null
-],
-[
-118.52,
-122.64,
-"në këmbët e tyre të vogla para çdo noti.",
-null
-],
-[
-122.64,
-125.28,
-"Por disi këta djem të vegjël nga çdo cep",
-null
-],
-[
-125.28,
-126.68,
-"i vendit dhe i botës",
-null
-],
-[
-126.68,
-128.4,
-"qeshnin gjithmonë të fundit,",
-null
-],
-[
-128.4,
-130.16,
-"duke notuar më shpejt se të gjithë e duke arritur",
-null
-],
-[
-130.16,
-133.04,
-"në breg shumë përpara nesh të tjerëve.",
-null
-],
-[
-133.04,
-135.56,
-"Stërvitja SEAL ishte barazuesi i madh.",
-null
-],
-[
-135.56,
-138.52,
-"Asgjë nuk kishte rëndësi përveç vullnetit për të fituar.",
-null
-],
-[
-138.52,
-140.22,
-"As ngjyra, as prejardhja etnike,",
-null
-],
-[
-140.22,
-142.72,
-"as arsimimi, as statusi shoqëror.",
-null
-],
-[
-142.72,
-144.8,
-"Nëse do ta ndryshosh botën,",
-null
-],
-[
-144.8,
-147.44,
-"mate njeriun nga madhësia e zemrës,",
-null
-],
-[
-147.44,
-149.05,
-"jo nga madhësia e lopatave të notit.",
 null
 ]
 ],
-"name": "50. Gjej dikë që të ndihmon të vozisësh"
+"name": "55. Gjej dikë që të ndihmon të vozisësh"
 },
 {
-"id": "DZL2",
+"id": "MCR2_2",
 "page": "motiv",
-"srcname": "DZL",
-"src": "src4/DZL2.mp4",
+"srcname": "MCR",
+"src": "src4/MCR2.mp4",
 "srcwh": [
 1920,
 1080
 ],
-"dur": 72.75,
-"pieces": [
-[
-67.25,
-114.3
-],
-[
-366.7,
-392.4
-]
-],
-"style": "box",
+"dur": 76.45,
+"base": "MCR2",
+"ss": 72.65,
+"style": "twotone",
 "frame": "full",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -14478,7 +15235,248 @@ null
 1080
 ],
 "music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
-"music_t": 14,
+"music_t": 18,
+"zooms": [
+7.01,
+31.49,
+59.31
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
+[
+0.19,
+2.37,
+"Pas disa javësh stërvitje të vështirë,",
+null
+],
+[
+2.37,
+3.45,
+"klasa ime SEAL,",
+null
+],
+[
+3.45,
+5.53,
+"që filloi me 150 burra,",
+null
+],
+[
+5.53,
+7.71,
+"kishte mbetur vetëm 42.",
+null
+],
+[
+7.71,
+8.69,
+"Tani kishte gjashtë",
+null
+],
+[
+8.69,
+10.95,
+"ekuipazhe me nga shtatë burra.",
+null
+],
+[
+10.95,
+13.43,
+"Unë isha në varkë me djemtë e gjatë,",
+null
+],
+[
+13.43,
+14.73,
+"por ekuipazhi më i mirë",
+null
+],
+[
+14.73,
+17.13,
+"që kishim ishte ai i djemve të vegjël,",
+null
+],
+[
+17.13,
+19.37,
+"ekuipazhi i xhuxhëve, siç i quanim.",
+null
+],
+[
+19.37,
+22.19,
+"Askush nuk ishte mbi 1.65 metra.",
+null
+],
+[
+22.19,
+25.61,
+"Ekuipazhi i xhuxhëve kishte një indian amerikan,",
+null
+],
+[
+25.61,
+28.15,
+"një afroamerikan, një amerikan polak,",
+null
+],
+[
+28.15,
+29.75,
+"një amerikan grek, një amerikan italian,",
+null
+],
+[
+29.75,
+32.23,
+"dhe dy djem të fortë nga Midwesti.",
+null
+],
+[
+32.23,
+34.51,
+"Ata i kalonin në vozitje, në vrapim",
+null
+],
+[
+34.51,
+37.17,
+"dhe në not të gjitha ekuipazhet e tjera.",
+null
+],
+[
+37.17,
+39.41,
+"Burrat e mëdhenj të ekuipazheve të tjera",
+null
+],
+[
+39.41,
+42.15,
+"talleshin miqësisht",
+null
+],
+[
+42.15,
+45.87,
+"me lopatat e vogla të notit që xhuxhët i vinin",
+null
+],
+[
+45.87,
+49.99,
+"në këmbët e tyre të vogla para çdo noti.",
+null
+],
+[
+49.99,
+52.63,
+"Por disi këta djem të vegjël nga çdo cep",
+null
+],
+[
+52.63,
+54.03,
+"i vendit dhe i botës",
+null
+],
+[
+54.03,
+55.75,
+"qeshnin gjithmonë të fundit,",
+null
+],
+[
+55.75,
+57.51,
+"duke notuar më shpejt se të gjithë e duke arritur",
+null
+],
+[
+57.51,
+60.39,
+"në breg shumë përpara nesh të tjerëve.",
+null
+],
+[
+60.39,
+62.91,
+"Stërvitja SEAL ishte barazuesi i madh.",
+null
+],
+[
+62.91,
+65.87,
+"Asgjë nuk kishte rëndësi përveç vullnetit për të fituar.",
+null
+],
+[
+65.87,
+67.57,
+"As ngjyra, as prejardhja etnike,",
+null
+],
+[
+67.57,
+70.07,
+"as arsimimi, as statusi shoqëror.",
+null
+],
+[
+70.07,
+72.15,
+"Nëse do ta ndryshosh botën,",
+null
+],
+[
+72.15,
+74.79,
+"mate njeriun nga madhësia e zemrës,",
+null
+],
+[
+74.79,
+76.4,
+"jo nga madhësia e lopatave të notit.",
+null
+]
+],
+"name": "56. Mate njeriun nga zemra"
+},
+{
+"id": "DZL2",
+"page": "motiv",
+"srcname": "DZL",
+"src": "src4/DZL2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 72.75,
+"base": "DZL2",
+"ss": null,
+"style": "srf_letter",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 18,
 "zooms": [
 6.22,
 29.14,
@@ -14653,7 +15651,7 @@ null
 null
 ]
 ],
-"name": "51. Mos e mat veten me mendimet e të tjerëve"
+"name": "57. Mos e mat veten me mendimet e të tjerëve"
 },
 {
 "id": "PGF2",
@@ -14665,17 +15663,9 @@ null
 1080
 ],
 "dur": 99.5,
-"pieces": [
-[
-139.4,
-181.6
-],
-[
-251.75,
-309.05
-]
-],
-"style": "srf_two",
+"base": "PGF2",
+"ss": null,
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -14690,8 +15680,8 @@ null
 1920,
 1040
 ],
-"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 18,
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 10,
 "zooms": [],
 "broll": [],
 "stars": false,
@@ -14862,10 +15852,10 @@ null
 null
 ]
 ],
-"name": "52. Mos e ngatërro lëvizjen me përparimin"
+"name": "58. Mos e ngatërro lëvizjen me përparimin"
 },
 {
-"id": "INK2",
+"id": "INK2_1",
 "page": "motiv",
 "srcname": "INK",
 "src": "src4/INK2.mp4",
@@ -14873,14 +15863,10 @@ null
 1920,
 1080
 ],
-"dur": 129.5,
-"pieces": [
-[
-166.1,
-295.6
-]
-],
-"style": "glitch",
+"dur": 65.81,
+"base": "INK2",
+"ss": 0.0,
+"style": "srf_two",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -14895,14 +15881,12 @@ null
 1920,
 1000
 ],
-"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 10,
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 12,
 "zooms": [
 7.77,
 34.73,
-57.88,
-83.65,
-107.51
+57.88
 ],
 "broll": [],
 "stars": false,
@@ -15068,195 +16052,238 @@ null
 ],
 [
 64.38,
-66.06,
+65.76,
 "më vinte turp.",
 null
+]
 ],
+"name": "59. Gjithçka u përmblodh në një moment"
+},
+{
+"id": "INK2_2",
+"page": "motiv",
+"srcname": "INK",
+"src": "src4/INK2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 62.61,
+"base": "INK2",
+"ss": 66.89,
+"style": "glitch",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+80,
+1920,
+1000
+],
+"crop_land": [
+0,
+80,
+1920,
+1000
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 18,
+"zooms": [
+6.17,
+31.4,
+53.83
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
 [
-67.08,
-68.0,
+0.19,
+1.11,
 "Rri aty,",
 null
 ],
 [
-68.0,
-70.16,
+1.11,
+3.27,
 "dhe njerëzit vijnë në dhomë: Inky, burrë,",
 null
 ],
 [
-70.16,
-73.66,
+3.27,
+6.77,
 "më vjen keq për atë që të ndodhi.",
 null
 ],
 [
-74.69,
-77.97,
+7.8,
+11.08,
 "Dhe i them vetes: burrë,",
 null
 ],
 [
-77.97,
-81.15,
+11.08,
+14.26,
 "Inky, këtë herë e prishe vërtet.",
 null
 ],
 [
-81.15,
-82.25,
+14.26,
+15.36,
 "Burrë, kjo ishte vërtet",
 null
 ],
 [
-82.25,
-85.11,
+15.36,
+18.22,
 "e vetmja gjë që doje, apo jo?",
 null
 ],
 [
-85.11,
-86.09,
+18.22,
+19.2,
 "Thjesht mendove,",
 null
 ],
 [
-86.09,
-89.49,
+19.2,
+22.6,
 "sepse u rrite në këtë të ashtuquajtur lagje,",
 null
 ],
 [
-89.49,
-92.09,
+22.6,
+25.2,
 "shtëpi me dy dhoma, 14 veta.",
 null
 ],
 [
-92.09,
-93.01,
+25.2,
+26.12,
 "E vetmja gjë",
 null
 ],
 [
-93.01,
-94.41,
+26.12,
+27.52,
 "që doje vërtet ishte NFL.",
 null
 ],
 [
-94.41,
-96.25,
+27.52,
+29.36,
 "Kaq.",
 null
 ],
 [
-96.25,
-98.89,
+29.36,
+32.0,
 "Them: burrë, e kufizove Zotin vetëm te kjo?",
 null
 ],
 [
-100.07,
-103.63,
+33.18,
+36.74,
 "Jeta s'ka thelb, s'ka vlerë?",
 null
 ],
 [
-103.63,
-105.45,
+36.74,
+38.56,
 "I zoti, por jo i dobishëm?",
 null
 ],
 [
-105.45,
-106.31,
+38.56,
+39.42,
 "I bëra gjërat siç duhet,",
 null
 ],
 [
-106.31,
-108.11,
+39.42,
+41.22,
 "por kurrë s'bëra gjënë e duhur?",
 null
 ],
 [
-109.19,
-110.47,
+42.3,
+43.58,
 "Dhe tani gjëja ku e vendosa",
 null
 ],
 [
-110.47,
-111.97,
+43.58,
+45.08,
 "identitetin tim, tani është zhdukur.",
 null
 ],
 [
-111.97,
-113.29,
+45.08,
+46.4,
 "Prandaj qesh me njerëzit kur thonë:",
 null
 ],
 [
-113.29,
-115.97,
+46.4,
+49.08,
 "burrë, sikur ta marr vetëm këtë, do të jem mirë.",
 null
 ],
 [
-117.58,
-118.32,
+50.69,
+51.43,
 "Burrë, sikur ta",
 null
 ],
 [
-118.32,
-120.32,
+51.43,
+53.43,
 "marr vetëm këtë pozitë, do të jem mirë.",
 null
 ],
 [
-120.32,
-121.5,
+53.43,
+54.61,
 "Uh!",
 null
 ],
 [
-121.5,
-122.48,
+54.61,
+55.59,
 "Burrë, sikur të fitoj",
 null
 ],
 [
-122.48,
-124.3,
+55.59,
+57.41,
 "vetëm këtë shumë parash, do të jem mirë.",
 null
 ],
 [
-124.3,
-126.56,
+57.41,
+59.67,
 "Unë them: uh.",
 null
 ],
 [
-126.56,
-127.86,
+59.67,
+60.97,
 "Po çfarë ndodh",
 null
 ],
 [
-127.86,
-129.45,
+60.97,
+62.56,
 "nëse e merr apo nuk e merr?",
 null
 ]
 ],
-"name": "53. Gjithçka u përmblodh në një moment"
+"name": "60. E vetmja gjë që doja ishte NFL"
 },
 {
-"id": "ROK2",
+"id": "ROK2_1",
 "page": "motiv",
 "srcname": "ROK",
 "src": "src4/ROK2.mp4",
@@ -15264,16 +16291,12 @@ null
 1920,
 1080
 ],
-"dur": 163.6,
-"pieces": [
-[
-80.4,
-244.0
-]
-],
+"dur": 80.29,
+"base": "ROK2",
+"ss": 0.0,
 "style": "srf_glow",
 "frame": "full",
-"grade": "lift",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -15286,20 +16309,17 @@ null
 1920,
 1000
 ],
-"music": "gravitational forces (slowed reverb).mp3",
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
 "music_t": 16,
 "zooms": [
 14.84,
-39.4,
-76.0,
-111.34,
-140.64
+39.4
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.04,
@@ -15525,255 +16545,297 @@ null
 ],
 [
 78.08,
-80.5,
+80.24,
 "Pata një vit të fundit shumë të dobët.",
 null
+]
 ],
+"name": "61. Shtatë dollarë në xhep"
+},
+{
+"id": "ROK2_2",
+"page": "motiv",
+"srcname": "ROK",
+"src": "src4/ROK2.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 83.29,
+"base": "ROK2",
+"ss": 80.31,
+"style": "srf_rise",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1000
+],
+"crop_land": [
+0,
+0,
+1920,
+1000
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 16,
+"zooms": [
+31.03,
+60.33
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
 [
-80.5,
-83.78,
+0.19,
+3.47,
 "Zero rezultate, pa NFL, pa ftesë",
 null
 ],
 [
-83.78,
-87.02,
+3.47,
+6.71,
 "në kombinat, asgjë. Më në fund shkova në CFL, te Calgary",
 null
 ],
 [
-87.02,
-91.02,
+6.71,
+10.71,
 "Stampeders, duke fituar 250 dollarë kanadezë në javë.",
 null
 ],
 [
-91.02,
-94.34,
+10.71,
+14.03,
 "Kanadezë. Duhej t'i dërgoja në shtëpi,",
 null
 ],
 [
-94.34,
-96.38,
+14.03,
+16.07,
 "te gruaja ime",
 null
 ],
 [
-96.38,
-99.2,
+16.07,
+18.89,
 "në atë kohë. S'kisha para.",
 null
 ],
 [
-99.2,
-103.54,
+18.89,
+23.23,
 "Pra, e mbaj mend që më përjashtuan nga Kanadaja.",
 null
 ],
 [
-103.54,
-106.06,
+23.23,
+25.75,
 "Babai im me kamionçinë erdhi",
 null
 ],
 [
-106.06,
-108.08,
+25.75,
+27.77,
 "në katër të mëngjesit të më merrte",
 null
 ],
 [
-108.08,
-109.64,
+27.77,
+29.33,
 "në Majami, nga Tampa.",
 null
 ],
 [
-109.64,
-111.4,
+29.33,
+31.09,
 "Jetonim në një apartament të vogël në Tampa.",
 null
 ],
 [
-111.4,
-113.64,
+31.09,
+33.33,
 "Erdhi me kamionçinën e tij të vogël",
 null
 ],
 [
-113.64,
-115.18,
+33.33,
+34.87,
 "deri në Majami të më merrte",
 null
 ],
 [
-115.18,
-116.68,
+34.87,
+36.37,
 "kur më përjashtuan nga CFL,",
 null
 ],
 [
-116.68,
-118.64,
+36.37,
+38.33,
 "dhe mendova: epo,",
 null
 ],
 [
-118.64,
-121.14,
+38.33,
+40.83,
 "u largova nga shtëpia siç u larguat ju,",
 null
 ],
 [
-121.14,
-122.34,
+40.83,
+42.03,
 "u nisët nga shtëpia, gati ta pushtoj",
 null
 ],
 [
-122.34,
-124.66,
+42.03,
+44.35,
 "botën, t'i arrij ëndrrat",
 null
 ],
 [
-124.66,
-127.58,
+44.35,
+47.27,
 "dhe qëllimet, të shtypura në moshën 22, 23 vjeç,",
 null
 ],
 [
-127.58,
-129.34,
+47.27,
+49.03,
 "dhe tani duhet të kthehem të jetoj me mamin dhe babin.",
 null
 ],
 [
-129.34,
-131.4,
+49.03,
+51.09,
 "Kam luajtur me ekipe të mëdha. Prit pak.",
 null
 ],
 [
-131.4,
-133.08,
+51.09,
+52.77,
 "Kjo s'duhej të ishte e ardhmja ime.",
 null
 ],
 [
-133.08,
-134.2,
+52.77,
+53.89,
 "Duhej të isha në NFL",
 null
 ],
 [
-134.2,
-135.42,
+53.89,
+55.11,
 "tani. Duhej të fitoja",
 null
 ],
 [
-135.42,
-138.08,
+55.11,
+57.77,
 "shumë para e t'u blija prindërve,",
 null
 ],
 [
-138.08,
-139.72,
+57.77,
+59.41,
 "të blija, të kujdesesha për gruan,",
 null
 ],
 [
-139.72,
-140.82,
+59.41,
+60.51,
 "por kurrë s'ndodhi.",
 null
 ],
 [
-140.82,
-142.32,
+60.51,
+62.01,
 "Pra, nxora portofolin dhe mendova:",
 null
 ],
 [
-142.32,
-143.5,
+62.01,
+63.19,
 "le të shoh sa para kam.",
 null
 ],
 [
-143.5,
-144.6,
+63.19,
+64.29,
 "E hapa, kisha",
 null
 ],
 [
-144.6,
-146.96,
+64.29,
+66.65,
 "një pesëshe, një njëshe dhe ca qindarka,",
 null
 ],
 [
-146.96,
-149.08,
+66.65,
+68.77,
 "të paktën i rrumbullakova në shtatë dollarë.",
 null
 ],
 [
-149.08,
-151.12,
+68.77,
+70.81,
 "Dhe mendova: kaq qenka.",
 null
 ],
 [
-151.12,
-152.7,
+70.81,
+72.39,
 "Kam shtatë dollarë në xhep.",
 null
 ],
 [
-152.7,
-154.36,
+72.39,
+74.05,
 "Ku të shkoj tani?",
 null
 ],
 [
-154.36,
-155.26,
+74.05,
+74.95,
 "Çfarë të bëj?",
 null
 ],
 [
-155.26,
-157.9,
+74.95,
+77.59,
 "S'mund të kthehem në CFL. Vjen momenti",
 null
 ],
 [
-157.9,
-161.38,
+77.59,
+81.07,
 "kur e dëgjon atë zë që të thotë:",
 null
 ],
 [
-161.38,
-162.28,
+81.07,
+81.97,
 "mbarove.",
 null
 ],
 [
-162.28,
-163.55,
+81.97,
+83.24,
 "Apo jo? Pra, e dëgjova atë zë.",
 null
 ]
 ],
-"name": "54. Shtatë dollarë në xhep"
+"name": "62. 250 dollarë në javë"
 },
 {
-"id": "JOB2",
+"id": "JOB2_1",
 "page": "motiv",
 "srcname": "JOB",
 "src": "src4/JOB2.mp4",
@@ -15781,14 +16843,10 @@ null
 1280,
 720
 ],
-"dur": 158.8,
-"pieces": [
-[
-172.9,
-331.7
-]
-],
-"style": "srf_rise",
+"dur": 77.8,
+"base": "JOB2",
+"ss": 0.0,
+"style": "twotone",
 "frame": "land",
 "grade": "vivid",
 "crop": [
@@ -15803,21 +16861,18 @@ null
 1280,
 720
 ],
-"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
-"music_t": 12,
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 14,
 "zooms": [
 10.01,
 36.31,
-59.13,
-82.89,
-108.67,
-133.01
+59.13
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.03,
@@ -16025,214 +17080,258 @@ null
 ],
 [
 76.01,
-78.49,
+77.75,
 "Dhe më dukej magjepsëse.",
 null
+]
 ],
+"name": "63. Lidhja e pikave",
+"lockz": 1.06
+},
+{
+"id": "JOB2_2",
+"page": "motiv",
+"srcname": "JOB",
+"src": "src4/JOB2.mp4",
+"srcwh": [
+1280,
+720
+],
+"dur": 80.5,
+"base": "JOB2",
+"ss": 78.3,
+"style": "srf_letter",
+"frame": "land",
+"grade": "lift",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 10,
+"zooms": [
+11.39,
+45.93,
+69.37
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
 [
-78.49,
-80.57,
+0.19,
+2.27,
 "Asgjë nga kjo s'kishte as shpresën",
 null
 ],
 [
-80.57,
-83.85,
+2.27,
+5.55,
 "e ndonjë zbatimi praktik në jetën time.",
 null
 ],
 [
-83.85,
-85.31,
+5.55,
+7.01,
 "Por dhjetë vjet më vonë,",
 null
 ],
 [
-85.31,
-87.85,
+7.01,
+9.55,
 "kur po projektonim kompjuterin e parë Macintosh,",
 null
 ],
 [
-87.85,
-89.87,
+9.55,
+11.57,
 "gjithçka m'u kthye.",
 null
 ],
 [
-89.87,
-92.51,
+11.57,
+14.21,
 "Dhe e futëm të gjithë në Mac.",
 null
 ],
 [
-92.51,
-95.87,
+14.21,
+17.57,
 "Ishte kompjuteri i parë me tipografi të bukur.",
 null
 ],
 [
-95.87,
-97.25,
+17.57,
+18.95,
 "Sikur të mos kisha hyrë kurrë",
 null
 ],
 [
-97.25,
-99.37,
+18.95,
+21.07,
 "në atë kurs të vetëm në kolegj,",
 null
 ],
 [
-99.37,
-101.85,
+21.07,
+23.55,
 "Mac-u s'do të kishte pasur kurrë shumë lloje shkronjash",
 null
 ],
 [
-101.85,
-103.77,
+23.55,
+25.47,
 "apo shkronja me hapësira proporcionale.",
 null
 ],
 [
-103.77,
-106.11,
+25.47,
+27.81,
 "Dhe meqë Windows thjesht e kopjoi Mac-un,",
 null
 ],
 [
-106.11,
-109.27,
+27.81,
+30.97,
 "ka gjasa që asnjë kompjuter personal s'do t'i kishte.",
 null
 ],
 [
-116.29,
-118.05,
+37.99,
+39.75,
 "Sikur të mos e kisha lënë shkollën,",
 null
 ],
 [
-118.05,
-118.89,
+39.75,
+40.59,
 "kurrë s'do të kisha",
 null
 ],
 [
-118.89,
-120.69,
+40.59,
+42.39,
 "hyrë në atë kurs kaligrafie,",
 null
 ],
 [
-120.69,
-123.59,
+42.39,
+45.29,
 "dhe kompjuterët personalë mund të mos e kishin tipografinë e mrekullueshme",
 null
 ],
 [
-123.59,
-125.05,
+45.29,
+46.75,
 "që kanë.",
 null
 ],
 [
-125.05,
-127.03,
+46.75,
+48.73,
 "Sigurisht, ishte e pamundur t'i lidhje",
 null
 ],
 [
-127.03,
-129.41,
+48.73,
+51.11,
 "pikat duke parë përpara kur isha në kolegj.",
 null
 ],
 [
-129.41,
-130.53,
+51.11,
+52.23,
 "Por ishte shumë,",
 null
 ],
 [
-130.53,
-133.67,
+52.23,
+55.37,
 "shumë e qartë duke parë pas, dhjetë vjet më vonë.",
 null
 ],
 [
-133.67,
-136.65,
+55.37,
+58.35,
 "Sërish, nuk mund t'i lidhësh pikat duke parë përpara.",
 null
 ],
 [
-136.65,
-139.27,
+58.35,
+60.97,
 "Mund t'i lidhësh vetëm duke parë pas.",
 null
 ],
 [
-139.27,
-140.59,
+60.97,
+62.29,
 "Pra, duhet të besosh",
 null
 ],
 [
-140.59,
-143.05,
+62.29,
+64.75,
 "që pikat do të lidhen disi në të ardhmen tënde.",
 null
 ],
 [
-143.05,
-144.81,
+64.75,
+66.51,
 "Duhet të besosh te diçka.",
 null
 ],
 [
-144.81,
-148.27,
+66.51,
+69.97,
 "Instinkti, fati, jeta, çfarëdo qoftë.",
 null
 ],
 [
-148.27,
-149.99,
+69.97,
+71.69,
 "Sepse të besosh që pikat do",
 null
 ],
 [
-149.99,
-152.21,
+71.69,
+73.91,
 "të lidhen më tej në rrugë do të",
 null
 ],
 [
-152.21,
-154.07,
+73.91,
+75.77,
 "të japë besimin ta ndjekësh zemrën,",
 null
 ],
 [
-154.07,
-157.11,
+75.77,
+78.81,
 "edhe kur të çon jashtë rrugës së shkelur.",
 null
 ],
 [
-157.11,
-158.75,
+78.81,
+80.45,
 "Dhe kjo do ta bëjë gjithë ndryshimin.",
 null
 ]
 ],
-"name": "55. Lidhja e pikave",
+"name": "64. Beso që pikat do të lidhen",
 "lockz": 1.06
 },
 {
-"id": "MCR3",
+"id": "MCR3_1",
 "page": "motiv",
 "srcname": "MCR",
 "src": "src4/MCR3.mp4",
@@ -16240,14 +17339,10 @@ null
 1920,
 1080
 ],
-"dur": 170.8,
-"pieces": [
-[
-286.1,
-456.9
-]
-],
-"style": "twotone",
+"dur": 86.02,
+"base": "MCR3",
+"ss": 0.0,
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -16262,15 +17357,12 @@ null
 1920,
 1080
 ],
-"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
-"music_t": 16,
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 14,
 "zooms": [
 7.24,
 38.44,
-63.61,
-85.67,
-110.19,
-135.59
+63.61
 ],
 "broll": [],
 "stars": false,
@@ -16514,246 +17606,289 @@ null
 ],
 [
 84.31,
-86.91,
+85.97,
 "dhe dil nga zona e rehatisë. Dhe vazhdo përpara.",
 null
+]
 ],
+"name": "65. Mos ki frikë nga dështimet"
+},
+{
+"id": "MCR3_2",
+"page": "motiv",
+"srcname": "MCR",
+"src": "src4/MCR3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 84.08,
+"base": "MCR3",
+"ss": 86.72,
+"style": "srf_two",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 16,
+"zooms": [
+9.99,
+35.73,
+61.87
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
 [
-86.91,
-88.85,
+0.19,
+2.13,
 "Çdo ditë gjatë stërvitjes",
 null
 ],
 [
-88.85,
-91.15,
+2.13,
+4.43,
 "sfidoheshe me shumë prova fizike.",
 null
 ],
 [
-91.15,
-93.21,
+4.43,
+6.49,
 "Vrapime të gjata, not i gjatë, poligone pengesash,",
 null
 ],
 [
-93.21,
-94.67,
+6.49,
+7.95,
 "orë të tëra ushtrime,",
 null
 ],
 [
-94.67,
-96.97,
+7.95,
+10.25,
 "diçka e krijuar për të provuar qëndrueshmërinë tënde.",
 null
 ],
 [
-96.97,
-98.73,
+10.25,
+12.01,
 "Çdo provë kishte standarde.",
 null
 ],
 [
-98.73,
-99.89,
+12.01,
+13.17,
 "Kohë që duhej t'i arrije.",
 null
 ],
 [
-99.89,
-101.77,
+13.17,
+15.05,
 "Nëse s'i arrije ato kohë,",
 null
 ],
 [
-101.77,
-104.91,
+15.05,
+18.19,
 "ato standarde, emri yt shkruhej në një listë.",
 null
 ],
 [
-104.91,
-106.77,
+18.19,
+20.05,
 "Dhe në fund të ditës,",
 null
 ],
 [
-106.77,
-110.61,
+20.05,
+23.89,
 "ata në listë ftoheshin në një \"cirk\".",
 null
 ],
 [
-110.61,
-112.45,
+23.89,
+25.73,
 "Cirku ishte dy orë ushtrime",
 null
 ],
 [
-112.45,
-114.85,
+25.73,
+28.13,
 "shtesë të krijuara për të të rraskapitur,",
 null
 ],
 [
-114.85,
-116.57,
+28.13,
+29.85,
 "për të ta thyer shpirtin, për të të detyruar të heqësh dorë.",
 null
 ],
 [
-116.57,
-119.09,
+29.85,
+32.37,
 "Askush s'e donte cirkun.",
 null
 ],
 [
-119.09,
-120.91,
+32.37,
+34.19,
 "Cirku do të thoshte që atë ditë",
 null
 ],
 [
-120.91,
-122.59,
+34.19,
+35.87,
 "nuk ishe në nivel.",
 null
 ],
 [
-122.59,
-124.11,
+35.87,
+37.39,
 "Cirku do të thoshte më shumë lodhje.",
 null
 ],
 [
-124.11,
-126.17,
+37.39,
+39.45,
 "Dhe më shumë lodhje do të thoshte që dita tjetër",
 null
 ],
 [
-126.17,
-129.27,
+39.45,
+42.55,
 "do të ishte më e vështirë e me më shumë cirqe.",
 null
 ],
 [
-129.27,
-131.65,
+42.55,
+44.93,
 "Por në një moment gjatë stërvitjes SEAL,",
 null
 ],
 [
-131.65,
-133.23,
+44.93,
+46.51,
 "të gjithë,",
 null
 ],
 [
-133.23,
-134.43,
+46.51,
+47.71,
 "të gjithë",
 null
 ],
 [
-134.43,
-136.75,
+47.71,
+50.03,
 "përfunduan në listën e cirkut.",
 null
 ],
 [
-136.75,
-139.45,
+50.03,
+52.73,
 "Por ndodhi diçka interesante",
 null
 ],
 [
-139.45,
-141.97,
+52.73,
+55.25,
 "me ata që ishin vazhdimisht në listë.",
 null
 ],
 [
-141.97,
-144.85,
+55.25,
+58.13,
 "Me kalimin e kohës, ata kursantë që bënin",
 null
 ],
 [
-144.85,
-149.31,
+58.13,
+62.59,
 "orë ushtrime shtesë bëheshin gjithnjë e më të fortë.",
 null
 ],
 [
-149.31,
-151.59,
+62.59,
+64.87,
 "Dhimbja e cirqeve ndërtoi forcë të brendshme",
 null
 ],
 [
-151.59,
-154.01,
+64.87,
+67.29,
 "dhe qëndrueshmëri fizike.",
 null
 ],
 [
-154.01,
-156.57,
+67.29,
+69.85,
 "Jeta është plot me cirqe.",
 null
 ],
 [
-156.57,
-158.11,
+69.85,
+71.39,
 "Do të dështosh.",
 null
 ],
 [
-158.11,
-159.89,
+71.39,
+73.17,
 "Ka shumë gjasa të dështosh shpesh.",
 null
 ],
 [
-159.89,
-161.19,
+73.17,
+74.47,
 "Do të dhembë.",
 null
 ],
 [
-161.19,
-162.81,
+74.47,
+76.09,
 "Do të të dekurajojë.",
 null
 ],
 [
-162.81,
-164.07,
+76.09,
+77.35,
 "Ndonjëherë do të",
 null
 ],
 [
-164.07,
-166.57,
+77.35,
+79.85,
 "të provojë deri në palcë.",
 null
 ],
 [
-166.57,
-169.35,
+79.85,
+82.63,
 "Por nëse do ta ndryshosh botën,",
 null
 ],
 [
-169.35,
-170.75,
+82.63,
+84.03,
 "mos ki frikë nga cirqet.",
 null
 ]
 ],
-"name": "56. Mos ki frikë nga dështimet"
+"name": "66. Mos ki frikë nga cirqet"
 },
 {
 "id": "DZL3",
@@ -16765,13 +17900,9 @@ null
 1080
 ],
 "dur": 67.0,
-"pieces": [
-[
-158.5,
-225.5
-]
-],
-"style": "srf_letter",
+"base": "DZL3",
+"ss": null,
+"style": "glitch",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -16787,7 +17918,7 @@ null
 1080
 ],
 "music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 18,
+"music_t": 10,
 "zooms": [
 6.11,
 32.99,
@@ -16797,7 +17928,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.05,
@@ -16980,7 +18111,7 @@ null
 null
 ]
 ],
-"name": "57. Ëndrrat pa qëllime janë vetëm ëndrra"
+"name": "67. Ëndrrat pa qëllime janë vetëm ëndrra"
 },
 {
 "id": "PGF3",
@@ -16992,13 +18123,9 @@ null
 1080
 ],
 "dur": 96.9,
-"pieces": [
-[
-309.1,
-406.0
-]
-],
-"style": "box",
+"base": "PGF3",
+"ss": null,
+"style": "srf_glow",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -17014,7 +18141,7 @@ null
 1040
 ],
 "music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 16,
+"music_t": 12,
 "zooms": [
 66.2
 ],
@@ -17022,7 +18149,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.03,
@@ -17199,10 +18326,10 @@ null
 null
 ]
 ],
-"name": "58. S'mund t'i marrësh paratë me vete"
+"name": "68. S'mund t'i marrësh paratë me vete"
 },
 {
-"id": "INK3",
+"id": "INK3_1",
 "page": "motiv",
 "srcname": "INK",
 "src": "src4/INK3.mp4",
@@ -17210,14 +18337,10 @@ null
 1920,
 1080
 ],
-"dur": 113.8,
-"pieces": [
-[
-295.9,
-409.7
-]
-],
-"style": "srf_two",
+"dur": 56.77,
+"base": "INK3",
+"ss": 0.0,
+"style": "srf_rise",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -17233,19 +18356,16 @@ null
 1000
 ],
 "music": "gravitational forces (slowed reverb).mp3",
-"music_t": 12,
+"music_t": 16,
 "zooms": [
 6.78,
-29.06,
-56.42,
-80.34,
-105.65
+29.06
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.1,
@@ -17441,198 +18561,240 @@ null
 ],
 [
 55.12,
-57.24,
+56.72,
 "të dilja me vrap në stadium.",
 null
+]
 ],
+"name": "69. Kur Zoti thotë jo"
+},
+{
+"id": "INK3_2",
+"page": "motiv",
+"srcname": "INK",
+"src": "src4/INK3.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 56.75,
+"base": "INK3",
+"ss": 57.05,
+"style": "twotone",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+80,
+1920,
+1000
+],
+"crop_land": [
+0,
+80,
+1920,
+1000
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 12,
+"zooms": [
+7.37,
+30.37
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
 [
-57.24,
-59.92,
+0.19,
+2.87,
 "Dhe thashë: faleminderit, o Zot.",
 null
 ],
 [
-59.92,
-62.04,
+2.87,
+4.99,
 "Dhe tani e jetoj jetën në një",
 null
 ],
 [
-62.04,
-65.06,
+4.99,
+8.01,
 "mënyrë të caktuar sipas asaj që ka bërë Zoti.",
 null
 ],
 [
-65.06,
-66.34,
+8.01,
+9.29,
 "E jetoj jetën në një",
 null
 ],
 [
-66.34,
-68.14,
+9.29,
+11.09,
 "mënyrë të caktuar sipas fuqisë",
 null
 ],
 [
-68.14,
-69.54,
+11.09,
+12.49,
 "që e di se e ka Zoti.",
 null
 ],
 [
-69.54,
-70.84,
+12.49,
+13.79,
 "E jetoj jetën në një mënyrë të caktuar.",
 null
 ],
 [
-70.84,
-72.32,
+13.79,
+15.27,
 "Kur i drejtohem Zotit me lutje,",
 null
 ],
 [
-72.32,
-73.74,
+15.27,
+16.69,
 "shkoj me guxim.",
 null
 ],
 [
-73.74,
-75.46,
+16.69,
+18.41,
 "Dhe",
 null
 ],
 [
-75.46,
-76.7,
+18.41,
+19.65,
 "sa herë që shkoj me guxim,",
 null
 ],
 [
-76.7,
-78.7,
+19.65,
+21.65,
 "jam shumë mirënjohës që nuk është",
 null
 ],
 [
-78.7,
-81.66,
+21.65,
+24.61,
 "hera e parë që flas me Zotin tim.",
 null
 ],
 [
-81.66,
-82.88,
+24.61,
+25.83,
 "Dhe njerëzit kanë guximin",
 null
 ],
 [
-82.88,
-83.78,
+25.83,
+26.73,
 "të më pyesin gjithë kohën:",
 null
 ],
 [
-83.78,
-85.6,
+26.73,
+28.55,
 "Inky, pse s'do ta ndryshoje atë që të ndodhi?",
 null
 ],
 [
-85.6,
-88.1,
+28.55,
+31.05,
 "Ke krahun dhe dorën e djathtë të paralizuar.",
 null
 ],
 [
-88.1,
-89.52,
+31.05,
+32.47,
 "Them: sikur ta dinit",
 null
 ],
 [
-89.52,
-91.28,
+32.47,
+34.23,
 "dhe sikur t'i shihnit veprat",
 null
 ],
 [
-91.28,
-93.76,
+34.23,
+36.71,
 "që Zoti ka bërë në jetët e njerëzve rreth meje,",
 null
 ],
 [
-93.76,
-94.64,
+36.71,
+37.59,
 "atë që ka bërë tek unë,",
 null
 ],
 [
-94.64,
-95.86,
+37.59,
+38.81,
 "po, është mirë, është bukur.",
 null
 ],
 [
-95.86,
-96.8,
+38.81,
+39.75,
 "Por ajo që ka bërë Zoti",
 null
 ],
 [
-96.8,
-98.2,
+39.75,
+41.15,
 "në jetët e njerëzve rreth meje,",
 null
 ],
 [
-98.2,
-100.3,
+41.15,
+43.25,
 "nuk mund t'i vësh çmim kësaj.",
 null
 ],
 [
-102.75,
-104.15,
+45.7,
+47.1,
 "Në një moment,",
 null
 ],
 [
-104.15,
-106.25,
+47.1,
+49.2,
 "për çfarë është vërtet e gjitha?",
 null
 ],
 [
-107.55,
-109.33,
+50.5,
+52.28,
 "Dhe e di që reagimi i parë",
 null
 ],
 [
-109.33,
-111.67,
+52.28,
+54.62,
 "kur kalojmë nëpër gjëra është: burrë,",
 null
 ],
 [
-111.67,
-112.97,
+54.62,
+55.92,
 "pse më duhej të më ndodhte mua?",
 null
 ],
 [
-112.97,
-113.75,
+55.92,
+56.7,
 "Dhe është një reagim i sinqertë.",
 null
 ]
 ],
-"name": "59. Kur Zoti thotë jo"
+"name": "70. Faleminderit, o Zot"
 },
 {
 "id": "ROK3",
@@ -17644,15 +18806,11 @@ null
 1080
 ],
 "dur": 85.0,
-"pieces": [
-[
-244.6,
-329.6
-]
-],
-"style": "glitch",
+"base": "ROK3",
+"ss": null,
+"style": "srf_letter",
 "frame": "full",
-"grade": "vivid",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -17665,8 +18823,8 @@ null
 1920,
 1000
 ],
-"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
-"music_t": 12,
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 10,
 "zooms": [
 41.84,
 72.78
@@ -17675,7 +18833,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.06,
@@ -17942,10 +19100,10 @@ null
 null
 ]
 ],
-"name": "60. Luaj me zemërim"
+"name": "71. Luaj me zemërim"
 },
 {
-"id": "JOB3",
+"id": "JOB3_1",
 "page": "motiv",
 "srcname": "JOB",
 "src": "src4/JOB3.mp4",
@@ -17953,16 +19111,12 @@ null
 1280,
 720
 ],
-"dur": 140.15,
-"pieces": [
-[
-337.8,
-477.95
-]
-],
-"style": "srf_glow",
+"dur": 69.23,
+"base": "JOB3",
+"ss": 0.0,
+"style": "box",
 "frame": "land",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -17975,21 +19129,18 @@ null
 1280,
 720
 ],
-"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
 "music_t": 12,
 "zooms": [
 6.36,
 29.02,
-52.4,
-75.04,
-101.74,
-129.18
+52.4
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.04,
@@ -18215,214 +19366,258 @@ null
 ],
 [
 67.6,
-69.48,
+69.18,
 "ndërsa po ma jepnin mua.",
 null
+]
 ],
+"name": "72. Më pushuan nga kompania që e nisa vetë",
+"lockz": 1.06
+},
+{
+"id": "JOB3_2",
+"page": "motiv",
+"srcname": "JOB",
+"src": "src4/JOB3.mp4",
+"srcwh": [
+1280,
+720
+],
+"dur": 70.86,
+"base": "JOB3",
+"ss": 69.29,
+"style": "srf_two",
+"frame": "land",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 16,
+"zooms": [
+10.13,
+32.45,
+59.89
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
 [
-69.48,
-71.88,
+0.19,
+2.59,
 "U takova me David Packard dhe Bob Noyce",
 null
 ],
 [
-71.88,
-75.78,
+2.59,
+6.49,
 "dhe u përpoqa të kërkoja falje që e kisha prishur kaq keq.",
 null
 ],
 [
-75.78,
-77.42,
+6.49,
+8.13,
 "Isha një dështim para syve të të gjithëve,",
 null
 ],
 [
-77.42,
-78.22,
+8.13,
+8.93,
 "dhe madje mendova",
 null
 ],
 [
-78.22,
-79.94,
+8.93,
+10.65,
 "të ikja nga Silicon Valley.",
 null
 ],
 [
-79.94,
-82.34,
+10.65,
+13.05,
 "Por diçka ngadalë filloi të më qartësohej.",
 null
 ],
 [
-82.34,
-86.4,
+13.05,
+17.11,
 "Ende e doja atë që bëja.",
 null
 ],
 [
-86.4,
-88.42,
+17.11,
+19.13,
 "Zhvillimet në Apple nuk e kishin ndryshuar",
 null
 ],
 [
-88.42,
-89.74,
+19.13,
+20.45,
 "këtë asnjë grimë.",
 null
 ],
 [
-89.74,
-93.38,
+20.45,
+24.09,
 "Isha refuzuar, por ende isha i dashuruar.",
 null
 ],
 [
-93.38,
-96.22,
+24.09,
+26.93,
 "Dhe kështu vendosa të filloja nga e para.",
 null
 ],
 [
-96.22,
-98.7,
+26.93,
+29.41,
 "Nuk e pashë atëherë, por doli",
 null
 ],
 [
-98.7,
-100.46,
+29.41,
+31.17,
 "që pushimi nga Apple ishte gjëja më e mirë",
 null
 ],
 [
-100.46,
-102.38,
+31.17,
+33.09,
 "që mund të më kishte ndodhur ndonjëherë.",
 null
 ],
 [
-102.38,
-105.1,
+33.09,
+35.81,
 "Rëndesën e të qenit i suksesshëm e zëvendësoi",
 null
 ],
 [
-105.1,
-107.58,
+35.81,
+38.29,
 "lehtësia e të qenit sërish fillestar,",
 null
 ],
 [
-107.58,
-109.48,
+38.29,
+40.19,
 "më pak i sigurt për çdo gjë.",
 null
 ],
 [
-109.48,
-110.72,
+40.19,
+41.43,
 "Më çliroi të hyja në një",
 null
 ],
 [
-110.72,
-112.34,
+41.43,
+43.05,
 "nga periudhat më krijuese të jetës sime.",
 null
 ],
 [
-112.34,
-114.22,
+43.05,
+44.93,
 "Gjatë pesë viteve të ardhshme,",
 null
 ],
 [
-114.22,
-115.78,
+44.93,
+46.49,
 "nisa një kompani të quajtur NeXT,",
 null
 ],
 [
-115.78,
-117.62,
+46.49,
+48.33,
 "një kompani tjetër të quajtur Pixar,",
 null
 ],
 [
-117.62,
-119.4,
+48.33,
+50.11,
 "dhe u dashurova me një grua të mrekullueshme",
 null
 ],
 [
-119.4,
-121.16,
+50.11,
+51.87,
 "që do të bëhej gruaja ime.",
 null
 ],
 [
-121.16,
-122.86,
+51.87,
+53.57,
 "Pixar krijoi filmin e parë në botë",
 null
 ],
 [
-122.86,
-125.48,
+53.57,
+56.19,
 "të animuar me kompjuter, Toy Story,",
 null
 ],
 [
-125.48,
-126.66,
+56.19,
+57.37,
 "dhe tani është studioja më",
 null
 ],
 [
-126.66,
-129.78,
+57.37,
+60.49,
 "e suksesshme e animacionit në botë.",
 null
 ],
 [
-131.11,
-133.65,
+61.82,
+64.36,
 "Në një kthesë të jashtëzakonshme ngjarjesh,",
 null
 ],
 [
-133.65,
-135.11,
+64.36,
+65.82,
 "Apple e bleu NeXT-in,",
 null
 ],
 [
-135.11,
-136.43,
+65.82,
+67.14,
 "dhe unë u ktheva në Apple,",
 null
 ],
 [
-136.43,
-138.55,
+67.14,
+69.26,
 "dhe teknologjia që zhvilluam në NeXT",
 null
 ],
 [
-138.55,
-140.1,
+69.26,
+70.81,
 "është në zemër të rilindjes së sotme të Apple.",
 null
 ]
 ],
-"name": "61. Më pushuan nga kompania që e nisa vetë",
+"name": "73. Isha refuzuar, por ende isha i dashuruar",
 "lockz": 1.06
 },
 {
-"id": "MCR4",
+"id": "MCR4_1",
 "page": "motiv",
 "srcname": "MCR",
 "src": "src4/MCR4.mp4",
@@ -18430,14 +19625,10 @@ null
 1920,
 1080
 ],
-"dur": 150.4,
-"pieces": [
-[
-458.1,
-608.5
-]
-],
-"style": "srf_rise",
+"dur": 74.47,
+"base": "MCR4",
+"ss": 0.0,
+"style": "glitch",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -18452,15 +19643,12 @@ null
 1920,
 1080
 ],
-"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 18,
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 16,
 "zooms": [
 12.07,
 34.54,
-59.9,
-87.56,
-115.48,
-137.56
+59.9
 ],
 "broll": [],
 "stars": false,
@@ -18674,210 +19862,253 @@ null
 ],
 [
 72.1,
-75.3,
+74.42,
 "e kishte thyer rekordin.",
 null
+]
 ],
+"name": "74. Mos u tërhiq para peshkaqenëve"
+},
+{
+"id": "MCR4_2",
+"page": "motiv",
+"srcname": "MCR",
+"src": "src4/MCR4.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 75.29,
+"base": "MCR4",
+"ss": 75.11,
+"style": "srf_glow",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 10,
+"zooms": [
+12.45,
+40.37,
+62.45
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
 [
-75.3,
-76.72,
+0.19,
+1.61,
 "Nëse do ta ndryshosh botën,",
 null
 ],
 [
-76.72,
-78.54,
+1.61,
+3.43,
 "ndonjëherë duhet t'i kalosh",
 null
 ],
 [
-78.54,
-80.46,
+3.43,
+5.35,
 "pengesat me kokë përpara.",
 null
 ],
 [
-81.72,
-84.16,
+6.61,
+9.05,
 "Gjatë fazës së luftës tokësore,",
 null
 ],
 [
-84.16,
-86.18,
+9.05,
+11.07,
 "kursantët dërgohen me avion në ishullin San Clemente,",
 null
 ],
 [
-86.18,
-88.28,
+11.07,
+13.17,
 "që ndodhet afër bregut të San Diegos.",
 null
 ],
 [
-88.28,
-90.14,
+13.17,
+15.03,
 "Ujërat e San Clemente janë vend",
 null
 ],
 [
-90.14,
-92.42,
+15.03,
+17.31,
 "shumimi për peshkaqenët e bardhë.",
 null
 ],
 [
-92.42,
-93.7,
+17.31,
+18.59,
 "Për ta kaluar stërvitjen SEAL,",
 null
 ],
 [
-93.7,
-94.92,
+18.59,
+19.81,
 "ka një seri notesh të gjata",
 null
 ],
 [
-94.92,
-96.34,
+19.81,
+21.23,
 "që duhet t'i përfundosh.",
 null
 ],
 [
-96.34,
-98.26,
+21.23,
+23.15,
 "Njëri është noti i natës.",
 null
 ],
 [
-98.26,
-101.72,
+23.15,
+26.61,
 "Para notit, instruktorët me kënaqësi u tregojnë kursantëve",
 null
 ],
 [
-101.72,
-103.7,
+26.61,
+28.59,
 "për të gjitha llojet e peshkaqenëve",
 null
 ],
 [
-103.7,
-107.54,
+28.59,
+32.43,
 "që jetojnë në ujërat e San Clemente.",
 null
 ],
 [
-107.54,
-111.52,
+32.43,
+36.41,
 "Megjithatë të sigurojnë që asnjë kursant",
 null
 ],
 [
-111.52,
-113.54,
+36.41,
+38.43,
 "nuk është ngrënë ndonjëherë nga peshkaqeni,",
 null
 ],
 [
-113.54,
-116.94,
+38.43,
+41.83,
 "të paktën jo sa mbajnë mend ata.",
 null
 ],
 [
-116.94,
-118.36,
+41.83,
+43.25,
 "Por të mësojnë edhe",
 null
 ],
 [
-118.36,
-121.6,
+43.25,
+46.49,
 "që nëse një peshkaqen fillon të sillet rreth teje,",
 null
 ],
 [
-121.6,
-123.6,
+46.49,
+48.49,
 "qëndro në vend.",
 null
 ],
 [
-123.6,
-125.52,
+48.49,
+50.41,
 "Mos ik duke notuar.",
 null
 ],
 [
-125.52,
-127.76,
+50.41,
+52.65,
 "Mos trego frikë.",
 null
 ],
 [
-127.76,
-128.92,
+52.65,
+53.81,
 "Dhe nëse peshkaqeni,",
 null
 ],
 [
-128.92,
-130.58,
+53.81,
+55.47,
 "i uritur për një meze mesnate,",
 null
 ],
 [
-130.58,
-133.48,
+55.47,
+58.37,
 "sulet drejt teje, mblidh gjithë forcën",
 null
 ],
 [
-133.48,
-136.02,
+58.37,
+60.91,
 "dhe godite në turi.",
 null
 ],
 [
-136.02,
-138.94,
+60.91,
+63.83,
 "Dhe ai do të kthehet e do të largohet.",
 null
 ],
 [
-138.94,
-141.52,
+63.83,
+66.41,
 "Ka shumë peshkaqenë në botë.",
 null
 ],
 [
-141.52,
-143.54,
+66.41,
+68.43,
 "Nëse shpreson ta përfundosh notin,",
 null
 ],
 [
-143.54,
-145.92,
+68.43,
+70.81,
 "do të duhet t'i përballosh.",
 null
 ],
 [
-145.92,
-148.92,
+70.81,
+73.81,
 "Pra, nëse do ta ndryshosh botën,",
 null
 ],
 [
-148.92,
-150.35,
+73.81,
+75.24,
 "mos u tërhiq para peshkaqenëve.",
 null
 ]
 ],
-"name": "62. Mos u tërhiq para peshkaqenëve"
+"name": "75. Godite peshkaqenin në turi"
 },
 {
 "id": "PGF4",
@@ -18889,13 +20120,9 @@ null
 1080
 ],
 "dur": 109.3,
-"pieces": [
-[
-407.0,
-516.3
-]
-],
-"style": "twotone",
+"base": "PGF4",
+"ss": null,
+"style": "srf_rise",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -18910,8 +20137,8 @@ null
 1920,
 1040
 ],
-"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 14,
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 16,
 "zooms": [
 6.38
 ],
@@ -18919,12 +20146,12 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.1,
 2.22,
-"thoni faleminderit",
+"Thoni faleminderit",
 null
 ],
 [
@@ -19126,7 +20353,7 @@ null
 null
 ]
 ],
-"name": "63. Synoni të bëni ndryshim"
+"name": "76. Synoni të bëni ndryshim"
 },
 {
 "id": "INK4",
@@ -19138,17 +20365,9 @@ null
 1080
 ],
 "dur": 62.7,
-"pieces": [
-[
-410.8,
-455.0
-],
-[
-559.9,
-578.4
-]
-],
-"style": "srf_letter",
+"base": "INK4",
+"ss": null,
+"style": "twotone",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -19163,8 +20382,8 @@ null
 1920,
 1000
 ],
-"music": "gravitational forces (slowed reverb).mp3",
-"music_t": 18,
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 14,
 "zooms": [
 8.25,
 44.2
@@ -19173,7 +20392,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.05,
@@ -19326,7 +20545,7 @@ null
 null
 ]
 ],
-"name": "64. Mos harro pse fillove"
+"name": "77. Mos harro pse fillove"
 },
 {
 "id": "ROK4",
@@ -19338,13 +20557,9 @@ null
 1080
 ],
 "dur": 81.6,
-"pieces": [
-[
-331.4,
-413.0
-]
-],
-"style": "box",
+"base": "ROK4",
+"ss": null,
+"style": "srf_letter",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -19359,14 +20574,14 @@ null
 1920,
 1000
 ],
-"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
-"music_t": 12,
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 16,
 "zooms": [],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.08,
@@ -19555,7 +20770,7 @@ null
 null
 ]
 ],
-"name": "65. S'ka ku të shkosh përveç përpara"
+"name": "78. S'ka ku të shkosh përveç përpara"
 },
 {
 "id": "JOB4",
@@ -19567,15 +20782,11 @@ null
 720
 ],
 "dur": 65.1,
-"pieces": [
-[
-478.8,
-543.9
-]
-],
-"style": "srf_two",
+"base": "JOB4",
+"ss": null,
+"style": "box",
 "frame": "land",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -19588,7 +20799,7 @@ null
 1280,
 720
 ],
-"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music": "gravitational forces (slowed reverb).mp3",
 "music_t": 18,
 "zooms": [
 8.06,
@@ -19598,7 +20809,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.03,
@@ -19769,7 +20980,7 @@ null
 null
 ]
 ],
-"name": "66. Mos u mjafto me më pak",
+"name": "79. Mos u mjafto me më pak",
 "lockz": 1.06
 },
 {
@@ -19782,13 +20993,9 @@ null
 1080
 ],
 "dur": 94.2,
-"pieces": [
-[
-610.0,
-704.2
-]
-],
-"style": "glitch",
+"base": "MCR5",
+"ss": null,
+"style": "srf_two",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -19803,8 +21010,8 @@ null
 1920,
 1080
 ],
-"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 10,
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 18,
 "zooms": [
 8.04,
 32.56,
@@ -19815,7 +21022,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.14,
@@ -20064,10 +21271,10 @@ null
 null
 ]
 ],
-"name": "67. Ji më i miri në momentet më të errëta"
+"name": "80. Ji më i miri në momentet më të errëta"
 },
 {
-"id": "ROK5",
+"id": "ROK5_1",
 "page": "motiv",
 "srcname": "ROK",
 "src": "src4/ROK5.mp4",
@@ -20075,20 +21282,12 @@ null
 1920,
 1080
 ],
-"dur": 120.5,
-"pieces": [
-[
-413.8,
-464.9
-],
-[
-617.5,
-686.9
-]
-],
-"style": "srf_glow",
+"dur": 58.7,
+"base": "ROK5",
+"ss": 0.0,
+"style": "glitch",
 "frame": "full",
-"grade": "vivid",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -20101,17 +21300,14 @@ null
 1920,
 1000
 ],
-"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 10,
-"zooms": [
-58.52,
-87.84
-],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 18,
+"zooms": [],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.02,
@@ -20241,153 +21437,195 @@ null
 ],
 [
 56.12,
-58.68,
+58.65,
 "Siç e dini, s'ka gjë që nuk mund ta arrini.",
 null
+]
 ],
+"name": "81. Askush s'do të punojë më shumë se unë"
+},
+{
+"id": "ROK5_2",
+"page": "motiv",
+"srcname": "ROK",
+"src": "src4/ROK5.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 61.95,
+"base": "ROK5",
+"ss": 58.55,
+"style": "srf_glow",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1000
+],
+"crop_land": [
+0,
+0,
+1920,
+1000
+],
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
+"music_t": 12,
+"zooms": [
+17.51,
+41.6
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
 [
-58.68,
-59.76,
+0.13,
+1.21,
 "Do të vazhdoni, do të",
 null
 ],
 [
-59.76,
-64.06,
+1.21,
+5.51,
 "bëheni kampionë bote. Çelësi për mua, epo,",
 null
 ],
 [
-64.06,
-66.32,
+5.51,
+7.77,
 "mendoj se një nga çelësat është: mbani mend",
 null
 ],
 [
-66.32,
-68.82,
+7.77,
+10.27,
 "nga keni ardhur, mbajeni këtë në krye",
 null
 ],
 [
-68.82,
-70.46,
+10.27,
+11.91,
 "të mendjes. Dhe kur gjërat shkojnë keq",
 null
 ],
 [
-70.46,
-72.48,
+11.91,
+13.93,
 "dhe dalin nga rruga, gjë që ndodh shpesh,",
 null
 ],
 [
-72.48,
-73.76,
+13.93,
+15.21,
 "kur të fishkëllejnë jashtë sallës,",
 null
 ],
 [
-73.76,
-76.1,
+15.21,
+17.55,
 "kur po del nga një lëndim, apo njerëzit",
 null
 ],
 [
-76.1,
-77.06,
+17.55,
+18.51,
 "po të shlyejnë,",
 null
 ],
 [
-77.06,
-78.54,
+18.51,
+19.99,
 "a do t'ia dilni?",
 null
 ],
 [
-78.54,
-80.42,
+19.99,
+21.87,
 "E di, çdo gjë nga këto, e ke në dorë.",
 null
 ],
 [
-80.42,
-82.26,
+21.87,
+23.71,
 "Duhet ta mbash këtu brenda,",
 null
 ],
 [
-82.26,
-85.24,
+23.71,
+26.69,
 "dhe vërtet duhet,",
 null
 ],
 [
-85.24,
-86.92,
+26.69,
+28.37,
 "duhet të të shtyjë përpara, duhet,",
 null
 ],
 [
-86.92,
-87.84,
+28.37,
+29.29,
 "më funksionon mua.",
 null
 ],
 [
-87.84,
-89.72,
+29.29,
+31.17,
 "Duhet të të shtyjë përpara. E ke",
 null
 ],
 [
-89.72,
-90.68,
+31.17,
+32.13,
 "gjithë talentin e botës.",
 null
 ],
 [
-90.68,
-91.98,
+32.13,
+33.43,
 "E ke të gjithin këtu.",
 null
 ],
 [
-91.98,
-93.16,
+33.43,
+34.61,
 "Në fakt, dy gjërat që dua",
 null
 ],
 [
-93.16,
-95.04,
+34.61,
+36.49,
 "të them janë: duhet",
 null
 ],
 [
-95.04,
-98.08,
+36.49,
+39.53,
 "të jeni punëtorët më të palodhur në dhomë dhe",
 null
 ],
 [
-98.08,
-99.91,
+39.53,
+41.36,
 "ta ktheni",
 null
 ],
 [
-99.91,
-100.81,
+41.36,
+42.26,
 "në fitore.",
 null
 ]
 ],
-"name": "68. Askush s'do të punojë më shumë se unë"
+"name": "82. Mbaj mend nga ke ardhur"
 },
 {
-"id": "JOB5",
+"id": "JOB5_1",
 "page": "motiv",
 "srcname": "JOB",
 "src": "src4/JOB5.mp4",
@@ -20395,16 +21633,12 @@ null
 1280,
 720
 ],
-"dur": 118.1,
-"pieces": [
-[
-544.3,
-662.4
-]
-],
+"dur": 62.75,
+"base": "JOB5",
+"ss": 0.0,
 "style": "srf_rise",
 "frame": "land",
-"grade": "lift",
+"grade": "vivid",
 "crop": [
 0,
 0,
@@ -20417,20 +21651,17 @@ null
 1280,
 720
 ],
-"music": "gravitational forces (slowed reverb).mp3",
-"music_t": 10,
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 18,
 "zooms": [
 12.77,
-41.94,
-64.42,
-89.6,
-111.7
+41.94
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.0,
@@ -20602,142 +21833,185 @@ null
 ],
 [
 60.78,
-62.82,
+62.7,
 "e të menduarit se ke diçka për të humbur.",
 null
+]
 ],
+"name": "83. Sikur sot të ishte dita e fundit",
+"lockz": 1.06
+},
+{
+"id": "JOB5_2",
+"page": "motiv",
+"srcname": "JOB",
+"src": "src4/JOB5.mp4",
+"srcwh": [
+1280,
+720
+],
+"dur": 55.47,
+"base": "JOB5",
+"ss": 62.63,
+"style": "twotone",
+"frame": "land",
+"grade": "lift",
+"crop": [
+0,
+0,
+1280,
+720
+],
+"crop_land": [
+0,
+0,
+1280,
+720
+],
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 18,
+"zooms": [
+9.29,
+35.19
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-Lime-Transparent.png",
+"units": [
 [
-62.82,
-64.66,
+0.19,
+2.03,
 "Je tashmë i zhveshur.",
 null
 ],
 [
-64.66,
-68.62,
+2.03,
+5.99,
 "Nuk ka asnjë arsye të mos e ndjekësh zemrën.",
 null
 ],
 [
-68.62,
-72.66,
+5.99,
+10.03,
 "Rreth një vit më parë, më diagnostikuan me kancer.",
 null
 ],
 [
-72.66,
-75.04,
+10.03,
+12.41,
 "Bëra një skanim në 7:30 të mëngjesit,",
 null
 ],
 [
-75.04,
-78.08,
+12.41,
+15.45,
 "dhe tregonte qartë një tumor në pankreas.",
 null
 ],
 [
-78.08,
-80.86,
+15.45,
+18.23,
 "As nuk e dija çfarë ishte pankreasi.",
 null
 ],
 [
-80.86,
-83.66,
+18.23,
+21.03,
 "Mjekët më thanë që ky ishte pothuajse me siguri",
 null
 ],
 [
-83.66,
-85.82,
+21.03,
+23.19,
 "një lloj kanceri që s'shërohet,",
 null
 ],
 [
-85.82,
-87.34,
+23.19,
+24.71,
 "dhe që duhej të prisja të jetoja",
 null
 ],
 [
-87.34,
-90.42,
+24.71,
+27.79,
 "jo më shumë se tre deri në gjashtë muaj.",
 null
 ],
 [
-90.42,
-92.44,
+27.79,
+29.81,
 "Mjeku im më këshilloi të shkoja në shtëpi",
 null
 ],
 [
-92.44,
-94.78,
+29.81,
+32.15,
 "e t'i rregulloja punët,",
 null
 ],
 [
-94.78,
-98.46,
+32.15,
+35.83,
 "që në gjuhën e mjekëve do të thotë: përgatitu të vdesësh.",
 null
 ],
 [
-98.46,
-100.64,
+35.83,
+38.01,
 "Do të thotë të përpiqesh t'u tregosh fëmijëve",
 null
 ],
 [
-100.64,
-103.64,
+38.01,
+41.01,
 "gjithçka që mendoje se do të kishe 10 vitet e ardhshme",
 null
 ],
 [
-103.64,
-106.48,
+41.01,
+43.85,
 "për t'ua treguar, vetëm në pak muaj.",
 null
 ],
 [
-106.48,
-108.84,
+43.85,
+46.21,
 "Do të thotë të sigurohesh që gjithçka është rregulluar,",
 null
 ],
 [
-108.84,
-110.24,
+46.21,
+47.61,
 "që të jetë sa më e lehtë",
 null
 ],
 [
-110.24,
-112.24,
+47.61,
+49.61,
 "për familjen tënde.",
 null
 ],
 [
-112.24,
-114.62,
+49.61,
+51.99,
 "Do të thotë t'u thuash lamtumirë.",
 null
 ],
 [
-116.04,
-118.05,
+53.41,
+55.42,
 "Jetova me atë diagnozë gjithë ditën.",
 null
 ]
 ],
-"name": "69. Sikur sot të ishte dita e fundit",
+"name": "84. Përgatitu të thuash lamtumirë",
 "lockz": 1.06
 },
 {
-"id": "MCR6",
+"id": "MCR6_1",
 "page": "motiv",
 "srcname": "MCR",
 "src": "src4/MCR6.mp4",
@@ -20745,14 +22019,10 @@ null
 1920,
 1080
 ],
-"dur": 132.2,
-"pieces": [
-[
-705.8,
-838.0
-]
-],
-"style": "twotone",
+"dur": 62.81,
+"base": "MCR6",
+"ss": 0.0,
+"style": "srf_letter",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -20768,13 +22038,10 @@ null
 1080
 ],
 "music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
-"music_t": 16,
+"music_t": 14,
 "zooms": [
 11.0,
-43.34,
-66.18,
-88.64,
-114.18
+43.34
 ],
 "broll": [],
 "stars": false,
@@ -20952,207 +22219,250 @@ null
 ],
 [
 60.98,
-63.58,
+62.76,
 "që disa kursantë ishin gati të dorëzoheshin.",
 null
+]
 ],
+"name": "85. Fillo të këndosh kur je në baltë"
+},
+{
+"id": "MCR6_2",
+"page": "motiv",
+"srcname": "MCR",
+"src": "src4/MCR6.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 68.81,
+"base": "MCR6",
+"ss": 63.39,
+"style": "box",
+"frame": "full",
+"grade": "lift",
+"crop": [
+0,
+0,
+1920,
+1080
+],
+"crop_land": [
+0,
+0,
+1920,
+1080
+],
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 14,
+"zooms": [
+6.41,
+31.47,
+58.71
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Transparent.png",
+"units": [
 [
-63.58,
-64.76,
+0.19,
+1.37,
 "Kishte ende mbi tetë",
 null
 ],
 [
-64.76,
-66.16,
+1.37,
+2.77,
 "orë deri në lindjen e diellit.",
 null
 ],
 [
-66.16,
-69.74,
+2.77,
+6.35,
 "Tetë orë të tjera me të ftohtë që të depërton në kocka.",
 null
 ],
 [
-69.74,
-71.66,
+6.35,
+8.27,
 "Kërcitja e dhëmbëve dhe rënkimet",
 null
 ],
 [
-71.66,
-73.48,
+8.27,
+10.09,
 "e kursantëve që dridheshin ishin aq të forta,",
 null
 ],
 [
-73.48,
-76.3,
+10.09,
+12.91,
 "sa s'dëgjohej asgjë tjetër.",
 null
 ],
 [
-76.3,
-78.38,
+12.91,
+14.99,
 "Dhe pastaj, një zë",
 null
 ],
 [
-78.38,
-80.9,
+14.99,
+17.51,
 "filloi të jehonte në errësirë.",
 null
 ],
 [
-80.9,
-83.92,
+17.51,
+20.53,
 "Një zë që këndonte.",
 null
 ],
 [
-83.92,
-85.94,
+20.53,
+22.55,
 "Kënga ishte tmerrësisht e pa akorduar,",
 null
 ],
 [
-85.94,
-89.5,
+22.55,
+26.11,
 "por këndohej me entuziazëm të madh.",
 null
 ],
 [
-89.5,
-91.06,
+26.11,
+27.67,
 "Një zë u bë dy,",
 null
 ],
 [
-91.06,
-92.6,
+27.67,
+29.21,
 "dhe dy u bënë tre,",
 null
 ],
 [
-92.6,
-93.36,
+29.21,
+29.97,
 "dhe shumë shpejt,",
 null
 ],
 [
-93.36,
-95.26,
+29.97,
+31.87,
 "e gjithë klasa po këndonte.",
 null
 ],
 [
-95.26,
-97.5,
+31.87,
+34.11,
 "Instruktorët na kërcënuan me më shumë kohë",
 null
 ],
 [
-97.5,
-98.8,
+34.11,
+35.41,
 "në baltë nëse vazhdonim të këndonim,",
 null
 ],
 [
-98.8,
-100.46,
+35.41,
+37.07,
 "por kënga vazhdoi,",
 null
 ],
 [
-100.46,
-103.88,
+37.07,
+40.49,
 "dhe disi balta dukej pak më e ngrohtë,",
 null
 ],
 [
-103.88,
-105.72,
+40.49,
+42.33,
 "era pak më e butë,",
 null
 ],
 [
-105.72,
-108.52,
+42.33,
+45.13,
 "dhe agimi jo aq larg.",
 null
 ],
 [
-108.52,
-110.0,
+45.13,
+46.61,
 "Nëse kam mësuar diçka",
 null
 ],
 [
-110.0,
-112.6,
+46.61,
+49.21,
 "gjatë udhëtimeve nëpër botë,",
 null
 ],
 [
-112.6,
-114.54,
+49.21,
+51.15,
 "është fuqia e shpresës.",
 null
 ],
 [
-114.54,
-116.44,
+51.15,
+53.05,
 "Fuqia e një njeriu.",
 null
 ],
 [
-116.44,
-119.0,
+53.05,
+55.61,
 "Një Uashington, një Linkoln, King, Mandela,",
 null
 ],
 [
-119.0,
-122.22,
+55.61,
+58.83,
 "madje edhe një vajzë e re nga Pakistani, Malala.",
 null
 ],
 [
-122.22,
-123.8,
+58.83,
+60.41,
 "Një njeri mund ta ndryshojë",
 null
 ],
 [
-123.8,
-126.5,
+60.41,
+63.11,
 "botën duke u dhënë njerëzve shpresë.",
 null
 ],
 [
-126.5,
-129.36,
+63.11,
+65.97,
 "Pra, nëse do ta ndryshosh botën,",
 null
 ],
 [
-129.36,
-130.52,
+65.97,
+67.13,
 "fillo të këndosh kur je",
 null
 ],
 [
-130.52,
-132.15,
+67.13,
+68.76,
 "në baltë deri në qafë.",
 null
 ]
 ],
-"name": "70. Fillo të këndosh kur je në baltë"
+"name": "86. Fuqia e shpresës"
 },
 {
-"id": "ROK6",
+"id": "ROK6_1",
 "page": "motiv",
 "srcname": "ROK",
 "src": "src4/ROK6.mp4",
@@ -21160,16 +22470,12 @@ null
 1920,
 1080
 ],
-"dur": 152.0,
-"pieces": [
-[
-465.0,
-617.0
-]
-],
-"style": "srf_letter",
+"dur": 67.92,
+"base": "ROK6",
+"ss": 0.0,
+"style": "srf_two",
 "frame": "full",
-"grade": "moody",
+"grade": "lift",
 "crop": [
 0,
 0,
@@ -21182,25 +22488,22 @@ null
 1920,
 1000
 ],
-"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
 "music_t": 10,
 "zooms": [
 18.79,
-54.15,
-76.97,
-101.57,
-127.0
+54.15
 ],
 "broll": [],
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.0,
 2.53,
-"është ajo, sërish, sepse ka pak",
+"Është ajo, sërish, sepse ka pak",
 null
 ],
 [
@@ -21379,222 +22682,265 @@ null
 ],
 [
 65.75,
-68.43,
+67.87,
 "E di, është koha për veprim. Njësoj si ju në një ndeshje.",
 null
+]
 ],
+"name": "87. Çdo dhimbje është e përkohshme"
+},
+{
+"id": "ROK6_2",
+"page": "motiv",
+"srcname": "ROK",
+"src": "src4/ROK6.mp4",
+"srcwh": [
+1920,
+1080
+],
+"dur": 83.76,
+"base": "ROK6",
+"ss": 68.24,
+"style": "glitch",
+"frame": "full",
+"grade": "vivid",
+"crop": [
+0,
+0,
+1920,
+1000
+],
+"crop_land": [
+0,
+0,
+1920,
+1000
+],
+"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
+"music_t": 12,
+"zooms": [
+8.73,
+33.33,
+58.76
+],
+"broll": [],
+"stars": false,
+"leaks": false,
+"igc": 0,
+"logo": "Motivational-M-White-Outline-Transparent.png",
+"units": [
 [
-68.43,
-70.19,
+0.19,
+1.95,
 "Po më kap frika sepse po mendoj: burrë,",
 null
 ],
 [
-70.19,
-72.55,
+1.95,
+4.31,
 "po çfarë ndodh nëse unë, nëse unë,",
 null
 ],
 [
-72.55,
-75.21,
+4.31,
+6.97,
 "më zë diçka apo diçka e tillë, e di,",
 null
 ],
 [
-75.21,
-76.01,
+6.97,
+7.77,
 "nuk e di. Mendja fillon",
 null
 ],
 [
-76.01,
-77.01,
+7.77,
+8.77,
 "të të luajë në atë moment.",
 null
 ],
 [
-77.01,
-79.87,
+8.77,
+11.63,
 "Janë 35,000 njerëz, adrenalina të vlon, mendon: burrë,",
 null
 ],
 [
-79.87,
-81.03,
+11.63,
+12.79,
 "po sikur ta humbas këmbën",
 null
 ],
 [
-81.03,
-82.27,
+12.79,
+14.03,
 "apo diçka e tillë, nëse",
 null
 ],
 [
-82.27,
-84.51,
+14.03,
+16.27,
 "sapo i kam bërë diçka arteries.",
 null
 ],
 [
-84.51,
-86.23,
+16.27,
+17.99,
 "Lëvizja e fundit e ndeshjes është goditja e tij",
 null
 ],
 [
-86.23,
-89.61,
+17.99,
+21.37,
 "e madhe përfundimtare dhe e mbaj mend që po ngrihem",
 null
 ],
 [
-89.61,
-91.17,
+21.37,
+22.93,
 "dhe po kthehem kështu, sepse",
 null
 ],
 [
-91.17,
-92.71,
+22.93,
+24.47,
 "duhet të bie drejt tij.",
 null
 ],
 [
-92.71,
-94.01,
+24.47,
+25.77,
 "Do të më godasë me goditjen e tij të madhe.",
 null
 ],
 [
-94.01,
-96.35,
+25.77,
+28.11,
 "Mbaj mend që u ktheva drejt John dhe ai thotë,",
 null
 ],
 [
-96.35,
-98.71,
+28.11,
+30.47,
 "dhe mbaj mend që mendova me vete: o Zot,",
 null
 ],
 [
-98.71,
-100.25,
+30.47,
+32.01,
 "të lutem, mos lejo të jetë shumë keq.",
 null
 ],
 [
-100.25,
-102.01,
+32.01,
+33.77,
 "Vetëm kujdesu për mua.",
 null
 ],
 [
-102.01,
-104.37,
+33.77,
+36.13,
 "Kujdesu për mua. Bam!",
 null
 ],
 [
-107.24,
-109.64,
+39.0,
+41.4,
 "Vij prapa skenës. Arrij prapa.",
 null
 ],
 [
-109.64,
-112.44,
+41.4,
+44.2,
 "Nuk lëviz dot, tani po nervozohem pak.",
 null
 ],
 [
-112.44,
-114.18,
+44.2,
+45.94,
 "Hip në avion, nxitoj në shtëpi",
 null
 ],
 [
-114.18,
-116.9,
+45.94,
+48.66,
 "te mjekët e mi në Florida dhe",
 null
 ],
 [
-118.04,
-120.9,
+49.8,
+52.66,
 "bëj rezonancë, zbuloj që e kam",
 null
 ],
 [
-120.9,
-124.66,
+52.66,
+56.42,
 "këputur plotësisht muskulin aduktor, majën e aduktorit",
 null
 ],
 [
-124.66,
-127.16,
+56.42,
+58.92,
 "dhe majën e kuadricepsit nga legeni.",
 null
 ],
 [
-127.16,
-129.96,
+58.92,
+61.72,
 "Ajo për të cilën isha krenar",
 null
 ],
 [
-129.96,
-132.62,
+61.72,
+64.38,
 "ishte që dola me këmbët e mia,",
 null
 ],
 [
-132.62,
-134.1,
+64.38,
+65.86,
 "por jo vetëm kaq, por në këtë moment",
 null
 ],
 [
-134.1,
-137.26,
+65.86,
+69.02,
 "kur shanset janë kundër teje, njerëzit",
 null
 ],
 [
-137.26,
-139.46,
+69.02,
+71.22,
 "po shikojnë, ekipi yt varet nga ti.",
 null
 ],
 [
-139.46,
-142.72,
+71.22,
+74.48,
 "Ose thua \"mbarova\", ose",
 null
 ],
 [
-142.72,
-146.26,
+74.48,
+78.02,
 "thua: çfarëdo që po ndodh,",
 null
 ],
 [
-146.26,
-148.94,
+78.02,
+80.7,
 "është e përkohshme, dhe kjo do të më ngrejë",
 null
 ],
 [
-148.94,
-151.95,
+80.7,
+83.71,
 "në një moment më tej në rrugë.",
 null
 ]
 ],
-"name": "71. Çdo dhimbje është e përkohshme"
+"name": "88. Gjithçka është e përkohshme"
 },
 {
 "id": "JOB6",
@@ -21606,13 +22952,9 @@ null
 720
 ],
 "dur": 78.1,
-"pieces": [
-[
-699.5,
-777.6
-]
-],
-"style": "box",
+"base": "JOB6",
+"ss": null,
+"style": "srf_glow",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -21627,8 +22969,8 @@ null
 1280,
 720
 ],
-"music": "0deed8cf-7ca0-4bce-ad4d-bef10ba97cce.mp4",
-"music_t": 18,
+"music": "gravitational forces (slowed reverb).mp3",
+"music_t": 10,
 "zooms": [
 13.76,
 36.06,
@@ -21638,7 +22980,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-Lime-Transparent.png",
+"logo": "Motivational-M-White-Transparent.png",
 "units": [
 [
 0.22,
@@ -21839,7 +23181,7 @@ null
 null
 ]
 ],
-"name": "72. Koha jote është e kufizuar",
+"name": "89. Koha jote është e kufizuar",
 "lockz": 1.06
 },
 {
@@ -21852,13 +23194,9 @@ null
 1080
 ],
 "dur": 74.4,
-"pieces": [
-[
-839.0,
-913.4
-]
-],
-"style": "srf_two",
+"base": "MCR7",
+"ss": null,
+"style": "srf_rise",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -21873,8 +23211,8 @@ null
 1920,
 1080
 ],
-"music": "3767fdb2-8fb5-4fbb-b801-e84d51560560.mp4",
-"music_t": 14,
+"music": "c8c75df3-0d07-4292-a8d4-38749fa4bb74.mp4",
+"music_t": 16,
 "zooms": [
 7.26,
 29.86,
@@ -21884,7 +23222,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Outline-Transparent.png",
+"logo": "Motivational-M-Lime-Transparent.png",
 "units": [
 [
 0.08,
@@ -22115,7 +23453,7 @@ null
 null
 ]
 ],
-"name": "73. Kurrë mos i bjer ziles"
+"name": "90. Kurrë mos i bjer ziles"
 },
 {
 "id": "JOB7",
@@ -22127,15 +23465,11 @@ null
 720
 ],
 "dur": 83.8,
-"pieces": [
-[
-788.2,
-872.0
-]
-],
-"style": "glitch",
+"base": "JOB7",
+"ss": null,
+"style": "twotone",
 "frame": "land",
-"grade": "lift",
+"grade": "moody",
 "crop": [
 0,
 0,
@@ -22148,8 +23482,8 @@ null
 1280,
 720
 ],
-"music": "gravitational forces (slowed reverb).mp3",
-"music_t": 18,
+"music": "1fb24b47-c53d-4982-aece-1854bbe59c86.mp4",
+"music_t": 16,
 "zooms": [
 8.27,
 35.01,
@@ -22159,7 +23493,7 @@ null
 "stars": false,
 "leaks": false,
 "igc": 0,
-"logo": "Motivational-M-White-Transparent.png",
+"logo": "Motivational-M-White-Outline-Transparent.png",
 "units": [
 [
 0.19,
@@ -22366,7 +23700,7 @@ null
 null
 ]
 ],
-"name": "74. Qëndro i uritur, qëndro i guximshëm",
+"name": "91. Qëndro i uritur, qëndro i guximshëm",
 "lockz": 1.06
 }
 ]
