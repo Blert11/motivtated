@@ -26,7 +26,7 @@ STY = {
     # caption looks taken from the @muslimani.ideal references: geometric sans (Poppins), max 2 lines, centred.
     #          measure font file          em  case
     'ig':      ('SQ Inter Bold',     'SQInterBold.ttf',        44, 'norm',  None, None, 0),   # Instagram-style: small text, own box per line
-    'box':     ('Poppins SemiBold',  'Poppins-SemiBold.ttf',   68, 'norm',  None, None, 0),   # red box slides word to word
+    'box':     ('Poppins SemiBold',  'Poppins-SemiBold.ttf',   68, 'norm',  None, None, 0),   # clean white Poppins, whole caption fades + settles (Blert likes this one: STB2_1)
     'twotone': ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # line 1 medium, line 2 bold, red keyword
     'glitch':  ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # RGB split that settles, gold/red keyword
     'punch':   ('Montserrat Black',  'Montserrat-Black.ttf',   66, 'upper', None, None, 0),   # heavy caps, red keyword; short lines go big & red
@@ -35,7 +35,15 @@ STY = {
     'srf_letter': ('Editorial Today', 'EditorialToday-Regular.otf', 74, 'norm', None, None, 0),         # letters blur in one after another
     'srf_two':    ('Gloock', 'Gloock-Regular.ttf', 72, 'norm', None, None, 0),                         # Gloock line + warm Fraunces italic line
     'srf_glow':   ('Cormorant Garamond SemiBold', 'CormorantGaramond-SemiBoldItalic.ttf', 98, 'norm', None, None, 0),  # big italic with a soft halo
+    # 2026-12-24 (Blert): simple captions only. The whole phrase fades in softly, nothing slides, no letter-by-letter.
+    'srf_ed':    ('Editorial Today', 'EditorialToday-Regular.otf', 68, 'norm', None, None, 0),        # the TRP5_2 serif, plain fade
+    'srf_book':  ('Noto Serif Medium', 'NotoSerif-Medium.ttf', 60, 'norm', None, None, 0),            # small book serif + soft shadow (@deen9.2 ref)
+    'srf_ital':  ('Merriweather', 'Merriweather-Italic.ttf', 62, 'norm', None, None, 0),              # italic serif + drop shadow (@lyrics_lelaa ref)
+    'ital_gold': ('Poppins SemiBold', 'Poppins-SemiBoldItalic.ttf', 58, 'norm', None, None, 0),       # small yellow italic (@heartinverses19 ref)
+    'mont':      ('Montserrat Medium', 'Montserrat-Medium.ttf', 58, 'norm', None, None, 3),           # small tracked Montserrat (@motivated_____ ref), sentence case
 }
+SIMPLE = ('srf_ed', 'srf_book', 'srf_ital', 'ital_gold', 'mont')
+GOLDY = '&H42D7F5&'
 SERIF = ('srf_rise', 'srf_letter', 'srf_two', 'srf_glow')
 CREAM, WARM = '&HDCEEF7&', '&H8CC8F2&'
 IGC = 0
@@ -146,7 +154,7 @@ def build_ass(units, style, path):
         sz0 = int(size * 1.6) if big else size
         for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
             fs = ass_size(sz, style)
-            lh = sz * (0.98 if case == 'upper' else 1.08)     # tight line spacing
+            lh = sz * (0.90 if case == 'upper' else 0.95)     # tight line spacing (Blert 2026-12-24: smaller)
             if style == 'ig': lh = fs + 2 * 10 + 2               # boxes sit just apart
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
             if style == 'ig':             # small text, each line on its own box; the whole phrase fades in together
@@ -157,6 +165,21 @@ def build_ass(units, style, path):
                     body = '{\\c' + c1 + '}' + ' '.join(ws)
                 intro = f'\\pos({x},{y})\\3c&H{bx[4:]}\\3a{bx[:4]}&\\fad(150,110)\\fscx103\\fscy103\\t(0,200,\\fscx100\\fscy100)'
                 ev.append((lh, t0, t1, 1, 'IG', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
+                continue
+            if style in SIMPLE:           # whole phrase fades in, no movement
+                plain = join(ws, cuts)
+                fade = f'\\pos({x},{y})\\fad(150,110)\\blur3\\t(0,200,\\blur0.6)'
+                if style == 'srf_ed':
+                    tag = '\\bord0.8\\shad2\\4a&H78&'
+                elif style == 'srf_book':
+                    tag = '\\bord0.6\\shad2.4\\4a&H5A&'
+                elif style == 'srf_ital':
+                    tag = '\\i1\\bord0.6\\shad2.6\\4a&H50&'
+                elif style == 'ital_gold':
+                    tag = '\\i1\\c' + GOLDY + '\\bord0.8\\shad1.8\\4a&H70&'
+                else:   # mont
+                    tag = f'\\fsp{sp}\\1a&H18&\\bord0.6\\shad1.6\\4a&H78&'
+                ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{fade}{tag}}}' + arabic(plain, font, fs, sp)))
                 continue
             if style == 'box':            # whole caption fades/scales in together, no per-word lighting
                 intro = f'\\pos({x},{y})\\fad(160,120)\\fscx106\\fscy106\\blur4\\t(0,240,\\fscx100\\fscy100\\blur0.8)'
@@ -169,7 +192,7 @@ def build_ass(units, style, path):
                     body = '{\\fnPoppins Medium}' + ' '.join(map(c2, l1)) + '\\N{\\fnPoppins Bold\\fs' + str(int(fs * 1.06)) + '}' + ' '.join(map(c2, l2))
                 else:
                     body = ' '.join(map(c2, ws))
-                intro = f'\\move({x},{y + 16},{x},{y},0,260)\\fad(170,130)\\blur4\\t(0,240,\\blur0.8)'
+                intro = f'\\pos({x},{y})\\fad(170,130)\\blur4\\t(0,240,\\blur0.8)'      # no slide
                 ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, 'Poppins Bold', fs)))
                 continue
             if style == 'glitch':
