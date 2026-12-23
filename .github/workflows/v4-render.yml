@@ -4,7 +4,7 @@ name: V4 render
 'on':
   push:
     branches: [v4-work]
-    paths: ['clips_v4.json', 'redo4.txt']
+    paths: ['clips_v4.json', 'redo4.txt', 'only4.txt']
 permissions:
   contents: write
 jobs:
@@ -18,13 +18,14 @@ jobs:
           sparse-checkout: |
             clips_v4.json
             redo4.txt
+            only4.txt
       - id: p
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view v4-final -R ${{ github.repository }} >/dev/null 2>&1 || gh release create v4-final -R ${{ github.repository }} --title "Albanian clips v4" --notes "v4 renders" --prerelease
           gh release view v4-final -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
-          echo "ids=$(python3 -c "import json;h=set(open('have.txt').read().split());r=set(open('redo4.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_v4.json')) if c['id']+'.mp4' not in h or c['id'] in r]))")" >> "$GITHUB_OUTPUT"
+          echo "ids=$(python3 -c "import json;h=set(open('have.txt').read().split());r=set(open('redo4.txt').read().split());import os;o=set(open('only4.txt').read().split()) if os.path.exists('only4.txt') else set();print(json.dumps([c['id'] for c in json.load(open('clips_v4.json')) if (c['id']+'.mp4' not in h or c['id'] in r) and (not o or c.get('base',c['id']) in o)]))")" >> "$GITHUB_OUTPUT"
   render:
     needs: plan
     if: needs.plan.outputs.ids != '[]'
