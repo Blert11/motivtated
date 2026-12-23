@@ -54,7 +54,7 @@ class Media(lane2.Media):
         return self._release
 
 
-SHAPES = {(1080, 1920), (1080, 1440), (1080, 1080)}   # 9:16, 3:4 and square Shorts
+SHAPES = {(1080, 1920), (1080, 1440), (1080, 1080), (1920, 1080)}   # 9:16, 3:4, square, and 16:9 for low-res sources
 
 
 def probe(video, max_seconds=MAX_SECONDS):
@@ -68,7 +68,7 @@ def probe(video, max_seconds=MAX_SECONDS):
     except (OSError, subprocess.SubprocessError, ValueError, KeyError, StopIteration):
         raise Stop('ffprobe failed or media lacks video/audio.') from None
     require(v['codec_name'] == 'h264' and a['codec_name'] == 'aac', 'Posting requires H.264 video and AAC audio.')
-    require((v['width'], v['height']) in SHAPES, 'Expected a 1080x1920, 1080x1440 or 1080x1080 export.')
+    require((v['width'], v['height']) in SHAPES, 'Expected a 1080x1920, 1080x1440, 1080x1080 or 1920x1080 export.')
     require(3 <= duration <= max_seconds, f'Expected clip duration between 3 and {max_seconds} seconds.')
     return {'duration_seconds': duration, 'width': v['width'], 'height': v['height']}
 
