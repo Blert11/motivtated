@@ -11,7 +11,7 @@
 "dur": 60.35,
 "base": "MAN1",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -179,7 +179,7 @@ null
 "dur": 67.95,
 "base": "MAN1",
 "ss": 60.15,
-"style": "twotone",
+"style": "crimson",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -359,7 +359,7 @@ null
 "dur": 68.34,
 "base": "HON1",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "caps_sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -576,7 +576,7 @@ null
 "dur": 65.0,
 "base": "HON1",
 "ss": 68.5,
-"style": "box",
+"style": "srf_book",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -817,7 +817,7 @@ null
 "dur": 60.82,
 "base": "ADV2",
 "ss": 0.0,
-"style": "srf_two",
+"style": "box",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -990,7 +990,7 @@ null
 "dur": 64.18,
 "base": "ADV2",
 "ss": 61.22,
-"style": "glitch",
+"style": "sora",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -1170,7 +1170,7 @@ null
 "dur": 65.81,
 "base": "PWR1",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "caps_pop",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -1349,7 +1349,7 @@ null
 "dur": 54.47,
 "base": "PWR1",
 "ss": 65.93,
-"style": "srf_rise",
+"style": "twotone",
 "frame": "full",
 "grade": "golden",
 "crop": [
@@ -1534,7 +1534,7 @@ null
 "dur": 62.81,
 "base": "STB1",
 "ss": 0.0,
-"style": "twotone",
+"style": "box",
 "frame": "full",
 "grade": "rich",
 "crop": [
@@ -1753,7 +1753,7 @@ null
 "dur": 75.87,
 "base": "STB1",
 "ss": 62.88,
-"style": "srf_letter",
+"style": "ital_gold",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -1996,7 +1996,7 @@ null
 "dur": 106.85,
 "base": "MAN2",
 "ss": null,
-"style": "box",
+"style": "caps_crim",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -2310,7 +2310,7 @@ null
 "dur": 61.42,
 "base": "HON2",
 "ss": 0.0,
-"style": "srf_two",
+"style": "mont",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -2550,7 +2550,7 @@ null
 "dur": 67.08,
 "base": "HON2",
 "ss": 61.72,
-"style": "glitch",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -2803,7 +2803,7 @@ null
 "dur": 85.18,
 "base": "ADV3",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "crimson",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -3067,7 +3067,7 @@ null
 "dur": 85.54,
 "base": "ADV3",
 "ss": 85.86,
-"style": "srf_rise",
+"style": "caps_sora",
 "frame": "full",
 "grade": "golden",
 "crop": [
@@ -3345,7 +3345,7 @@ null
 "dur": 55.15,
 "base": "PWR2",
 "ss": 0.0,
-"style": "twotone",
+"style": "srf_book",
 "frame": "full",
 "grade": "rich",
 "crop": [
@@ -3537,7 +3537,7 @@ null
 "dur": 61.34,
 "base": "PWR2",
 "ss": 56.91,
-"style": "srf_letter",
+"style": "box",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -3728,7 +3728,7 @@ null
 "dur": 55.53,
 "base": "STB2",
 "ss": 0.0,
-"style": "box",
+"style": "sora",
 "frame": "full",
 "grade": "warm",
 "crop": [
@@ -3911,7 +3911,7 @@ null
 "dur": 81.3,
 "base": "STB2",
 "ss": 55.6,
-"style": "srf_two",
+"style": "caps_pop",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -4172,7 +4172,7 @@ null
 "dur": 80.06,
 "base": "MAN3",
 "ss": 0.0,
-"style": "glitch",
+"style": "twotone",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -4401,7 +4401,7 @@ null
 "dur": 79.22,
 "base": "MAN3",
 "ss": 80.88,
-"style": "srf_glow",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -4636,7 +4636,7 @@ null
 "dur": 69.67,
 "base": "HON3",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "ital_gold",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -4871,7 +4871,7 @@ null
 "dur": 65.09,
 "base": "HON3",
 "ss": 69.91,
-"style": "twotone",
+"style": "caps_crim",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -5112,7 +5112,7 @@ null
 "dur": 81.39,
 "base": "ADV4",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "mont",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -5625,7 +5625,7 @@ null
 "dur": 70.2,
 "base": "PWR3",
 "ss": null,
-"style": "srf_two",
+"style": "crimson",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -5848,7 +5848,7 @@ null
 "dur": 74.67,
 "base": "STB3",
 "ss": 0.0,
-"style": "glitch",
+"style": "caps_sora",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -6115,7 +6115,7 @@ null
 "dur": 77.06,
 "base": "STB3",
 "ss": 74.74,
-"style": "srf_glow",
+"style": "srf_book",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -6403,7 +6403,7 @@ null
 "dur": 100.7,
 "base": "MAN4",
 "ss": null,
-"style": "srf_rise",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -6687,7 +6687,7 @@ null
 "dur": 92.1,
 "base": "PWR4",
 "ss": null,
-"style": "twotone",
+"style": "sora",
 "frame": "full",
 "grade": "rich",
 "crop": [
@@ -6977,7 +6977,7 @@ null
 "dur": 105.2,
 "base": "STB4",
 "ss": null,
-"style": "srf_letter",
+"style": "caps_pop",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -7417,7 +7417,7 @@ null
 "dur": 72.9,
 "base": "PWR5",
 "ss": null,
-"style": "box",
+"style": "twotone",
 "frame": "full",
 "grade": "warm",
 "crop": [
@@ -7688,7 +7688,7 @@ null
 "dur": 104.75,
 "base": "STB5",
 "ss": null,
-"style": "srf_two",
+"style": "box",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -8001,7 +8001,7 @@ null
 "dur": 66.75,
 "base": "PWR6",
 "ss": 0.0,
-"style": "glitch",
+"style": "ital_gold",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -8217,7 +8217,7 @@ null
 "dur": 55.89,
 "base": "PWR6",
 "ss": 67.11,
-"style": "srf_glow",
+"style": "caps_crim",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -8427,7 +8427,7 @@ null
 "dur": 58.57,
 "base": "STB6",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "mont",
 "frame": "full",
 "grade": "golden",
 "crop": [
@@ -8571,7 +8571,7 @@ null
 "dur": 53.89,
 "base": "STB6",
 "ss": 58.91,
-"style": "twotone",
+"style": "box",
 "frame": "full",
 "grade": "rich",
 "crop": [
@@ -8793,7 +8793,7 @@ null
 "dur": 94.1,
 "base": "PWR7",
 "ss": null,
-"style": "srf_letter",
+"style": "crimson",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -9038,7 +9038,7 @@ null
 "dur": 57.78,
 "base": "STB7",
 "ss": 0.0,
-"style": "box",
+"style": "caps_sora",
 "frame": "full",
 "grade": "warm",
 "crop": [
@@ -9284,7 +9284,7 @@ null
 "dur": 58.75,
 "base": "STB7",
 "ss": 57.65,
-"style": "srf_two",
+"style": "srf_book",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -9554,7 +9554,7 @@ null
 "dur": 110.4,
 "base": "PWR8",
 "ss": null,
-"style": "glitch",
+"style": "box",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -9839,7 +9839,7 @@ null
 "dur": 70.75,
 "base": "STB8",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "sora",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -10076,7 +10076,7 @@ null
 "dur": 69.37,
 "base": "STB8",
 "ss": 72.03,
-"style": "srf_rise",
+"style": "caps_pop",
 "frame": "full",
 "grade": "golden",
 "crop": [
@@ -10466,7 +10466,7 @@ null
 "dur": 69.42,
 "base": "PWR9",
 "ss": 68.88,
-"style": "srf_letter",
+"style": "box",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -10673,7 +10673,7 @@ null
 "dur": 77.08,
 "base": "STB9",
 "ss": 0.0,
-"style": "box",
+"style": "ital_gold",
 "frame": "full",
 "grade": "warm",
 "crop": [
@@ -10922,7 +10922,7 @@ null
 "dur": 61.25,
 "base": "STB9",
 "ss": 77.1,
-"style": "srf_two",
+"style": "caps_crim",
 "frame": "full",
 "grade": "teal",
 "crop": [
@@ -11105,7 +11105,7 @@ null
 "dur": 71.7,
 "base": "PWR10",
 "ss": null,
-"style": "glitch",
+"style": "mont",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -11318,7 +11318,7 @@ null
 "dur": 60.88,
 "base": "PWR11",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "box",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -11513,7 +11513,7 @@ null
 "dur": 54.94,
 "base": "PWR11",
 "ss": 61.34,
-"style": "srf_rise",
+"style": "crimson",
 "frame": "full",
 "grade": "golden",
 "crop": [
@@ -11722,7 +11722,7 @@ null
 "dur": 84.78,
 "base": "PWR12",
 "ss": 0.0,
-"style": "twotone",
+"style": "caps_sora",
 "frame": "full",
 "grade": "rich",
 "crop": [
@@ -11965,7 +11965,7 @@ null
 "dur": 76.29,
 "base": "PWR12",
 "ss": 84.65,
-"style": "srf_letter",
+"style": "srf_book",
 "frame": "full",
 "grade": "emerald",
 "crop": [
@@ -12411,7 +12411,7 @@ null
 "dur": 59.41,
 "base": "DSC1",
 "ss": 0.0,
-"style": "srf_two",
+"style": "sora",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -12602,7 +12602,7 @@ null
 "dur": 64.21,
 "base": "DSC1",
 "ss": 59.79,
-"style": "glitch",
+"style": "caps_pop",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -12805,7 +12805,7 @@ null
 "dur": 61.6,
 "base": "TRP1",
 "ss": null,
-"style": "srf_glow",
+"style": "twotone",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -13028,7 +13028,7 @@ null
 "dur": 99.11,
 "base": "MUM1",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "box",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -13364,7 +13364,7 @@ null
 "dur": 75.92,
 "base": "MUM1",
 "ss": 99.18,
-"style": "twotone",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -13613,7 +13613,7 @@ null
 "dur": 99.2,
 "base": "CHG1",
 "ss": null,
-"style": "srf_letter",
+"style": "caps_crim",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -13903,7 +13903,7 @@ null
 "dur": 57.43,
 "base": "DSC2",
 "ss": 0.0,
-"style": "box",
+"style": "mont",
 "frame": "p34",
 "grade": "warm",
 "crop": [
@@ -14107,7 +14107,7 @@ null
 "dur": 60.89,
 "base": "DSC2",
 "ss": 57.31,
-"style": "srf_two",
+"style": "box",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -14308,7 +14308,7 @@ null
 "dur": 56.07,
 "base": "TRP2",
 "ss": 0.0,
-"style": "glitch",
+"style": "crimson",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -14518,7 +14518,7 @@ null
 "dur": 65.56,
 "base": "TRP2",
 "ss": 56.14,
-"style": "srf_glow",
+"style": "caps_sora",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -14777,7 +14777,7 @@ null
 "dur": 52.47,
 "base": "MUM2",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "srf_book",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -14954,7 +14954,7 @@ null
 "dur": 69.06,
 "base": "MUM2",
 "ss": 52.54,
-"style": "twotone",
+"style": "box",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -15185,7 +15185,7 @@ null
 "dur": 72.3,
 "base": "CHG2",
 "ss": null,
-"style": "srf_letter",
+"style": "sora",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -15374,7 +15374,7 @@ null
 "dur": 68.2,
 "base": "DSC3",
 "ss": null,
-"style": "box",
+"style": "caps_pop",
 "frame": "p34",
 "grade": "warm",
 "crop": [
@@ -15581,7 +15581,7 @@ null
 "dur": 87.2,
 "base": "TRP3",
 "ss": null,
-"style": "srf_two",
+"style": "twotone",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -15877,7 +15877,7 @@ null
 "dur": 68.27,
 "base": "MUM3",
 "ss": 0.0,
-"style": "glitch",
+"style": "box",
 "frame": "p34",
 "grade": "vivid",
 "crop": [
@@ -16196,7 +16196,7 @@ null
 "dur": 64.89,
 "base": "MUM3",
 "ss": 68.11,
-"style": "srf_glow",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -16521,7 +16521,7 @@ null
 "dur": 72.8,
 "base": "CHG3",
 "ss": null,
-"style": "srf_rise",
+"style": "caps_crim",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -16704,7 +16704,7 @@ null
 "dur": 108.6,
 "base": "DSC4",
 "ss": null,
-"style": "twotone",
+"style": "mont",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -16995,7 +16995,7 @@ null
 "dur": 60.73,
 "base": "TRP4",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "box",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -17241,7 +17241,7 @@ null
 "dur": 56.39,
 "base": "TRP4",
 "ss": 62.41,
-"style": "box",
+"style": "crimson",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -17475,7 +17475,7 @@ null
 "dur": 55.04,
 "base": "MUM4",
 "ss": 0.0,
-"style": "srf_two",
+"style": "caps_sora",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -17688,7 +17688,7 @@ null
 "dur": 54.89,
 "base": "MUM4",
 "ss": 55.11,
-"style": "glitch",
+"style": "srf_book",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -17901,7 +17901,7 @@ null
 "dur": 100.7,
 "base": "CHG4",
 "ss": null,
-"style": "srf_glow",
+"style": "box",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -18144,7 +18144,7 @@ null
 "dur": 83.4,
 "base": "DSC5",
 "ss": null,
-"style": "srf_rise",
+"style": "sora",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -18369,7 +18369,7 @@ null
 "dur": 58.17,
 "base": "TRP5",
 "ss": 0.0,
-"style": "twotone",
+"style": "caps_pop",
 "frame": "p34",
 "grade": "rich",
 "crop": [
@@ -18567,7 +18567,7 @@ null
 "dur": 57.94,
 "base": "TRP5",
 "ss": 57.96,
-"style": "srf_letter",
+"style": "twotone",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -18980,7 +18980,7 @@ null
 "dur": 56.11,
 "base": "MUM5",
 "ss": 55.39,
-"style": "srf_two",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -19205,7 +19205,7 @@ null
 "dur": 91.5,
 "base": "CHG5",
 "ss": null,
-"style": "glitch",
+"style": "caps_crim",
 "frame": "p34",
 "grade": "vivid",
 "crop": [
@@ -19454,7 +19454,7 @@ null
 "dur": 88.1,
 "base": "DSC6",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "mont",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -19703,7 +19703,7 @@ null
 "dur": 79.98,
 "base": "DSC6",
 "ss": 88.17,
-"style": "srf_rise",
+"style": "box",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -19952,7 +19952,7 @@ null
 "dur": 73.55,
 "base": "TRP6",
 "ss": 0.0,
-"style": "twotone",
+"style": "crimson",
 "frame": "p34",
 "grade": "rich",
 "crop": [
@@ -20241,7 +20241,7 @@ null
 "dur": 73.54,
 "base": "TRP6",
 "ss": 73.36,
-"style": "srf_letter",
+"style": "caps_sora",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -20506,7 +20506,7 @@ null
 "dur": 107.8,
 "base": "MUM6",
 "ss": null,
-"style": "box",
+"style": "srf_book",
 "frame": "p34",
 "grade": "warm",
 "crop": [
@@ -20839,7 +20839,7 @@ null
 "dur": 61.0,
 "base": "CHG6",
 "ss": 0.0,
-"style": "srf_two",
+"style": "box",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -21010,7 +21010,7 @@ null
 "dur": 54.03,
 "base": "CHG6",
 "ss": 61.07,
-"style": "glitch",
+"style": "sora",
 "frame": "p34",
 "grade": "vivid",
 "crop": [
@@ -21175,7 +21175,7 @@ null
 "dur": 67.01,
 "base": "DSC7",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "caps_pop",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -21384,7 +21384,7 @@ null
 "dur": 75.78,
 "base": "DSC7",
 "ss": 67.37,
-"style": "srf_rise",
+"style": "twotone",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -21628,7 +21628,7 @@ null
 "dur": 56.06,
 "base": "TRP7",
 "ss": 0.0,
-"style": "twotone",
+"style": "box",
 "frame": "p34",
 "grade": "rich",
 "crop": [
@@ -21838,7 +21838,7 @@ null
 "dur": 62.62,
 "base": "TRP7",
 "ss": 55.88,
-"style": "srf_letter",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -22085,7 +22085,7 @@ null
 "dur": 74.0,
 "base": "MUM7",
 "ss": null,
-"style": "box",
+"style": "caps_crim",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -22322,7 +22322,7 @@ null
 "dur": 66.8,
 "base": "CHG7",
 "ss": null,
-"style": "srf_two",
+"style": "mont",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -22505,7 +22505,7 @@ null
 "dur": 70.23,
 "base": "DSC8",
 "ss": 0.0,
-"style": "glitch",
+"style": "box",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -22718,7 +22718,7 @@ null
 "dur": 77.37,
 "base": "DSC8",
 "ss": 70.53,
-"style": "srf_glow",
+"style": "crimson",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -22963,7 +22963,7 @@ null
 "dur": 64.73,
 "base": "TRP8",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "caps_sora",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -23174,7 +23174,7 @@ null
 "dur": 65.97,
 "base": "TRP8",
 "ss": 64.83,
-"style": "twotone",
+"style": "srf_book",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -23393,7 +23393,7 @@ null
 "dur": 65.29,
 "base": "MUM8",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "box",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -23618,7 +23618,7 @@ null
 "dur": 71.81,
 "base": "MUM8",
 "ss": 66.09,
-"style": "box",
+"style": "sora",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -23855,7 +23855,7 @@ null
 "dur": 71.4,
 "base": "CHG8",
 "ss": null,
-"style": "srf_two",
+"style": "caps_pop",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -24047,7 +24047,7 @@ null
 "dur": 58.29,
 "base": "DSC9",
 "ss": 0.0,
-"style": "glitch",
+"style": "twotone",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -24251,7 +24251,7 @@ null
 "dur": 68.81,
 "base": "DSC9",
 "ss": 58.39,
-"style": "srf_glow",
+"style": "box",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -24422,7 +24422,7 @@ null
 "dur": 57.66,
 "base": "TRP9",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "ital_gold",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -24596,7 +24596,7 @@ null
 "dur": 60.4,
 "base": "TRP9",
 "ss": 58.7,
-"style": "twotone",
+"style": "caps_crim",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -24782,7 +24782,7 @@ null
 "dur": 55.26,
 "base": "MUM9",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "mont",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -25268,7 +25268,7 @@ null
 "dur": 112.9,
 "base": "CHG9",
 "ss": null,
-"style": "srf_two",
+"style": "crimson",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -25535,7 +25535,7 @@ null
 "dur": 67.43,
 "base": "DSC10",
 "ss": 0.0,
-"style": "glitch",
+"style": "caps_sora",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -25724,7 +25724,7 @@ null
 "dur": 56.05,
 "base": "DSC10",
 "ss": 67.65,
-"style": "srf_glow",
+"style": "srf_book",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -25895,7 +25895,7 @@ null
 "dur": 55.24,
 "base": "TRP10",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "box",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -26066,7 +26066,7 @@ null
 "dur": 65.72,
 "base": "TRP10",
 "ss": 56.58,
-"style": "twotone",
+"style": "sora",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -26282,7 +26282,7 @@ null
 "dur": 59.84,
 "base": "MUM10",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "caps_pop",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -26522,7 +26522,7 @@ null
 "dur": 62.46,
 "base": "MUM10",
 "ss": 60.04,
-"style": "box",
+"style": "twotone",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -26756,7 +26756,7 @@ null
 "dur": 74.91,
 "base": "CHG10",
 "ss": 0.0,
-"style": "srf_two",
+"style": "box",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -26927,7 +26927,7 @@ null
 "dur": 60.16,
 "base": "CHG10",
 "ss": 75.24,
-"style": "glitch",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -27088,7 +27088,7 @@ null
 "dur": 91.8,
 "base": "DSC11",
 "ss": null,
-"style": "srf_glow",
+"style": "caps_crim",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -27319,7 +27319,7 @@ null
 "dur": 81.76,
 "base": "TRP11",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "mont",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -27584,7 +27584,7 @@ null
 "dur": 67.32,
 "base": "TRP11",
 "ss": 83.38,
-"style": "twotone",
+"style": "box",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -27795,7 +27795,7 @@ null
 "dur": 77.2,
 "base": "MUM11",
 "ss": null,
-"style": "srf_letter",
+"style": "crimson",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -28014,7 +28014,7 @@ null
 "dur": 60.99,
 "base": "CHG11",
 "ss": 0.0,
-"style": "box",
+"style": "caps_sora",
 "frame": "p34",
 "grade": "warm",
 "crop": [
@@ -28209,7 +28209,7 @@ null
 "dur": 66.76,
 "base": "CHG11",
 "ss": 61.06,
-"style": "srf_two",
+"style": "srf_book",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -28404,7 +28404,7 @@ null
 "dur": 69.11,
 "base": "CHG11",
 "ss": 127.89,
-"style": "glitch",
+"style": "box",
 "frame": "p34",
 "grade": "vivid",
 "crop": [
@@ -28581,7 +28581,7 @@ null
 "dur": 68.33,
 "base": "DSC12",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "sora",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -28778,7 +28778,7 @@ null
 "dur": 70.91,
 "base": "DSC12",
 "ss": 68.29,
-"style": "srf_rise",
+"style": "caps_pop",
 "frame": "p11",
 "grade": "golden",
 "crop": [
@@ -29235,7 +29235,7 @@ null
 "dur": 68.33,
 "base": "TRP12",
 "ss": 70.57,
-"style": "srf_letter",
+"style": "box",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -29440,7 +29440,7 @@ null
 "dur": 64.44,
 "base": "MUM12",
 "ss": 0.0,
-"style": "box",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -29680,7 +29680,7 @@ null
 "dur": 68.37,
 "base": "MUM12",
 "ss": 64.33,
-"style": "srf_two",
+"style": "caps_crim",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -29969,7 +29969,7 @@ null
 "dur": 79.46,
 "base": "CHG12",
 "ss": 0.0,
-"style": "glitch",
+"style": "mont",
 "frame": "p11",
 "grade": "vivid",
 "crop": [
@@ -30197,7 +30197,7 @@ null
 "dur": 73.02,
 "base": "CHG12",
 "ss": 80.08,
-"style": "srf_glow",
+"style": "box",
 "frame": "p34",
 "grade": "moody",
 "crop": [
@@ -30430,7 +30430,7 @@ null
 "dur": 72.79,
 "base": "TRP13",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "crimson",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -30677,7 +30677,7 @@ null
 "dur": 68.12,
 "base": "TRP13",
 "ss": 74.98,
-"style": "twotone",
+"style": "caps_sora",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -30905,7 +30905,7 @@ null
 "dur": 93.3,
 "base": "CHG13",
 "ss": null,
-"style": "srf_letter",
+"style": "srf_book",
 "frame": "p11",
 "grade": "emerald",
 "crop": [
@@ -31430,7 +31430,7 @@ null
 "dur": 68.01,
 "base": "TRP14",
 "ss": 79.03,
-"style": "srf_two",
+"style": "sora",
 "frame": "p11",
 "grade": "teal",
 "crop": [
@@ -31619,7 +31619,7 @@ null
 "dur": 61.49,
 "base": "TRP14",
 "ss": 147.11,
-"style": "glitch",
+"style": "caps_pop",
 "frame": "p34",
 "grade": "vivid",
 "crop": [
@@ -31760,7 +31760,7 @@ null
 "dur": 66.28,
 "base": "TRP15",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "twotone",
 "frame": "p11",
 "grade": "moody",
 "crop": [
@@ -32013,7 +32013,7 @@ null
 "dur": 78.7,
 "base": "TRP15",
 "ss": 66.4,
-"style": "srf_rise",
+"style": "box",
 "frame": "p34",
 "grade": "golden",
 "crop": [
@@ -32290,7 +32290,7 @@ null
 "dur": 67.07,
 "base": "TRP16",
 "ss": 0.0,
-"style": "twotone",
+"style": "ital_gold",
 "frame": "p11",
 "grade": "rich",
 "crop": [
@@ -32561,7 +32561,7 @@ null
 "dur": 69.01,
 "base": "TRP16",
 "ss": 68.29,
-"style": "srf_letter",
+"style": "caps_crim",
 "frame": "p34",
 "grade": "emerald",
 "crop": [
@@ -32802,7 +32802,7 @@ null
 "dur": 64.78,
 "base": "TRP17",
 "ss": 0.0,
-"style": "box",
+"style": "mont",
 "frame": "p11",
 "grade": "warm",
 "crop": [
@@ -33015,7 +33015,7 @@ null
 "dur": 71.65,
 "base": "TRP17",
 "ss": 64.85,
-"style": "srf_two",
+"style": "box",
 "frame": "p34",
 "grade": "teal",
 "crop": [
@@ -33216,7 +33216,7 @@ null
 "dur": 67.63,
 "base": "MCR1",
 "ss": 0.0,
-"style": "box",
+"style": "srf_book",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -33439,7 +33439,7 @@ null
 "dur": 67.27,
 "base": "MCR1",
 "ss": 67.73,
-"style": "srf_two",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -33674,7 +33674,7 @@ null
 "dur": 67.2,
 "base": "DZL1",
 "ss": null,
-"style": "glitch",
+"style": "sora",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -33854,7 +33854,7 @@ null
 "dur": 66.16,
 "base": "PGF1",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "caps_pop",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -34071,7 +34071,7 @@ null
 "dur": 64.15,
 "base": "PGF1",
 "ss": 65.95,
-"style": "srf_rise",
+"style": "twotone",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -34299,7 +34299,7 @@ null
 "dur": 81.28,
 "base": "INK1",
 "ss": 0.0,
-"style": "twotone",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -34564,7 +34564,7 @@ null
 "dur": 81.88,
 "base": "INK1",
 "ss": 81.82,
-"style": "srf_letter",
+"style": "ital_gold",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -34943,7 +34943,7 @@ null
 "dur": 78.7,
 "base": "ROK1",
 "ss": null,
-"style": "box",
+"style": "caps_crim",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -35189,7 +35189,7 @@ null
 "dur": 78.28,
 "base": "JOB1",
 "ss": 0.0,
-"style": "srf_two",
+"style": "mont",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -35401,7 +35401,7 @@ null
 "dur": 80.54,
 "base": "JOB1",
 "ss": 78.86,
-"style": "glitch",
+"style": "box",
 "frame": "land",
 "grade": "vivid",
 "crop": [
@@ -35667,7 +35667,7 @@ null
 "dur": 36.6,
 "base": "KVH1",
 "ss": null,
-"style": "srf_glow",
+"style": "crimson",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -35802,7 +35802,7 @@ null
 "dur": 71.33,
 "base": "MCR2",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "caps_sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -36024,7 +36024,7 @@ null
 "dur": 76.45,
 "base": "MCR2",
 "ss": 72.65,
-"style": "twotone",
+"style": "srf_book",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -36265,7 +36265,7 @@ null
 "dur": 72.75,
 "base": "DZL2",
 "ss": null,
-"style": "srf_letter",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -36470,7 +36470,7 @@ null
 "dur": 99.5,
 "base": "PGF2",
 "ss": null,
-"style": "box",
+"style": "sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -36671,7 +36671,7 @@ null
 "dur": 65.81,
 "base": "INK2",
 "ss": 0.0,
-"style": "srf_two",
+"style": "caps_pop",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -36876,7 +36876,7 @@ null
 "dur": 62.61,
 "base": "INK2",
 "ss": 66.89,
-"style": "glitch",
+"style": "twotone",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -37099,7 +37099,7 @@ null
 "dur": 80.29,
 "base": "ROK2",
 "ss": 0.0,
-"style": "srf_glow",
+"style": "box",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -37369,7 +37369,7 @@ null
 "dur": 83.29,
 "base": "ROK2",
 "ss": 80.31,
-"style": "srf_rise",
+"style": "ital_gold",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -37651,7 +37651,7 @@ null
 "dur": 77.8,
 "base": "JOB2",
 "ss": 0.0,
-"style": "twotone",
+"style": "caps_crim",
 "frame": "land",
 "grade": "vivid",
 "crop": [
@@ -37905,7 +37905,7 @@ null
 "dur": 80.5,
 "base": "JOB2",
 "ss": 78.3,
-"style": "srf_letter",
+"style": "mont",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -38430,7 +38430,7 @@ null
 "dur": 84.08,
 "base": "MCR3",
 "ss": 86.72,
-"style": "srf_two",
+"style": "crimson",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -38707,7 +38707,7 @@ null
 "dur": 67.0,
 "base": "DZL3",
 "ss": null,
-"style": "glitch",
+"style": "caps_sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -38930,7 +38930,7 @@ null
 "dur": 96.9,
 "base": "PGF3",
 "ss": null,
-"style": "srf_glow",
+"style": "srf_book",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -39145,7 +39145,7 @@ null
 "dur": 56.77,
 "base": "INK3",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -39385,7 +39385,7 @@ null
 "dur": 56.75,
 "base": "INK3",
 "ss": 57.05,
-"style": "twotone",
+"style": "sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -39613,7 +39613,7 @@ null
 "dur": 85.0,
 "base": "ROK3",
 "ss": null,
-"style": "srf_letter",
+"style": "caps_pop",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -39919,7 +39919,7 @@ null
 "dur": 69.23,
 "base": "JOB3",
 "ss": 0.0,
-"style": "box",
+"style": "twotone",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -40191,7 +40191,7 @@ null
 "dur": 70.86,
 "base": "JOB3",
 "ss": 69.29,
-"style": "srf_two",
+"style": "box",
 "frame": "land",
 "grade": "vivid",
 "crop": [
@@ -40433,7 +40433,7 @@ null
 "dur": 74.47,
 "base": "MCR4",
 "ss": 0.0,
-"style": "glitch",
+"style": "ital_gold",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -40686,7 +40686,7 @@ null
 "dur": 75.29,
 "base": "MCR4",
 "ss": 75.11,
-"style": "srf_glow",
+"style": "caps_crim",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -40927,7 +40927,7 @@ null
 "dur": 109.3,
 "base": "PGF4",
 "ss": null,
-"style": "srf_rise",
+"style": "mont",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -41172,7 +41172,7 @@ null
 "dur": 62.7,
 "base": "INK4",
 "ss": null,
-"style": "twotone",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -41364,7 +41364,7 @@ null
 "dur": 81.6,
 "base": "ROK4",
 "ss": null,
-"style": "srf_letter",
+"style": "crimson",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -41589,7 +41589,7 @@ null
 "dur": 65.1,
 "base": "JOB4",
 "ss": null,
-"style": "box",
+"style": "caps_sora",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -41800,7 +41800,7 @@ null
 "dur": 94.2,
 "base": "MCR5",
 "ss": null,
-"style": "srf_two",
+"style": "srf_book",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -42090,7 +42090,7 @@ null
 "dur": 58.7,
 "base": "ROK5",
 "ss": 0.0,
-"style": "glitch",
+"style": "box",
 "frame": "full",
 "grade": "moody",
 "crop": [
@@ -42261,7 +42261,7 @@ null
 "dur": 61.95,
 "base": "ROK5",
 "ss": 58.55,
-"style": "srf_glow",
+"style": "sora",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -42441,7 +42441,7 @@ null
 "dur": 62.75,
 "base": "JOB5",
 "ss": 0.0,
-"style": "srf_rise",
+"style": "caps_pop",
 "frame": "land",
 "grade": "vivid",
 "crop": [
@@ -42827,7 +42827,7 @@ null
 "dur": 62.81,
 "base": "MCR6",
 "ss": 0.0,
-"style": "srf_letter",
+"style": "box",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -43043,7 +43043,7 @@ null
 "dur": 68.81,
 "base": "MCR6",
 "ss": 63.39,
-"style": "box",
+"style": "ital_gold",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -43278,7 +43278,7 @@ null
 "dur": 67.92,
 "base": "ROK6",
 "ss": 0.0,
-"style": "srf_two",
+"style": "caps_crim",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -43506,7 +43506,7 @@ null
 "dur": 83.76,
 "base": "ROK6",
 "ss": 68.24,
-"style": "glitch",
+"style": "mont",
 "frame": "full",
 "grade": "vivid",
 "crop": [
@@ -43759,7 +43759,7 @@ null
 "dur": 78.1,
 "base": "JOB6",
 "ss": null,
-"style": "srf_glow",
+"style": "box",
 "frame": "land",
 "grade": "lift",
 "crop": [
@@ -44001,7 +44001,7 @@ null
 "dur": 74.4,
 "base": "MCR7",
 "ss": null,
-"style": "srf_rise",
+"style": "crimson",
 "frame": "full",
 "grade": "lift",
 "crop": [
@@ -44272,7 +44272,7 @@ null
 "dur": 83.8,
 "base": "JOB7",
 "ss": null,
-"style": "twotone",
+"style": "caps_sora",
 "frame": "land",
 "grade": "moody",
 "crop": [

@@ -36,13 +36,18 @@ STY = {
     'srf_two':    ('Gloock', 'Gloock-Regular.ttf', 72, 'norm', None, None, 0),                         # Gloock line + warm Fraunces italic line
     'srf_glow':   ('Cormorant Garamond SemiBold', 'CormorantGaramond-SemiBoldItalic.ttf', 98, 'norm', None, None, 0),  # big italic with a soft halo
     # 2026-12-24 (Blert): simple captions only. The whole phrase fades in softly, nothing slides, no letter-by-letter.
-    'srf_ed':    ('Editorial Today', 'EditorialToday-Regular.otf', 68, 'norm', None, None, 0),        # the TRP5_2 serif, plain fade
+    'crimson':   ('Crimson Text', 'CrimsonText-Bold.ttf', 72, 'norm', None, None, 0),               # classic serif, bold (Blert picked it 2026-12-24)
     'srf_book':  ('Noto Serif Medium', 'NotoSerif-Medium.ttf', 60, 'norm', None, None, 0),            # small book serif + soft shadow (@deen9.2 ref)
-    'srf_ital':  ('Merriweather', 'Merriweather-Italic.ttf', 62, 'norm', None, None, 0),              # italic serif + drop shadow (@lyrics_lelaa ref)
+    'sora':      ('SQ Sora SemiBold', 'SQSoraSemiBold.ttf', 64, 'norm', None, None, 0),            # clean geometric sans (Blert picked it 2026-12-24)
     'ital_gold': ('Poppins SemiBold', 'Poppins-SemiBoldItalic.ttf', 58, 'norm', None, None, 0),       # small yellow italic (@heartinverses19 ref)
     'mont':      ('Montserrat Medium', 'Montserrat-Medium.ttf', 58, 'norm', None, None, 3),           # small tracked Montserrat (@motivated_____ ref), sentence case
+    # uppercase + small (Blert 2026-12-24: "some captions with uppercase and smaller text")
+    'caps_mont': ('Montserrat Medium', 'Montserrat-Medium.ttf', 44, 'upper', None, None, 4),          # tiny tracked caps, like the @motivated_____ ref
+    'caps_pop':  ('Poppins SemiBold', 'Poppins-SemiBold.ttf', 46, 'upper', None, None, 2),
+    'caps_sora': ('SQ Sora SemiBold', 'SQSoraSemiBold.ttf', 44, 'upper', None, None, 3),
+    'caps_crim': ('Crimson Text', 'CrimsonText-Bold.ttf', 52, 'upper', None, None, 3),
 }
-SIMPLE = ('srf_ed', 'srf_book', 'srf_ital', 'ital_gold', 'mont')
+SIMPLE = ('crimson', 'srf_book', 'sora', 'ital_gold', 'mont', 'caps_mont', 'caps_pop', 'caps_sora', 'caps_crim')
 GOLDY = '&H42D7F5&'
 SERIF = ('srf_rise', 'srf_letter', 'srf_two', 'srf_glow')
 CREAM, WARM = '&HDCEEF7&', '&H8CC8F2&'
@@ -154,7 +159,7 @@ def build_ass(units, style, path):
         sz0 = int(size * 1.6) if big else size
         for t0, t1, ws, sz, cuts in fit(u[0], u[1], words, sz0, style, maxw):
             fs = ass_size(sz, style)
-            lh = sz * (0.90 if case == 'upper' else 0.95)     # tight line spacing (Blert 2026-12-24: smaller)
+            lh = sz * (0.98 if case == 'upper' else 0.95)     # tight line spacing (Blert 2026-12-24: smaller; caps keep room for Ë/Ç marks)
             if style == 'ig': lh = fs + 2 * 10 + 2               # boxes sit just apart
             iskey = lambda w: kk and w.lower().strip('.,!?:;"') == kk
             if style == 'ig':             # small text, each line on its own box; the whole phrase fades in together
@@ -169,14 +174,18 @@ def build_ass(units, style, path):
             if style in SIMPLE:           # whole phrase fades in, no movement
                 plain = join(ws, cuts)
                 fade = f'\\pos({x},{y})\\fad(150,110)\\blur3\\t(0,200,\\blur0.6)'
-                if style == 'srf_ed':
-                    tag = '\\bord0.8\\shad2\\4a&H78&'
+                if style == 'crimson':
+                    tag = '\\b1\\bord0.8\\shad2.2\\4a&H60&'
+                elif style == 'sora':
+                    tag = '\\bord0.8\\shad2\\4a&H70&'
                 elif style == 'srf_book':
                     tag = '\\bord0.6\\shad2.4\\4a&H5A&'
-                elif style == 'srf_ital':
-                    tag = '\\i1\\bord0.6\\shad2.6\\4a&H50&'
                 elif style == 'ital_gold':
                     tag = '\\i1\\c' + GOLDY + '\\bord0.8\\shad1.8\\4a&H70&'
+                elif style == 'caps_crim':
+                    tag = f'\\b1\\fsp{sp}\\bord0.6\\shad1.8\\4a&H68&'
+                elif style.startswith('caps_'):
+                    tag = f'\\fsp{sp}' + ('\\1a&H14&' if style == 'caps_mont' else '') + '\\bord0.6\\shad1.6\\4a&H70&'
                 else:   # mont
                     tag = f'\\fsp{sp}\\1a&H18&\\bord0.6\\shad1.6\\4a&H78&'
                 ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{fade}{tag}}}' + arabic(plain, font, fs, sp)))
