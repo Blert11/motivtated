@@ -41,7 +41,7 @@ small = cv2.resize(bg_sharp, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
 bg_blur = cv2.resize(cv2.GaussianBlur(small, (0, 0), 9), (W, H), interpolation=cv2.INTER_LINEAR)
 bg_blur = (bg_blur.astype(np.float32) * 0.42).astype(np.uint8)
 
-S = W / 1080                       # layout scale (1080 wide in every frame)
+S = min(W, H) / 1080               # layout scale (1080 on the short side: 9:16, 3:4, 1:1 and 16:9)
 CX, CY = W // 2, int(H * 0.44)
 AV = int(250 * S)                  # avatar diameter
 

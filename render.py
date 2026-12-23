@@ -30,7 +30,14 @@ STY = {
     'twotone': ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # line 1 medium, line 2 bold, red keyword
     'glitch':  ('Poppins Bold',      'Poppins-Bold.ttf',       66, 'norm',  None, None, 0),   # RGB split that settles, gold/red keyword
     'punch':   ('Montserrat Black',  'Montserrat-Black.ttf',   66, 'upper', None, None, 0),   # heavy caps, red keyword; short lines go big & red
+    # 2026-12-23: animated serif captions (sentence case, whole phrase animates as one unit, max 2 lines)
+    'srf_rise':   ('DM Serif Display', 'DMSerifDisplay-Italic.ttf', 70, 'norm', None, None, 0),         # italic serif rises out of a soft blur
+    'srf_letter': ('Editorial Today', 'EditorialToday-Regular.otf', 74, 'norm', None, None, 0),         # letters blur in one after another
+    'srf_two':    ('Gloock', 'Gloock-Regular.ttf', 72, 'norm', None, None, 0),                         # Gloock line + warm Fraunces italic line
+    'srf_glow':   ('Cormorant Garamond SemiBold', 'CormorantGaramond-SemiBoldItalic.ttf', 98, 'norm', None, None, 0),  # big italic with a soft halo
 }
+SERIF = ('srf_rise', 'srf_letter', 'srf_two', 'srf_glow')
+CREAM, WARM = '&HDCEEF7&', '&H8CC8F2&'
 IGC = 0
 IG_SCHEMES = [   # (line-1 text, line-2 text, box)  ASS BGR colours; boxes ~88% opaque
     ('&H2AE0F5&', '&HFFFFFF&', '&H1E000000&'),   # yellow + white on black (the reference)
@@ -175,6 +182,37 @@ def build_ass(units, style, path):
                     ev.append((lh, t0, t1, lay, 'Default', ghost))
                 main = f'{{\\pos({x},{y})\\fs{fs}\\fad(90,120)\\blur3\\t(0,200,\\blur0.7)}}' + arabic(body, font, fs)
                 ev.append((lh, t0, t1, 1, 'Default', main))
+                continue
+            if style in SERIF:
+                plain = join(ws, cuts); sacred = bool(re.search(r'(xh\.sh|a\.s)\.', plain, re.I))
+                if style == 'srf_letter' and not sacred:
+                    body, k = '', 0
+                    for ch in plain.replace('\\N', '\n'):
+                        if ch == '\n': body += '\\N'; continue
+                        d0 = 40 + k * 16; k += 1
+                        body += ch if ch == ' ' else f'{{\\alpha&HFF&\\blur7\\t({d0},{d0 + 230},\\alpha&H00&\\blur0.5)}}{ch}'
+                    intro = f'\\move({x},{y + 10},{x},{y},0,420)\\fad(0,130)\\shad1.6\\4a&H70&'
+                    ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + body))
+                    continue
+                if style == 'srf_two':
+                    if cuts:
+                        l1, l2 = ws[:cuts[0] + 1], ws[cuts[0] + 1:]
+                        body = '{\\c' + CREAM + '}' + ' '.join(l1) + '\\N{\\fnFraunces 72pt SemiBold\\i1\\c' + WARM + '\\fs' + str(int(fs * 1.04)) + '}' + ' '.join(l2)
+                    else:
+                        body = '{\\c' + CREAM + '}' + plain
+                    intro = f'\\pos({x},{y})\\fad(200,130)\\fscx107\\fscy107\\blur6\\t(0,300,0.7,\\fscx100\\fscy100\\blur0.6)'
+                    ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(body, font, fs)))
+                    continue
+                if style == 'srf_glow':     # soft halo underneath, sharp italic on top
+                    halo = f'{{\\pos({x},{y})\\fs{fs}\\i1\\1a&HFF&\\3c&HE8F4FF&\\3a&HB4&\\bord7\\shad0\\blur14\\fad(380,160)}}' + arabic(plain, font, fs)
+                    ev.append((lh, t0, t1, 0, 'Default', halo))
+                    main = f'{{\\pos({x},{y})\\fs{fs}\\i1\\fad(300,140)\\blur9\\t(0,380,0.6,\\blur0.5)}}' + arabic(plain, font, fs)
+                    ev.append((lh, t0, t1, 1, 'Default', main))
+                    continue
+                # srf_rise (and srf_letter captions that carry an Arabic name)
+                ital = '\\i1' if style == 'srf_rise' else ''
+                intro = f'\\move({x},{y + 26},{x},{y},0,330)\\fad(210,130){ital}\\blur7\\t(0,330,0.6,\\blur0.5)'
+                ev.append((lh, t0, t1, 1, 'Default', f'{{\\fs{fs}{intro}}}' + arabic(plain, font, fs)))
                 continue
             # punch
             if big:
@@ -347,7 +385,7 @@ STATIC_LOCK = False
 TRACK_HZ = 15
 LOCKZ = 1.16          # extra zoom so the crop has room to follow the head without hitting the frame edge
 
-def head_track(path, dur, crop_box):
+def head_track(path, dur, crop_box, k=2.0):
     det = cv2.FaceDetectorYN.create('models/yunet.onnx', '', (640, 360), 0.6, 0.3, 50)
     casc = cv2.CascadeClassifier('haar/haarcascade_frontalface_default.xml')
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-vf', f'fps={TRACK_HZ},scale=640:360', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
@@ -367,7 +405,7 @@ def head_track(path, dur, crop_box):
             g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
             cand = [(x, y, w, h, 0.5) for x, y, w, h in casc.detectMultiScale(g, 1.1, 8, minSize=(48, 48))]
         # only faces inside the picture area we keep (no logos, letterbox, posters on the wall), and big enough to be the speaker
-        bx0, by0, bx1, by1 = [v / 2 for v in crop_box]
+        bx0, by0, bx1, by1 = [v / k for v in crop_box]
         minh = 0.11 * (by1 - by0)
         cand = [r for r in cand if bx0 <= r[0] + r[2] / 2 <= bx1 and by0 <= r[1] + r[3] / 2 <= by1 and r[3] >= minh]
         if cand:
@@ -378,7 +416,7 @@ def head_track(path, dur, crop_box):
                 x, y, w, h, sc = min(cand, key=lambda r: abs(r[0] + r[2] / 2 - prev[0]) + abs(r[1] + r[3] / 2 - prev[1]) - r[2] * r[3] * 0.002)
             else:
                 x, y, w, h, sc = max(cand, key=lambda r: r[2] * r[3])
-            cx, cy = (x + w / 2) * 2, (y + h / 2) * 2; prev = (x + w / 2, y + h / 2)
+            cx, cy = (x + w / 2) * k, (y + h / 2) * k; prev = (x + w / 2, y + h / 2)
             xs.append(cx); ys.append(cy); ok.append(True)
         else:
             xs.append(np.nan); ys.append(np.nan); ok.append(False)
@@ -495,8 +533,9 @@ def render(c):
                             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{dur:.3f}', outp], stdin=subprocess.PIPE)
     main = None; tx = ty = None
     if c['src'].endswith('.mp4'):     # speaker footage (Islamic clips, non-Tate motivation clips); otherwise b-roll only     # Islamic clips without speaker video run on calm b-roll
-        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], interp=True)
-        tx, ty = head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, 1280, 720]))
+        SW, SH = c.get('srcwh', [1280, 720])
+        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], SW, SH, interp=True)
+        tx, ty = head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, SW, SH]), SW / 640)
     cur_br = None; cur_key = None
     cuts = sorted({round(b[0], 3) for b in brs} | {round(b[0] + b[1], 3) for b in brs})
     bg_cache = None
@@ -522,9 +561,9 @@ def render(c):
             fx, fy = float(np.interp(T, q, tx)), float(np.interp(T, q, ty))   # sub-pixel, per frame
             # head locked at ~36% from the top of the window, inside the source's clean area
             # (no channel banners, logos or burned-in subtitles): c['crop'] = [x0, y0, x1, y1]
-            bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, 1280, 720])
+            bx0, by0, bx1, by1 = c.get('crop_land' if land else 'crop', [0, 0, SW, SH])
             bw, bh = bx1 - bx0, by1 - by0
-            ch = (min(bh, bw / (fw / fh)) / (1.0 if land else c.get('lockz', LOCKZ))) / zoom(T)
+            ch = (min(bh, bw / (fw / fh)) / c.get('lockz', 1.0 if land else LOCKZ)) / zoom(T)
             cw = ch * fw / fh
             cx = float(np.clip(fx, bx0 + cw / 2, bx1 - cw / 2)); cy = float(np.clip(fy + ch * 0.17, by0 + ch / 2, by1 - ch / 2))
             s = fw / cw
