@@ -1,0 +1,55 @@
+name: V4 transcribe
+# word-level transcripts of the 2026-12-23 source videos (chunks of 8 min + 15 s overlap) -> release v4-asr
+'on':
+  push:
+    branches: [v4-work]
+    paths: ['asr4.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: asr4.json
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v4-asr -R ${{ github.repository }} >/dev/null 2>&1 || gh release create v4-asr -R ${{ github.repository }} --prerelease --title "v4 transcripts" --notes "work files" --target v4-work
+          gh release view v4-asr -R ${{ github.repository }} --json assets -q '.assets[].name' > have.txt || true
+          echo "m=$(python3 -c "import json;h=set(open('have.txt').read().split());print(json.dumps([c for c in json.load(open('asr4.json')) if c.replace(':','_')+'.json' not in h]))")" >> "$GITHUB_OUTPUT"
+  asr:
+    needs: plan
+    if: needs.plan.outputs.m != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        c: ${{ fromJson(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /asr.py
+            /in/opus4/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep 20; done
+      - run: |
+          C=${{ matrix.c }}; IFS=: read S ST LN <<< "$C"
+          ffmpeg -nostdin -loglevel error -ss $ST -t $LN -i in/opus4/$S.opus -ac 1 -ar 16000 -f s16le in/chunk.raw
+      - run: pip install -q faster-whisper
+      - run: |
+          C=${{ matrix.c }}; IFS=: read S ST LN <<< "$C"
+          MODEL=large-v3 OFF=$ST NAME=${C//:/_} python asr.py chunk en
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: C=${{ matrix.c }}; gh release upload v4-asr ${C//:/_}.json --clobber -R ${{ github.repository }}
