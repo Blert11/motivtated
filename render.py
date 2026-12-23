@@ -357,9 +357,38 @@ def reader(path, t, d, grade, w=1280, h=720, interp=False):
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{t:.3f}', '-t', f'{d + 0.3:.3f}', '-i', path, '-vf', vf,
                              '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
 
+def prerender(path, t, d, grade, w, h, parts):
+    """Motion interpolation is single-threaded, so long 1080p sources are split into time chunks that are
+    interpolated side by side (each chunk reads 0.6 s of extra context on both sides and is trimmed back to
+    exact frame numbers, so the joined video has exactly the same frames and timing as one long pass)."""
+    tot = d + 0.3; n_tot = int(round(tot * FPS)); step = int(math.ceil(n_tot / parts))
+    dk = "eq=brightness=0.05:gamma=1.12," if grade == 'lift' else DARKEN
+    g = GRADES['warm'] if grade == 'lift' else GRADES[grade]
+    tmp = f"{OUT}/_pre_{abs(hash(path)) % 99999}"; os.makedirs(tmp, exist_ok=True)
+    procs, files = [], []
+    for k in range(parts):
+        f0, f1 = k * step, min(n_tot, (k + 1) * step)
+        if f0 >= f1: break
+        a0 = max(0.0, f0 / FPS - 0.6); a0 = math.floor(a0 * 30) / 30      # stay on the 30 fps source grid
+        s0 = int(round((f0 / FPS - a0) * FPS))
+        vf = (f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{MINTERP},{CLARITY},{g},{dk}fps={FPS},"
+              f"trim=start_frame={s0}:end_frame={s0 + f1 - f0},setpts=PTS-STARTPTS")
+        fn = f"{tmp}/p{k:02d}.mkv"; files.append(fn)
+        procs.append(subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t + a0:.4f}', '-t', f'{(f1 - f0) / FPS + 1.4:.3f}', '-i', path,
+                                       '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'ultrafast', '-qp', '6', '-threads', '1', fn]))
+    for p in procs: p.wait()
+    with open(f"{tmp}/list.txt", 'w') as fo:
+        for fn in files: fo.write(f"file '{os.path.abspath(fn)}'\n")
+    return f"{tmp}/list.txt"
+
 class Stream:
-    def __init__(self, path, t, d, grade, w=1280, h=720, interp=False):
-        self.w, self.h = w, h; self.p = reader(path, t, d, grade, w, h, interp); self.last = None
+    def __init__(self, path, t, d, grade, w=1280, h=720, interp=False, parts=1):
+        self.w, self.h = w, h; self.last = None
+        if interp and parts > 1:
+            lst = prerender(path, t, d, grade, w, h, parts)
+            self.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], stdout=subprocess.PIPE)
+        else:
+            self.p = reader(path, t, d, grade, w, h, interp)
     def read(self):
         b = self.p.stdout.read(self.w * self.h * 3)
         if len(b) == self.w * self.h * 3: self.last = np.frombuffer(b, np.uint8).reshape(self.h, self.w, 3)
@@ -382,6 +411,7 @@ def cover(img, cx, cy, z, fw, fh):
 # filled, and the track is smoothed with a short centred window per shot (no lag, no jitter). The crop
 # then follows the face exactly, so the head stays pinned in the same place on screen.
 STATIC_LOCK = False
+PARTS = int(os.environ.get('PARTS', str(max(1, (os.cpu_count() or 2) - 1))))
 TRACK_HZ = 15
 LOCKZ = 1.16          # extra zoom so the crop has room to follow the head without hitting the frame edge
 
@@ -534,8 +564,12 @@ def render(c):
     main = None; tx = ty = None
     if c['src'].endswith('.mp4'):     # speaker footage (Islamic clips, non-Tate motivation clips); otherwise b-roll only     # Islamic clips without speaker video run on calm b-roll
         SW, SH = c.get('srcwh', [1280, 720])
-        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], SW, SH, interp=True)
-        tx, ty = head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, SW, SH]), SW / 640)
+        import threading
+        trk = {}
+        th = threading.Thread(target=lambda: trk.update(r=head_track(f"in/{c['src']}", dur, c.get('crop', [0, 0, SW, SH]), SW / 640)))
+        th.start()      # the face track runs while the chunks are interpolated
+        main = Stream(f"in/{c['src']}", 0, dur, c['grade'], SW, SH, interp=True, parts=PARTS)
+        th.join(); tx, ty = trk['r']
     cur_br = None; cur_key = None
     cuts = sorted({round(b[0], 3) for b in brs} | {round(b[0] + b[1], 3) for b in brs})
     bg_cache = None
