@@ -1,5 +1,5 @@
-"""Simple follow outro (2026-12-23): the last picture softly blurs and darkens, the page's round logo, name and
-handle fade in with a plain Follow pill. No finger, no tap, no sound effects. 2 seconds.
+"""Follow outro (2026-12-24): the animated version again (logo pops in, name rises, a touch dot taps Follow and it
+turns into Following), drawn simple and flat: plain pills, no glow or burst, only a soft click. 2.6 seconds.
 
 usage: python outro.py <in.mp4> <out.mp4> <page: islam|motiv> <logo.png> [--trim SECONDS]
   --trim: the input is an already finished clip; keep only its first SECONDS (drops an older outro)
@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 SRC, DST, PAGE, LOGO = sys.argv[1:5]
 TRIM = float(sys.argv[sys.argv.index('--trim') + 1]) if '--trim' in sys.argv else None
-DUR = 2.0
+DUR = 2.6
 NAME = {'islam': 'AI Muslimani', 'motiv': 'AI Motivuesi'}[PAGE]
 HANDLE = {'islam': '@aimuslimani', 'motiv': '@aimotivuesi'}[PAGE]
 ACCENT = {'islam': (255, 138, 36), 'motiv': (190, 242, 40)}[PAGE]
@@ -68,36 +68,74 @@ def ease(x):
     return 1 - (1 - x) ** 3
 
 
-# the static card, drawn once
-CARD = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-CARD.alpha_composite(AVATAR, (CX - AV // 2, CY - AV // 2 - int(120 * S)))
-d = ImageDraw.Draw(CARD)
-d.text((CX, CY + int(20 * S)), NAME, font=F_NAME, fill=(255, 255, 255, 255), anchor='mt')
-d.text((CX, CY + int(92 * S)), HANDLE, font=F_HANDLE, fill=(200, 200, 205, 255), anchor='mt')
-bw, bh = int(250 * S), int(78 * S); by = CY + int(170 * S)
-d.rounded_rectangle((CX - bw // 2, by, CX + bw // 2, by + bh), radius=bh // 2, fill=ACCENT + (255,))
-d.text((CX, by + bh / 2), 'Follow', font=F_BTN, fill=(14, 14, 14, 255), anchor='mm')
-CARD = np.asarray(CARD).astype(np.float32)
-CARD_RGB, CARD_A = CARD[..., :3], CARD[..., 3:] / 255.0
+BTN_W, BTN_H = int(250 * S), int(78 * S)
+BTN_Y = CY + int(170 * S)
+F_BTN2 = ImageFont.truetype('fonts/Poppins-SemiBold.ttf', int(32 * S))
+
+
+def pop(x):
+    """0 -> small overshoot -> 1"""
+    x = min(max(x, 0.0), 1.0)
+    return ease(x) * (1 + 0.08 * np.sin(np.pi * x))
+
+
+TAP = 1.55
 
 
 def frame(t):
-    base = BG.astype(np.float32) * ease(t / 0.35)      # the clip already faded to black: come up from black
-    a = ease((t - 0.2) / 0.45)
-    if a > 0:
-        dy = int((1 - a) * 18 * S)
-        card_rgb = np.roll(CARD_RGB, dy, axis=0); card_a = np.roll(CARD_A, dy, axis=0) * a
-        base = base * (1 - card_a) + card_rgb * card_a
-    return np.clip(base, 0, 255).astype(np.uint8)
+    base = Image.fromarray((BG.astype(np.float32) * ease(t / 0.35)).astype(np.uint8)).convert('RGBA')   # up from black
+    over = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(over)
+    # avatar pops in
+    a = pop((t - 0.15) / 0.4)
+    if a > 0.01:
+        sz = max(2, int(AV * a))
+        over.alpha_composite(AVATAR.resize((sz, sz), Image.LANCZOS), (CX - sz // 2, CY - sz // 2 - int(120 * S)))
+    # name + handle rise in
+    k = ease((t - 0.4) / 0.35)
+    if k > 0:
+        dy = int((1 - k) * 24 * S)
+        d.text((CX, CY + int(20 * S) + dy), NAME, font=F_NAME, fill=(255, 255, 255, int(255 * k)), anchor='mt')
+        d.text((CX, CY + int(92 * S) + dy), HANDLE, font=F_HANDLE, fill=(200, 200, 205, int(255 * k)), anchor='mt')
+    # follow button: plain flat pill; on the tap it turns into a dark Following pill (no glow, no burst)
+    b = ease((t - 0.65) / 0.3)
+    if b > 0:
+        press = 1.0 - 0.06 * np.exp(-((t - TAP) / 0.05) ** 2)
+        bw, bh = int(BTN_W * press), int(BTN_H * press)
+        by = BTN_Y + int((1 - b) * 24 * S) + (BTN_H - bh) // 2
+        x0 = CX - bw // 2
+        al = int(255 * b)
+        if t < TAP:
+            d.rounded_rectangle((x0, by, x0 + bw, by + bh), radius=bh // 2, fill=ACCENT + (al,))
+            d.text((CX, by + bh / 2), 'Follow', font=F_BTN, fill=(14, 14, 14, al), anchor='mm')
+        else:
+            d.rounded_rectangle((x0, by, x0 + bw, by + bh), radius=bh // 2, fill=(255, 255, 255, int(30 * b)),
+                                outline=(255, 255, 255, int(150 * b)), width=max(2, int(2.5 * S)))
+            d.text((CX, by + bh / 2), 'Following', font=F_BTN2, fill=(255, 255, 255, al), anchor='mm')
+    # tap: a plain touch dot glides in, presses the button, fades away
+    if 1.0 <= t <= 2.3:
+        m = ease((t - 1.0) / 0.5)
+        gone = ease((t - 1.85) / 0.35)
+        fx0, fy0 = CX + int(300 * S), BTN_Y + int(460 * S)
+        fx1, fy1 = CX + int(40 * S), BTN_Y + BTN_H // 2
+        fx, fy = fx0 + (fx1 - fx0) * m, fy0 + (fy1 - fy0) * m
+        r = int(34 * S * (1.0 - 0.2 * np.exp(-((t - TAP) / 0.07) ** 2)))
+        al = min(1.0, (t - 1.0) / 0.2) * (1 - gone)
+        d.ellipse((fx - r, fy - r, fx + r, fy + r), fill=(255, 255, 255, int(150 * al)))
+    base.alpha_composite(over)
+    return np.asarray(base.convert('RGB'))
 
 
 if '--stills' in sys.argv:
-    for t in (0.2, 0.5, 1.0, 1.9):
-        Image.fromarray(frame(t)).resize((W // 3, H // 3)).save(f'/tmp/st2_{t}.png')
+    for t in (0.3, 0.7, 1.3, 1.6, 2.4):
+        Image.fromarray(frame(t)).resize((W // 3, H // 3)).save(f'/tmp/st3_{t}.png')
     sys.exit()
 
 # quiet outro audio (the clip's music already faded out)
-open('/tmp/outro.raw', 'wb').write(np.zeros(int(DUR * SR) * 2, '<i2').tobytes())
+aud = np.zeros(int(DUR * SR), np.float32)          # just a soft click on the tap
+ci = int(TAP * SR); m = int(0.03 * SR)
+aud[ci:ci + m] += np.exp(-np.arange(m) / (0.004 * SR)) * np.sin(2 * np.pi * 2200 * np.arange(m) / SR) * 0.25
+open('/tmp/outro.raw', 'wb').write((np.repeat(aud[:, None], 2, 1) * 32767).astype('<i2').tobytes())
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                       '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '/tmp/outro.raw',
                       '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',

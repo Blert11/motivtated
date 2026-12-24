@@ -1,5 +1,5 @@
 name: V4 re-outro
-# 2026-12-23: swap the old follow outro (finger tap, 3 s) on already rendered v4 clips for the simple 2 s one.
+# 2026-12-24: put the animated-but-simple 2.6 s follow outro on the re-rendered clips (label o3 -> o4).
 'on':
   push:
     branches: [v4-work]
@@ -20,7 +20,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/${{ github.repository }}/releases/tags/v4-final -q '.assets[]|select(.label!="o2")|.name' > old.txt
+          gh api repos/${{ github.repository }}/releases/tags/v4-final -q '.assets[]|select(.label=="o3")|.name' > old.txt
           echo "ids=$(python3 -c "import json;o=set(open('old.txt').read().split());print(json.dumps([c['id'] for c in json.load(open('clips_v4.json')) if c['id']+'.mp4' in o]))")" >> "$GITHUB_OUTPUT"
   fix:
     needs: plan
@@ -52,4 +52,4 @@ jobs:
           gh release download v4-final -R ${{ github.repository }} -p "$ID.mp4" -D old
           read PAGE LOGO DUR < <(python3 -c "import json;c=next(x for x in json.load(open('clips_v4.json')) if x['id']=='$ID');print(c['page'],c['logo'],c['dur'])")
           mkdir -p fin && python outro.py old/$ID.mp4 fin/$ID.mp4 $PAGE logos/$LOGO --trim $DUR
-          gh release upload v4-final "fin/$ID.mp4#o2" --clobber
+          gh release upload v4-final "fin/$ID.mp4#o4" --clobber
